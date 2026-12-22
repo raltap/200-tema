@@ -34,4 +34,10 @@ Yalnız birkaç tema gerekiyorsa `motor.js` ile o temanın bulunduğu aile dosya
 npx esbuild src/main.js --bundle --minify --format=iife --charset=utf8 --outfile=paket.js
 ```
 
-Çıkan kodu `src/sablon.html` içindeki `/*KOD*/` yerine koy.
+Çıkan kodu `src/sablon.html` içindeki `/*KOD*/` yerine koy. `/*YAZI*/` yerine `src/yazi/` içindeki dört dosyayı `Serif1` ve `Sans1` adlarıyla `@font-face` olarak göm.
+
+## Site görünümü
+
+`src/ornek.js` iki örnek sayfa çizer: 1 ana sayfa, 2 profil. Afişler bu temaların kendi küçük resimleridir.
+
+Yazı tipleri: EB Garamond ve Plus Jakarta Sans (SIL Open Font License 1.1), kullanılan harflere indirildi.

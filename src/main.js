@@ -1,6 +1,7 @@
 import { TEMALAR as L } from './hepsi.js';
 import { h2 } from './motor.js';
 import { palet, blok } from './palet.js';
+import { ornek } from './ornek.js';
 const $ = s => document.querySelector(s), N = L.length, kok = document.documentElement, cv = $('#c'), cx = cv.getContext('2d', { alpha: false });
 const sakla = (k, v) => { try { if (v === undefined) return localStorage.getItem('t200.' + k); localStorage.setItem('t200.' + k, v) } catch { return null } };
 const az = matchMedia('(prefers-reduced-motion: reduce)').matches, uc = n => String(n).padStart(3, '0');
@@ -12,7 +13,7 @@ const bel = new Map(), getir = i => { const k = i + '|' + W + '|' + H; let s = b
 const bos = window.requestIdleCallback || (f => setTimeout(f, 250));
 function olc() {
   const r = $('#olcu').getBoundingClientRect(), w = Math.ceil(r.width / boy), h = Math.ceil(r.height / boy); if (w === W && h === H) return false;
-  W = w; H = h; cv.width = W; cv.height = H; cv.style.width = W * boy + 'px'; cv.style.height = H * boy + 'px'; im = cx.createImageData(W, H); px = im.data; for (let i = 3; i < px.length; i += 4) px[i] = 255; bel.clear(); eski = null; esik = new Float32Array(W * H); return true;
+  const k = document.createElement('canvas'); k.width = w; k.height = h; if (W) k.getContext('2d').drawImage(cv, 0, 0); W = w; H = h; cv.width = W; cv.height = H; cv.style.width = W * boy + 'px'; cv.style.height = H * boy + 'px'; im = cx.createImageData(W, H); px = im.data; for (let i = 3; i < px.length; i += 4) px[i] = 255; cx.drawImage(k, 0, 0); bel.clear(); eski = null; esik = new Float32Array(W * H); return true;
 }
 const DELIK = 'M6 1.5h8A4.5 4.5 0 0 1 18.5 6v8a4.5 4.5 0 0 1-4.5 4.5H6A4.5 4.5 0 0 1 1.5 14V6A4.5 4.5 0 0 1 6 1.5z';
 function ortu(renk) { $('#ortu').style.backgroundImage = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20"><path fill="${renk}" fill-rule="evenodd" d="M0 0h20v20H0z${DELIK}"/></svg>`)}")`; $('#ortu').style.backgroundSize = boy + 'px ' + boy + 'px' }
@@ -22,7 +23,7 @@ function yazi(i) {
   const b = begeni.has(T.key); $('#begen').classList.toggle('on', b); $('#begen').setAttribute('aria-pressed', b);
 }
 function ac(i, y) {
-  i = (i + N) % N; yon = y ?? (i >= no ? 1 : -1); no = i; yazi(i); try { history.replaceState(null, '', '#' + (i + 1)) } catch { } otoB = performance.now(); const q = ++istek;
+  i = (i + N) % N; yon = y ?? (i >= no ? 1 : -1); no = i; yazi(i); try { history.replaceState(null, '', '#' + (i + 1)) } catch { } otoB = performance.now(); if (sg && S) bildir(uc(i + 1) + ' ' + L[i].ad); const q = ++istek;
   setTimeout(() => { if (q !== istek) return; const o = S && !az ? px.slice() : null; S = getir(i); fps = 24; ort = 0; say = 0; if (o) { eski = o; gb = performance.now(); for (let Y = 0; Y < H; Y++) for (let X = 0; X < W; X++) esik[Y * W + X] = (yon > 0 ? X / W : 1 - X / W) * .55 + h2(X >> 1, Y >> 1, i) * .3 + h2(X, Y, i + 7) * .15 } ciz(true); bos(() => { if (q === istek) getir((i + yon + N) % N) }) }, 0);
 }
 function ciz(zorla) {
@@ -60,7 +61,7 @@ document.querySelectorAll('[data-i]').forEach(b => b.insertAdjacentHTML('afterbe
 const durdur = v => { dur = v; $('#dur').querySelector('svg').outerHTML = v ? IK.oyna : IK.dur; $('#dur span').textContent = v ? 'Oynat' : 'Durdur'; $('#dur').title = (v ? 'Oynat' : 'Durdur') + ' (Boşluk)' };
 const otomatik = v => { oto = +v; otoB = performance.now(); $('#oto').classList.toggle('on', v); $('#oto').setAttribute('aria-pressed', !!v); $('#oto').style.setProperty('--k', 0) };
 const rastgele = () => { let i; do i = Math.floor(Math.random() * N); while (i === no); ac(i) };
-const site = () => { const v = document.body.classList.toggle('site'); $('#site').classList.toggle('on', v); $('#site').setAttribute('aria-pressed', v) };
+let sg = 0; const site = v => { if (v === sg) v = 0; if (v && !$('#ornek').firstChild) $('#ornek').innerHTML = ornek(); sg = v; const c = document.body.classList; c.toggle('site', v > 0); c.toggle('s1', v === 1); c.toggle('s2', v === 2); for (const i of [1, 2]) { $('#site' + i).classList.toggle('on', i === v); $('#site' + i).setAttribute('aria-pressed', i === v) } yenile() };
 const gizle = v => { document.body.classList.toggle('gizli', v); if (v) bildir('Geri getirmek için ekrana dokun ya da H') };
 const tam = () => document.fullscreenElement ? document.exitFullscreen() : kok.requestFullscreen?.().catch(() => bildir('Bu tarayıcı tam ekrana izin vermiyor'));
 async function kaydet() {
@@ -71,16 +72,16 @@ async function kaydet() {
 const boyla = v => { boy = v; sakla('boy', v); $('#boyd').textContent = v; yenile() };
 function yenile() { if (olc()) { S = null; ac(no) } }
 $('#geri').onclick = () => ac(no - 1, -1); $('#ileri').onclick = () => ac(no + 1, 1); $('#gal').onclick = () => galeri(true); $('#kapat').onclick = () => galeri(false); $('#begen').onclick = () => { begen(no); bildir(begeni.has(L[no].key) ? 'Beğendiklerine eklendi' : 'Beğendiklerinden çıkarıldı') };
-$('#oto').onclick = () => otomatik(!oto); $('#rast').onclick = rastgele; $('#site').onclick = site; $('#dur').onclick = () => durdur(!dur); $('#png').onclick = kaydet; $('#renk').onclick = () => kopya(blok(L[no]), 'Renk kodu kopyalandı'); $('#tam').onclick = tam; $('#gizle').onclick = () => gizle(true);
+$('#oto').onclick = () => otomatik(!oto); $('#rast').onclick = rastgele; $('#site1').onclick = () => site(1); $('#site2').onclick = () => site(2); $('#cik').onclick = () => site(0); $('#dur').onclick = () => durdur(!dur); $('#png').onclick = kaydet; $('#renk').onclick = () => kopya(blok(L[no]), 'Renk kodu kopyalandı'); $('#tam').onclick = tam; $('#gizle').onclick = () => gizle(true);
 $('#liste').onclick = () => kopya(L.map((t, i) => begeni.has(t.key) ? `${uc(i + 1)} ${t.ad} (${t.key})` : '').filter(Boolean).join('\n'), 'Beğendiklerinin listesi kopyalandı');
 $('#boy').value = boy; $('#boyd').textContent = boy; $('#boy').onchange = e => boyla(+e.target.value); $('#boy').oninput = e => $('#boyd').textContent = e.target.value;
 $('#surgu').oninput = e => { const i = e.target.value - 1; $('#no').textContent = $('#sayac').textContent = uc(i + 1); $('#ad').textContent = L[i].ad; $('#not').textContent = L[i].not; $('#aile').textContent = L[i].aile }; $('#surgu').onchange = e => ac(e.target.value - 1);
 addEventListener('keydown', e => {
   if (e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key; if (acik()) { if (k === 'Escape' || (k.toLowerCase() === 'g' && e.target.id !== 'ara')) { e.preventDefault(); galeri(false) } return }
-  if (e.target.matches('input[type=range]') && /^(Arrow|Home|End|Page)/.test(k)) return; const f = { ArrowLeft: () => ac(no - 1, -1), ArrowRight: () => ac(no + 1, 1), g: () => galeri(true), a: () => otomatik(!oto), r: rastgele, s: site, f: tam, b: () => $('#begen').click(), h: () => gizle(!document.body.classList.contains('gizli')), Escape: () => gizle(false), ' ': () => e.target.matches('button') ? 0 : durdur(!dur) }[k.length === 1 ? k.toLowerCase() : k]; if (!f || (k === ' ' && e.target.matches('button'))) return; e.preventDefault(); f();
+  if (e.target.matches('input[type=range]') && /^(Arrow|Home|End|Page)/.test(k)) return; const f = { ArrowLeft: () => ac(no - 1, -1), ArrowRight: () => ac(no + 1, 1), g: () => galeri(true), a: () => otomatik(!oto), r: rastgele, s: () => site(sg === 2 ? 0 : sg + 1), 1: () => site(1), 2: () => site(2), f: tam, b: () => $('#begen').click(), h: () => gizle(!document.body.classList.contains('gizli')), Escape: () => document.body.classList.contains('gizli') ? gizle(false) : sg && site(0), ' ': () => e.target.matches('button') ? 0 : durdur(!dur) }[k.length === 1 ? k.toLowerCase() : k]; if (!f || (k === ' ' && e.target.matches('button'))) return; e.preventDefault(); f();
 });
 cv.parentNode.addEventListener('touchmove', e => { if (e.touches.length < 2 && e.cancelable) e.preventDefault() }, { passive: false });
 let dx = 0, dy = 0, dt = 0; cv.parentNode.addEventListener('pointerdown', e => { dx = e.clientX; dy = e.clientY; dt = performance.now() }); addEventListener('pointerup', e => { if (!dt || acik()) return; const x = e.clientX - dx, y = e.clientY - dy, g = performance.now() - dt; dt = 0; if (Math.abs(x) > 50 && Math.abs(x) > Math.abs(y) * 1.6 && g < 800) ac(no + (x < 0 ? 1 : -1), x < 0 ? 1 : -1); else if (document.body.classList.contains('gizli')) gizle(false) });
 let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(yenile, 180) }); addEventListener('hashchange', () => { const i = parseInt(location.hash.slice(1)) - 1; if (i >= 0 && i < N && i !== no) ac(i) });
 $('#surgu').max = N; olc(); galeriKur(); durdur(dur); ac(Math.min(N, Math.max(1, parseInt(location.hash.slice(1)) || 1)) - 1, 1); requestAnimationFrame(dongu);
-window.T200 = { get durum() { return { no: no + 1, W, H, fps, ort, dur, oto, begeni: begeni.size } } };
+window.T200 = { get durum() { return { no: no + 1, W, H, fps, ort, dur, oto, sg, begeni: begeni.size } } };
