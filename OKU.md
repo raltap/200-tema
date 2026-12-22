@@ -1,21 +1,25 @@
-# 200 Tema
+# 410 Tema
 
-Kare kare çizilen 200 hareketli arka plan. Canlı: https://raltap.github.io/200-tema/
+Kare kare çizilen 410 hareketli arka plan, iki galeride. V1: 200 tema. V2: 210 tema (81 il + 129 farklı stil). Sayfada V1 / V2 düğmesi ya da V tuşu geçiş yapar; `#v2-17` gibi bağlantılar doğrudan V2'yi açar. Canlı: https://raltap.github.io/200-tema/
 
 | Dosya | İçinde ne var |
 |---|---|
 | `index.html` | Tek dosyalık gösterim sayfası. İnternetsiz de açılır; küçük resimler `kucuk/` klasöründen gelir. |
 | `src/motor.js` | Çizim motoru. Dış kütüphane yok. |
-| `src/s01-gok.js` … `src/s10-soyut.js` | On aile, her birinde 20 sahne |
+| `src/s01-gok.js` … `src/s10-soyut.js` | V1: on aile, her birinde 20 sahne |
+| `src/i1.js` … `src/i5.js` | V2: 81 il |
+| `src/j1.js` … `src/j6.js` | V2: sanat (30), ekran ve bilim (29), mekân (20), canlılar (20), lezzet ve eşya (20), karma (10) |
+| `src/kit.js` | V2'nin ortak parçaları: yürüyenler, kuşlar, tekneler, atlar, balonlar, izometrik oda |
 | `temalar.css` | Her tema için `html[data-tema="…"]` renk bloğu |
-| `temalar.json` | Numara, anahtar, ad, açıklama, aile, yüzey ve vurgu rengi |
+| `temalar.json` | Galeri (1 ya da 2), numara, anahtar, ad, açıklama, aile, yüzey ve vurgu rengi |
 
 ## Bir temayı siteye almak
 
 Her sahne aynı biçimde çalışır: ızgara boyutunu verirsin, saniyeyi verirsin, piksel dizisini doldurur.
 
 ```js
-import { TEMALAR } from './src/hepsi.js';
+import { TEMALAR } from './src/hepsi.js'; // V1
+import './src/v2.js';                     // V2 de gerekiyorsa aynı diziye eklenir
 
 const tema = TEMALAR.find(t => t.key === 'ejderha');
 const sahne = tema.yap(cols, rows, { compact: cols < rows, vista: rows });

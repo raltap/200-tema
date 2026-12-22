@@ -1,4 +1,4 @@
-/* 200 tema: her blok iki renkten (yüzey ve vurgu) üretildi. Değişken adları sitedeki düzenle aynıdır. */
+/* 410 tema (V1 200, V2 210): her blok iki renkten (yüzey ve vurgu) üretildi. Değişken adları sitedeki düzenle aynıdır. */
 /* Halka */
 html[data-tema="halka"] {
   --c-zemin: #0C0D12; --rgb-zemin: 12, 13, 18;
@@ -2998,4 +2998,3154 @@ html[data-tema="tarcin"] {
   --c-kahve-koyu: #2F1E16;
   --c-kahve: #683D2A;
   --c-sekme-cizgi: #311E15;
+}
+/* Adana */
+html[data-tema="adana"] {
+  --c-zemin: #0F0D11; --rgb-zemin: 15, 13, 17;
+  --c-panel: #131017; --rgb-panel: 19, 16, 23;
+  --c-kutu: #18141D; --rgb-kutu: 24, 20, 29;
+  --c-kutu-acik: #1E1925;
+  --c-cizgi: #292431; --rgb-cizgi: 41, 36, 49;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2B211A; --rgb-yosun-koyu: 43, 33, 26;
+  --c-yosun: #4F3C2E; --rgb-yosun: 79, 60, 46;
+  --c-yosun-acik: #735945; --rgb-yosun-acik: 115, 89, 69;
+  --c-kahve-koyu: #20182D;
+  --c-kahve: #443062;
+  --c-sekme-cizgi: #21182E;
+}
+/* Adıyaman */
+html[data-tema="adiyaman"] {
+  --c-zemin: #110F0D; --rgb-zemin: 17, 15, 13;
+  --c-panel: #161310; --rgb-panel: 22, 19, 16;
+  --c-kutu: #1C1815; --rgb-kutu: 28, 24, 21;
+  --c-kutu-acik: #241E1A;
+  --c-cizgi: #302925; --rgb-cizgi: 48, 41, 37;
+  --c-yosun-derin: #1A1A12;
+  --c-yosun-koyu: #2A2A1B; --rgb-yosun-koyu: 42, 42, 27;
+  --c-yosun: #4D4E2F; --rgb-yosun: 77, 78, 47;
+  --c-yosun-acik: #6F7147; --rgb-yosun-acik: 111, 113, 71;
+  --c-kahve-koyu: #2B211A;
+  --c-kahve: #5E4534;
+  --c-sekme-cizgi: #2D2119;
+}
+/* Afyonkarahisar */
+html[data-tema="afyon"] {
+  --c-zemin: #0F0C12; --rgb-zemin: 15, 12, 18;
+  --c-panel: #131017; --rgb-panel: 19, 16, 23;
+  --c-kutu: #18141D; --rgb-kutu: 24, 20, 29;
+  --c-kutu-acik: #1F1925;
+  --c-cizgi: #292331; --rgb-cizgi: 41, 35, 49;
+  --c-yosun-derin: #1A1316;
+  --c-yosun-koyu: #2A1B21; --rgb-yosun-koyu: 42, 27, 33;
+  --c-yosun: #4D303D; --rgb-yosun: 77, 48, 61;
+  --c-yosun-acik: #70485A; --rgb-yosun-acik: 112, 72, 90;
+  --c-kahve-koyu: #21182D;
+  --c-kahve: #472F63;
+  --c-sekme-cizgi: #22172F;
+}
+/* Ağrı */
+html[data-tema="agri"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1118; --rgb-panel: 15, 17, 24;
+  --c-kutu: #13161E; --rgb-kutu: 19, 22, 30;
+  --c-kutu-acik: #181C26;
+  --c-cizgi: #222632; --rgb-cizgi: 34, 38, 50;
+  --c-yosun-derin: #1B1512;
+  --c-yosun-koyu: #2B201A; --rgb-yosun-koyu: 43, 32, 26;
+  --c-yosun: #4F3A2E; --rgb-yosun: 79, 58, 46;
+  --c-yosun-acik: #735645; --rgb-yosun-acik: 115, 86, 69;
+  --c-kahve-koyu: #171D2E;
+  --c-kahve: #2C3A66;
+  --c-sekme-cizgi: #161C30;
+}
+/* Amasya */
+html[data-tema="amasya"] {
+  --c-zemin: #0D0D11; --rgb-zemin: 13, 13, 17;
+  --c-panel: #101017; --rgb-panel: 16, 16, 23;
+  --c-kutu: #14141D; --rgb-kutu: 20, 20, 29;
+  --c-kutu-acik: #191925;
+  --c-cizgi: #242431; --rgb-cizgi: 36, 36, 49;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B241A; --rgb-yosun-koyu: 43, 36, 26;
+  --c-yosun: #4F412E; --rgb-yosun: 79, 65, 46;
+  --c-yosun-acik: #736045; --rgb-yosun-acik: 115, 96, 69;
+  --c-kahve-koyu: #18182D;
+  --c-kahve: #303062;
+  --c-sekme-cizgi: #18182E;
+}
+/* Ankara */
+html[data-tema="ankara"] {
+  --c-zemin: #0D0D11; --rgb-zemin: 13, 13, 17;
+  --c-panel: #101117; --rgb-panel: 16, 17, 23;
+  --c-kutu: #14151D; --rgb-kutu: 20, 21, 29;
+  --c-kutu-acik: #1A1B25;
+  --c-cizgi: #242530; --rgb-cizgi: 36, 37, 48;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2A251A; --rgb-yosun-koyu: 42, 37, 26;
+  --c-yosun: #4E442F; --rgb-yosun: 78, 68, 47;
+  --c-yosun-acik: #726347; --rgb-yosun-acik: 114, 99, 71;
+  --c-kahve-koyu: #191B2C;
+  --c-kahve: #313761;
+  --c-sekme-cizgi: #181B2E;
+}
+/* Antalya */
+html[data-tema="antalya"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1518; --rgb-panel: 15, 21, 24;
+  --c-kutu: #131B1E; --rgb-kutu: 19, 27, 30;
+  --c-kutu-acik: #182226;
+  --c-cizgi: #222D32; --rgb-cizgi: 34, 45, 50;
+  --c-yosun-derin: #131A18;
+  --c-yosun-koyu: #1B2A25; --rgb-yosun-koyu: 27, 42, 37;
+  --c-yosun: #304D43; --rgb-yosun: 48, 77, 67;
+  --c-yosun-acik: #487063; --rgb-yosun-acik: 72, 112, 99;
+  --c-kahve-koyu: #16272F;
+  --c-kahve: #2A5568;
+  --c-sekme-cizgi: #152931;
+}
+/* Artvin */
+html[data-tema="artvin"] {
+  --c-zemin: #0E110D; --rgb-zemin: 14, 17, 13;
+  --c-panel: #121710; --rgb-panel: 18, 23, 16;
+  --c-kutu: #171D14; --rgb-kutu: 23, 29, 20;
+  --c-kutu-acik: #1D241A;
+  --c-cizgi: #283024; --rgb-cizgi: 40, 48, 36;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2B221A; --rgb-yosun-koyu: 43, 34, 26;
+  --c-yosun: #4F3E2E; --rgb-yosun: 79, 62, 46;
+  --c-yosun-acik: #725B46; --rgb-yosun-acik: 114, 91, 70;
+  --c-kahve-koyu: #1F2C19;
+  --c-kahve: #416032;
+  --c-sekme-cizgi: #1F2D18;
+}
+/* Aydın */
+html[data-tema="aydin"] {
+  --c-zemin: #100D11; --rgb-zemin: 16, 13, 17;
+  --c-panel: #141017; --rgb-panel: 20, 16, 23;
+  --c-kutu: #19141D; --rgb-kutu: 25, 20, 29;
+  --c-kutu-acik: #201A24;
+  --c-cizgi: #2C2430; --rgb-cizgi: 44, 36, 48;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2A221B; --rgb-yosun-koyu: 42, 34, 27;
+  --c-yosun: #4E3E2F; --rgb-yosun: 78, 62, 47;
+  --c-yosun-acik: #715C47; --rgb-yosun-acik: 113, 92, 71;
+  --c-kahve-koyu: #25192C;
+  --c-kahve: #4F3260;
+  --c-sekme-cizgi: #26182D;
+}
+/* Balıkesir */
+html[data-tema="balikesir"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1217; --rgb-panel: 15, 18, 23;
+  --c-kutu: #14161D; --rgb-kutu: 20, 22, 29;
+  --c-kutu-acik: #191C25;
+  --c-cizgi: #232731; --rgb-cizgi: 35, 39, 49;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2B221A; --rgb-yosun-koyu: 43, 34, 26;
+  --c-yosun: #4F3E2E; --rgb-yosun: 79, 62, 46;
+  --c-yosun-acik: #735B45; --rgb-yosun-acik: 115, 91, 69;
+  --c-kahve-koyu: #171E2D;
+  --c-kahve: #2E3D64;
+  --c-sekme-cizgi: #171E2F;
+}
+/* Bilecik */
+html[data-tema="bilecik"] {
+  --c-zemin: #110D0D; --rgb-zemin: 17, 13, 13;
+  --c-panel: #161010; --rgb-panel: 22, 16, 16;
+  --c-kutu: #1C1515; --rgb-kutu: 28, 21, 21;
+  --c-kutu-acik: #241A1A;
+  --c-cizgi: #2F2525; --rgb-cizgi: 47, 37, 37;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B251A; --rgb-yosun-koyu: 43, 37, 26;
+  --c-yosun: #4F432E; --rgb-yosun: 79, 67, 46;
+  --c-yosun-acik: #726246; --rgb-yosun-acik: 114, 98, 70;
+  --c-kahve-koyu: #2B1A1A;
+  --c-kahve: #5E3434;
+  --c-sekme-cizgi: #2C1A1A;
+}
+/* Bingöl */
+html[data-tema="bingol"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1518; --rgb-panel: 15, 21, 24;
+  --c-kutu: #131A1E; --rgb-kutu: 19, 26, 30;
+  --c-kutu-acik: #182126;
+  --c-cizgi: #222D32; --rgb-cizgi: 34, 45, 50;
+  --c-yosun-derin: #131A15;
+  --c-yosun-koyu: #1B2A20; --rgb-yosun-koyu: 27, 42, 32;
+  --c-yosun: #304D3A; --rgb-yosun: 48, 77, 58;
+  --c-yosun-acik: #487055; --rgb-yosun-acik: 72, 112, 85;
+  --c-kahve-koyu: #16272F;
+  --c-kahve: #2A5368;
+  --c-sekme-cizgi: #152831;
+}
+/* Bitlis */
+html[data-tema="bitlis"] {
+  --c-zemin: #0E0D11; --rgb-zemin: 14, 13, 17;
+  --c-panel: #121017; --rgb-panel: 18, 16, 23;
+  --c-kutu: #16141D; --rgb-kutu: 22, 20, 29;
+  --c-kutu-acik: #1C1925;
+  --c-cizgi: #272430; --rgb-cizgi: 39, 36, 48;
+  --c-yosun-derin: #1A1413;
+  --c-yosun-koyu: #2A1F1B; --rgb-yosun-koyu: 42, 31, 27;
+  --c-yosun: #4D3730; --rgb-yosun: 77, 55, 48;
+  --c-yosun-acik: #705248; --rgb-yosun-acik: 112, 82, 72;
+  --c-kahve-koyu: #1D192C;
+  --c-kahve: #3D3061;
+  --c-sekme-cizgi: #1D182E;
+}
+/* Bolu */
+html[data-tema="bolu"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1317; --rgb-panel: 15, 19, 23;
+  --c-kutu: #14181D; --rgb-kutu: 20, 24, 29;
+  --c-kutu-acik: #191E26;
+  --c-cizgi: #232931; --rgb-cizgi: 35, 41, 49;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B231A; --rgb-yosun-koyu: 43, 35, 26;
+  --c-yosun: #4F402E; --rgb-yosun: 79, 64, 46;
+  --c-yosun-acik: #735F45; --rgb-yosun-acik: 115, 95, 69;
+  --c-kahve-koyu: #17212E;
+  --c-kahve: #2D4565;
+  --c-sekme-cizgi: #162130;
+}
+/* Burdur */
+html[data-tema="burdur"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1518; --rgb-panel: 15, 21, 24;
+  --c-kutu: #131B1E; --rgb-kutu: 19, 27, 30;
+  --c-kutu-acik: #182226;
+  --c-cizgi: #222D32; --rgb-cizgi: 34, 45, 50;
+  --c-yosun-derin: #121B18;
+  --c-yosun-koyu: #1B2A25; --rgb-yosun-koyu: 27, 42, 37;
+  --c-yosun: #2F4E44; --rgb-yosun: 47, 78, 68;
+  --c-yosun-acik: #477163; --rgb-yosun-acik: 71, 113, 99;
+  --c-kahve-koyu: #16272F;
+  --c-kahve: #2A5568;
+  --c-sekme-cizgi: #152831;
+}
+/* Bursa */
+html[data-tema="bursa"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1518; --rgb-panel: 15, 21, 24;
+  --c-kutu: #131B1E; --rgb-kutu: 19, 27, 30;
+  --c-kutu-acik: #182226;
+  --c-cizgi: #222E32; --rgb-cizgi: 34, 46, 50;
+  --c-yosun-derin: #131A18;
+  --c-yosun-koyu: #1B2A25; --rgb-yosun-koyu: 27, 42, 37;
+  --c-yosun: #304D43; --rgb-yosun: 48, 77, 67;
+  --c-yosun-acik: #496F62; --rgb-yosun-acik: 73, 111, 98;
+  --c-kahve-koyu: #16282F;
+  --c-kahve: #2A5668;
+  --c-sekme-cizgi: #152931;
+}
+/* Çanakkale */
+html[data-tema="canakkale"] {
+  --c-zemin: #0D0D11; --rgb-zemin: 13, 13, 17;
+  --c-panel: #101017; --rgb-panel: 16, 16, 23;
+  --c-kutu: #14141D; --rgb-kutu: 20, 20, 29;
+  --c-kutu-acik: #1A1A25;
+  --c-cizgi: #242430; --rgb-cizgi: 36, 36, 48;
+  --c-yosun-derin: #1B1512;
+  --c-yosun-koyu: #2B201A; --rgb-yosun-koyu: 43, 32, 26;
+  --c-yosun: #4F3A2E; --rgb-yosun: 79, 58, 46;
+  --c-yosun-acik: #735645; --rgb-yosun-acik: 115, 86, 69;
+  --c-kahve-koyu: #19192C;
+  --c-kahve: #313161;
+  --c-sekme-cizgi: #18182E;
+}
+/* Çankırı */
+html[data-tema="cankiri"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1318; --rgb-panel: 15, 19, 24;
+  --c-kutu: #13181E; --rgb-kutu: 19, 24, 30;
+  --c-kutu-acik: #181E26;
+  --c-cizgi: #222932; --rgb-cizgi: 34, 41, 50;
+  --c-yosun-derin: #121B1A;
+  --c-yosun-koyu: #1A2A29; --rgb-yosun-koyu: 26, 42, 41;
+  --c-yosun: #2F4E4C; --rgb-yosun: 47, 78, 76;
+  --c-yosun-acik: #47726F; --rgb-yosun-acik: 71, 114, 111;
+  --c-kahve-koyu: #17212E;
+  --c-kahve: #2B4566;
+  --c-sekme-cizgi: #152130;
+}
+/* Çorum */
+html[data-tema="corum"] {
+  --c-zemin: #120F0C; --rgb-zemin: 18, 15, 12;
+  --c-panel: #18130F; --rgb-panel: 24, 19, 15;
+  --c-kutu: #1E1813; --rgb-kutu: 30, 24, 19;
+  --c-kutu-acik: #261F18;
+  --c-cizgi: #322922; --rgb-cizgi: 50, 41, 34;
+  --c-yosun-derin: #1A1B12;
+  --c-yosun-koyu: #292B1A; --rgb-yosun-koyu: 41, 43, 26;
+  --c-yosun: #4C4F2E; --rgb-yosun: 76, 79, 46;
+  --c-yosun-acik: #6F7345; --rgb-yosun-acik: 111, 115, 69;
+  --c-kahve-koyu: #2F2116;
+  --c-kahve: #68472A;
+  --c-sekme-cizgi: #312215;
+}
+/* Denizli */
+html[data-tema="denizli"] {
+  --c-zemin: #120D11; --rgb-zemin: 18, 13, 17;
+  --c-panel: #171016; --rgb-panel: 23, 16, 22;
+  --c-kutu: #1D141C; --rgb-kutu: 29, 20, 28;
+  --c-kutu-acik: #251924;
+  --c-cizgi: #31232F; --rgb-cizgi: 49, 35, 47;
+  --c-yosun-derin: #1B1312;
+  --c-yosun-koyu: #2B1C1A; --rgb-yosun-koyu: 43, 28, 26;
+  --c-yosun: #4F312E; --rgb-yosun: 79, 49, 46;
+  --c-yosun-acik: #734A45; --rgb-yosun-acik: 115, 74, 69;
+  --c-kahve-koyu: #2D182A;
+  --c-kahve: #62305D;
+  --c-sekme-cizgi: #2E172C;
+}
+/* Diyarbakır */
+html[data-tema="diyarbakir"] {
+  --c-zemin: #110D0E; --rgb-zemin: 17, 13, 14;
+  --c-panel: #171011; --rgb-panel: 23, 16, 17;
+  --c-kutu: #1C1516; --rgb-kutu: 28, 21, 22;
+  --c-kutu-acik: #241A1C;
+  --c-cizgi: #302427; --rgb-cizgi: 48, 36, 39;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2B211A; --rgb-yosun-koyu: 43, 33, 26;
+  --c-yosun: #4F3C2E; --rgb-yosun: 79, 60, 46;
+  --c-yosun-acik: #725946; --rgb-yosun-acik: 114, 89, 70;
+  --c-kahve-koyu: #2B1A1D;
+  --c-kahve: #5F333C;
+  --c-sekme-cizgi: #2D191D;
+}
+/* Edirne */
+html[data-tema="edirne"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1217; --rgb-panel: 15, 18, 23;
+  --c-kutu: #14161D; --rgb-kutu: 20, 22, 29;
+  --c-kutu-acik: #191C25;
+  --c-cizgi: #232731; --rgb-cizgi: 35, 39, 49;
+  --c-yosun-derin: #131A1A;
+  --c-yosun-koyu: #1B292A; --rgb-yosun-koyu: 27, 41, 42;
+  --c-yosun: #304A4D; --rgb-yosun: 48, 74, 77;
+  --c-yosun-acik: #496C6F; --rgb-yosun-acik: 73, 108, 111;
+  --c-kahve-koyu: #171E2D;
+  --c-kahve: #2E3D64;
+  --c-sekme-cizgi: #171E2F;
+}
+/* Elazığ */
+html[data-tema="elazig"] {
+  --c-zemin: #0E0C12; --rgb-zemin: 14, 12, 18;
+  --c-panel: #121017; --rgb-panel: 18, 16, 23;
+  --c-kutu: #17141D; --rgb-kutu: 23, 20, 29;
+  --c-kutu-acik: #1D1925;
+  --c-cizgi: #282331; --rgb-cizgi: 40, 35, 49;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2B221A; --rgb-yosun-koyu: 43, 34, 26;
+  --c-yosun: #4F3D2E; --rgb-yosun: 79, 61, 46;
+  --c-yosun-acik: #735B45; --rgb-yosun-acik: 115, 91, 69;
+  --c-kahve-koyu: #1F182D;
+  --c-kahve: #402F63;
+  --c-sekme-cizgi: #1F172F;
+}
+/* Erzincan */
+html[data-tema="erzincan"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1518; --rgb-panel: 15, 21, 24;
+  --c-kutu: #131A1D; --rgb-kutu: 19, 26, 29;
+  --c-kutu-acik: #182126;
+  --c-cizgi: #232D31; --rgb-cizgi: 35, 45, 49;
+  --c-yosun-derin: #131A19;
+  --c-yosun-koyu: #1B2927; --rgb-yosun-koyu: 27, 41, 39;
+  --c-yosun: #314C47; --rgb-yosun: 49, 76, 71;
+  --c-yosun-acik: #496F67; --rgb-yosun-acik: 73, 111, 103;
+  --c-kahve-koyu: #17262E;
+  --c-kahve: #2D5265;
+  --c-sekme-cizgi: #162730;
+}
+/* Erzurum */
+html[data-tema="erzurum"] {
+  --c-zemin: #0C0D12; --rgb-zemin: 12, 13, 18;
+  --c-panel: #101117; --rgb-panel: 16, 17, 23;
+  --c-kutu: #14151D; --rgb-kutu: 20, 21, 29;
+  --c-kutu-acik: #191B25;
+  --c-cizgi: #232631; --rgb-cizgi: 35, 38, 49;
+  --c-yosun-derin: #13191A;
+  --c-yosun-koyu: #1C2729; --rgb-yosun-koyu: 28, 39, 41;
+  --c-yosun: #31484C; --rgb-yosun: 49, 72, 76;
+  --c-yosun-acik: #4A696F; --rgb-yosun-acik: 74, 105, 111;
+  --c-kahve-koyu: #181B2D;
+  --c-kahve: #2F3863;
+  --c-sekme-cizgi: #171B2F;
+}
+/* Eskişehir */
+html[data-tema="eskisehir"] {
+  --c-zemin: #0E0C12; --rgb-zemin: 14, 12, 18;
+  --c-panel: #110F17; --rgb-panel: 17, 15, 23;
+  --c-kutu: #16141D; --rgb-kutu: 22, 20, 29;
+  --c-kutu-acik: #1C1926;
+  --c-cizgi: #262331; --rgb-cizgi: 38, 35, 49;
+  --c-yosun-derin: #1B1216;
+  --c-yosun-koyu: #2B1A22; --rgb-yosun-koyu: 43, 26, 34;
+  --c-yosun: #4F2E3D; --rgb-yosun: 79, 46, 61;
+  --c-yosun-acik: #73465B; --rgb-yosun-acik: 115, 70, 91;
+  --c-kahve-koyu: #1D172E;
+  --c-kahve: #3B2D65;
+  --c-sekme-cizgi: #1D1630;
+}
+/* Gaziantep */
+html[data-tema="gaziantep"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #17120F; --rgb-panel: 23, 18, 15;
+  --c-kutu: #1D1714; --rgb-kutu: 29, 23, 20;
+  --c-kutu-acik: #261D19;
+  --c-cizgi: #312823; --rgb-cizgi: 49, 40, 35;
+  --c-yosun-derin: #1A1A13;
+  --c-yosun-koyu: #2A2A1B; --rgb-yosun-koyu: 42, 42, 27;
+  --c-yosun: #4D4D30; --rgb-yosun: 77, 77, 48;
+  --c-yosun-acik: #707048; --rgb-yosun-acik: 112, 112, 72;
+  --c-kahve-koyu: #2E1F17;
+  --c-kahve: #65412D;
+  --c-sekme-cizgi: #301F16;
+}
+/* Giresun */
+html[data-tema="giresun"] {
+  --c-zemin: #0C1210; --rgb-zemin: 12, 18, 16;
+  --c-panel: #0F1714; --rgb-panel: 15, 23, 20;
+  --c-kutu: #141D19; --rgb-kutu: 20, 29, 25;
+  --c-kutu-acik: #192520;
+  --c-cizgi: #23312B; --rgb-cizgi: 35, 49, 43;
+  --c-yosun-derin: #1A1813;
+  --c-yosun-koyu: #29251B; --rgb-yosun-koyu: 41, 37, 27;
+  --c-yosun: #4C4331; --rgb-yosun: 76, 67, 49;
+  --c-yosun-acik: #6F6249; --rgb-yosun-acik: 111, 98, 73;
+  --c-kahve-koyu: #172D25;
+  --c-kahve: #2E644E;
+  --c-sekme-cizgi: #172F25;
+}
+/* Gümüşhane */
+html[data-tema="gumushane"] {
+  --c-zemin: #0E0C12; --rgb-zemin: 14, 12, 18;
+  --c-panel: #120F18; --rgb-panel: 18, 15, 24;
+  --c-kutu: #16131E; --rgb-kutu: 22, 19, 30;
+  --c-kutu-acik: #1C1826;
+  --c-cizgi: #272232; --rgb-cizgi: 39, 34, 50;
+  --c-yosun-derin: #1A121A;
+  --c-yosun-koyu: #291B2A; --rgb-yosun-koyu: 41, 27, 42;
+  --c-yosun: #4B304D; --rgb-yosun: 75, 48, 77;
+  --c-yosun-acik: #6D4870; --rgb-yosun-acik: 109, 72, 112;
+  --c-kahve-koyu: #1D172E;
+  --c-kahve: #3C2B66;
+  --c-sekme-cizgi: #1D1530;
+}
+/* Hakkâri */
+html[data-tema="hakkari"] {
+  --c-zemin: #0D0F12; --rgb-zemin: 13, 15, 18;
+  --c-panel: #101317; --rgb-panel: 16, 19, 23;
+  --c-kutu: #14181D; --rgb-kutu: 20, 24, 29;
+  --c-kutu-acik: #191E25;
+  --c-cizgi: #232931; --rgb-cizgi: 35, 41, 49;
+  --c-yosun-derin: #1B1512;
+  --c-yosun-koyu: #2B1F1A; --rgb-yosun-koyu: 43, 31, 26;
+  --c-yosun: #4F382E; --rgb-yosun: 79, 56, 46;
+  --c-yosun-acik: #735345; --rgb-yosun-acik: 115, 83, 69;
+  --c-kahve-koyu: #18202D;
+  --c-kahve: #2F4463;
+  --c-sekme-cizgi: #17212F;
+}
+/* Hatay */
+html[data-tema="hatay"] {
+  --c-zemin: #120F0D; --rgb-zemin: 18, 15, 13;
+  --c-panel: #171310; --rgb-panel: 23, 19, 16;
+  --c-kutu: #1D1814; --rgb-kutu: 29, 24, 20;
+  --c-kutu-acik: #251F19;
+  --c-cizgi: #312A23; --rgb-cizgi: 49, 42, 35;
+  --c-yosun-derin: #191B12;
+  --c-yosun-koyu: #282A1B; --rgb-yosun-koyu: 40, 42, 27;
+  --c-yosun: #4A4E2F; --rgb-yosun: 74, 78, 47;
+  --c-yosun-acik: #6B7147; --rgb-yosun-acik: 107, 113, 71;
+  --c-kahve-koyu: #2D2218;
+  --c-kahve: #63492F;
+  --c-sekme-cizgi: #2F2317;
+}
+/* Isparta */
+html[data-tema="isparta"] {
+  --c-zemin: #120D11; --rgb-zemin: 18, 13, 17;
+  --c-panel: #171016; --rgb-panel: 23, 16, 22;
+  --c-kutu: #1D141C; --rgb-kutu: 29, 20, 28;
+  --c-kutu-acik: #251924;
+  --c-cizgi: #31232F; --rgb-cizgi: 49, 35, 47;
+  --c-yosun-derin: #1B1214;
+  --c-yosun-koyu: #2B1A1E; --rgb-yosun-koyu: 43, 26, 30;
+  --c-yosun: #4F2E37; --rgb-yosun: 79, 46, 55;
+  --c-yosun-acik: #734652; --rgb-yosun-acik: 115, 70, 82;
+  --c-kahve-koyu: #2D182A;
+  --c-kahve: #62305D;
+  --c-sekme-cizgi: #2E172C;
+}
+/* Mersin */
+html[data-tema="mersin"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1418; --rgb-panel: 15, 20, 24;
+  --c-kutu: #131A1E; --rgb-kutu: 19, 26, 30;
+  --c-kutu-acik: #182126;
+  --c-cizgi: #222C32; --rgb-cizgi: 34, 44, 50;
+  --c-yosun-derin: #121B19;
+  --c-yosun-koyu: #1B2A27; --rgb-yosun-koyu: 27, 42, 39;
+  --c-yosun: #2F4E47; --rgb-yosun: 47, 78, 71;
+  --c-yosun-acik: #477167; --rgb-yosun-acik: 71, 113, 103;
+  --c-kahve-koyu: #16252F;
+  --c-kahve: #2A4F68;
+  --c-sekme-cizgi: #152631;
+}
+/* İstanbul */
+html[data-tema="istanbul"] {
+  --c-zemin: #0C0C12; --rgb-zemin: 12, 12, 18;
+  --c-panel: #0F0F17; --rgb-panel: 15, 15, 23;
+  --c-kutu: #14141D; --rgb-kutu: 20, 20, 29;
+  --c-kutu-acik: #191926;
+  --c-cizgi: #232331; --rgb-cizgi: 35, 35, 49;
+  --c-yosun-derin: #1B1214;
+  --c-yosun-koyu: #2B1A1D; --rgb-yosun-koyu: 43, 26, 29;
+  --c-yosun: #4F2E35; --rgb-yosun: 79, 46, 53;
+  --c-yosun-acik: #73464F; --rgb-yosun-acik: 115, 70, 79;
+  --c-kahve-koyu: #17172E;
+  --c-kahve: #2D2D65;
+  --c-sekme-cizgi: #161630;
+}
+/* İzmir */
+html[data-tema="izmir"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13161E; --rgb-kutu: 19, 22, 30;
+  --c-kutu-acik: #181C26;
+  --c-cizgi: #222732; --rgb-cizgi: 34, 39, 50;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2B221A; --rgb-yosun-koyu: 43, 34, 26;
+  --c-yosun: #4F3E2E; --rgb-yosun: 79, 62, 46;
+  --c-yosun-acik: #735C45; --rgb-yosun-acik: 115, 92, 69;
+  --c-kahve-koyu: #161E2E;
+  --c-kahve: #2B3D67;
+  --c-sekme-cizgi: #151E30;
+}
+/* Kars */
+html[data-tema="kars"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1318; --rgb-panel: 15, 19, 24;
+  --c-kutu: #13171E; --rgb-kutu: 19, 23, 30;
+  --c-kutu-acik: #181E26;
+  --c-cizgi: #222932; --rgb-cizgi: 34, 41, 50;
+  --c-yosun-derin: #121B1A;
+  --c-yosun-koyu: #1A2A2A; --rgb-yosun-koyu: 26, 42, 42;
+  --c-yosun: #2F4E4D; --rgb-yosun: 47, 78, 77;
+  --c-yosun-acik: #477270; --rgb-yosun-acik: 71, 114, 112;
+  --c-kahve-koyu: #16202E;
+  --c-kahve: #2B4367;
+  --c-sekme-cizgi: #152030;
+}
+/* Kastamonu */
+html[data-tema="kastamonu"] {
+  --c-zemin: #0C120F; --rgb-zemin: 12, 18, 15;
+  --c-panel: #0F1813; --rgb-panel: 15, 24, 19;
+  --c-kutu: #131E18; --rgb-kutu: 19, 30, 24;
+  --c-kutu-acik: #18261F;
+  --c-cizgi: #22322A; --rgb-cizgi: 34, 50, 42;
+  --c-yosun-derin: #141A13;
+  --c-yosun-koyu: #1D2A1B; --rgb-yosun-koyu: 29, 42, 27;
+  --c-yosun: #344D30; --rgb-yosun: 52, 77, 48;
+  --c-yosun-acik: #4E6F49; --rgb-yosun-acik: 78, 111, 73;
+  --c-kahve-koyu: #162F22;
+  --c-kahve: #2B6749;
+  --c-sekme-cizgi: #153123;
+}
+/* Kayseri */
+html[data-tema="kayseri"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13161E; --rgb-kutu: 19, 22, 30;
+  --c-kutu-acik: #181C26;
+  --c-cizgi: #222732; --rgb-cizgi: 34, 39, 50;
+  --c-yosun-derin: #121A1B;
+  --c-yosun-koyu: #1A2A2B; --rgb-yosun-koyu: 26, 42, 43;
+  --c-yosun: #2E4D4F; --rgb-yosun: 46, 77, 79;
+  --c-yosun-acik: #457073; --rgb-yosun-acik: 69, 112, 115;
+  --c-kahve-koyu: #161E2E;
+  --c-kahve: #2B3D67;
+  --c-sekme-cizgi: #151E30;
+}
+/* Kırklareli */
+html[data-tema="kirklareli"] {
+  --c-zemin: #0D110F; --rgb-zemin: 13, 17, 15;
+  --c-panel: #101713; --rgb-panel: 16, 23, 19;
+  --c-kutu: #141D18; --rgb-kutu: 20, 29, 24;
+  --c-kutu-acik: #1A241E;
+  --c-cizgi: #243029; --rgb-cizgi: 36, 48, 41;
+  --c-yosun-derin: #171A13;
+  --c-yosun-koyu: #242A1B; --rgb-yosun-koyu: 36, 42, 27;
+  --c-yosun: #424C31; --rgb-yosun: 66, 76, 49;
+  --c-yosun-acik: #616F49; --rgb-yosun-acik: 97, 111, 73;
+  --c-kahve-koyu: #192C21;
+  --c-kahve: #326044;
+  --c-sekme-cizgi: #182D21;
+}
+/* Kırşehir */
+html[data-tema="kirsehir"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #18120F; --rgb-panel: 24, 18, 15;
+  --c-kutu: #1E1713; --rgb-kutu: 30, 23, 19;
+  --c-kutu-acik: #261D18;
+  --c-cizgi: #322822; --rgb-cizgi: 50, 40, 34;
+  --c-yosun-derin: #1B1B12;
+  --c-yosun-koyu: #2B2B1A; --rgb-yosun-koyu: 43, 43, 26;
+  --c-yosun: #4F4F2E; --rgb-yosun: 79, 79, 46;
+  --c-yosun-acik: #727246; --rgb-yosun-acik: 114, 114, 70;
+  --c-kahve-koyu: #2F1F16;
+  --c-kahve: #68402A;
+  --c-sekme-cizgi: #311F15;
+}
+/* Kocaeli */
+html[data-tema="kocaeli"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13171D; --rgb-kutu: 19, 23, 29;
+  --c-kutu-acik: #181D26;
+  --c-cizgi: #232831; --rgb-cizgi: 35, 40, 49;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B241A; --rgb-yosun-koyu: 43, 36, 26;
+  --c-yosun: #4F412E; --rgb-yosun: 79, 65, 46;
+  --c-yosun-acik: #736045; --rgb-yosun-acik: 115, 96, 69;
+  --c-kahve-koyu: #171F2E;
+  --c-kahve: #2D3F65;
+  --c-sekme-cizgi: #161F30;
+}
+/* Konya */
+html[data-tema="konya"] {
+  --c-zemin: #120E0D; --rgb-zemin: 18, 14, 13;
+  --c-panel: #171210; --rgb-panel: 23, 18, 16;
+  --c-kutu: #1D1714; --rgb-kutu: 29, 23, 20;
+  --c-kutu-acik: #251D19;
+  --c-cizgi: #312823; --rgb-cizgi: 49, 40, 35;
+  --c-yosun-derin: #131A18;
+  --c-yosun-koyu: #1C2926; --rgb-yosun-koyu: 28, 41, 38;
+  --c-yosun: #314C45; --rgb-yosun: 49, 76, 69;
+  --c-yosun-acik: #4A6E65; --rgb-yosun-acik: 74, 110, 101;
+  --c-kahve-koyu: #2D1F18;
+  --c-kahve: #624130;
+  --c-sekme-cizgi: #2E1F17;
+}
+/* Kütahya */
+html[data-tema="kutahya"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13171E; --rgb-kutu: 19, 23, 30;
+  --c-kutu-acik: #181D26;
+  --c-cizgi: #222732; --rgb-cizgi: 34, 39, 50;
+  --c-yosun-derin: #121A1A;
+  --c-yosun-koyu: #1B2A2A; --rgb-yosun-koyu: 27, 42, 42;
+  --c-yosun: #2F4D4E; --rgb-yosun: 47, 77, 78;
+  --c-yosun-acik: #476F71; --rgb-yosun-acik: 71, 111, 113;
+  --c-kahve-koyu: #161E2F;
+  --c-kahve: #2A3F68;
+  --c-sekme-cizgi: #151E31;
+}
+/* Malatya */
+html[data-tema="malatya"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #18120F; --rgb-panel: 24, 18, 15;
+  --c-kutu: #1D1713; --rgb-kutu: 29, 23, 19;
+  --c-kutu-acik: #261D18;
+  --c-cizgi: #312823; --rgb-cizgi: 49, 40, 35;
+  --c-yosun-derin: #1B1B12;
+  --c-yosun-koyu: #2B2A1A; --rgb-yosun-koyu: 43, 42, 26;
+  --c-yosun: #4F4E2E; --rgb-yosun: 79, 78, 46;
+  --c-yosun-acik: #737245; --rgb-yosun-acik: 115, 114, 69;
+  --c-kahve-koyu: #2E1F17;
+  --c-kahve: #653F2D;
+  --c-sekme-cizgi: #301F16;
+}
+/* Manisa */
+html[data-tema="manisa"] {
+  --c-zemin: #0E0C12; --rgb-zemin: 14, 12, 18;
+  --c-panel: #120F18; --rgb-panel: 18, 15, 24;
+  --c-kutu: #17131E; --rgb-kutu: 23, 19, 30;
+  --c-kutu-acik: #1D1826;
+  --c-cizgi: #282232; --rgb-cizgi: 40, 34, 50;
+  --c-yosun-derin: #1B1215;
+  --c-yosun-koyu: #2B1A21; --rgb-yosun-koyu: 43, 26, 33;
+  --c-yosun: #4F2E3B; --rgb-yosun: 79, 46, 59;
+  --c-yosun-acik: #724657; --rgb-yosun-acik: 114, 70, 87;
+  --c-kahve-koyu: #1F172E;
+  --c-kahve: #422C66;
+  --c-sekme-cizgi: #201630;
+}
+/* Kahramanmaraş */
+html[data-tema="maras"] {
+  --c-zemin: #0F0C12; --rgb-zemin: 15, 12, 18;
+  --c-panel: #140F18; --rgb-panel: 20, 15, 24;
+  --c-kutu: #19131E; --rgb-kutu: 25, 19, 30;
+  --c-kutu-acik: #201826;
+  --c-cizgi: #2B2232; --rgb-cizgi: 43, 34, 50;
+  --c-yosun-derin: #1B1215;
+  --c-yosun-koyu: #2B1A20; --rgb-yosun-koyu: 43, 26, 32;
+  --c-yosun: #4F2E3B; --rgb-yosun: 79, 46, 59;
+  --c-yosun-acik: #734557; --rgb-yosun-acik: 115, 69, 87;
+  --c-kahve-koyu: #24172E;
+  --c-kahve: #4D2B66;
+  --c-sekme-cizgi: #251530;
+}
+/* Mardin */
+html[data-tema="mardin"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #17120F; --rgb-panel: 23, 18, 15;
+  --c-kutu: #1D1714; --rgb-kutu: 29, 23, 20;
+  --c-kutu-acik: #261D19;
+  --c-cizgi: #312823; --rgb-cizgi: 49, 40, 35;
+  --c-yosun-derin: #1B1B12;
+  --c-yosun-koyu: #2B2B1A; --rgb-yosun-koyu: 43, 43, 26;
+  --c-yosun: #4E4E2E; --rgb-yosun: 78, 78, 46;
+  --c-yosun-acik: #727246; --rgb-yosun-acik: 114, 114, 70;
+  --c-kahve-koyu: #2E1F17;
+  --c-kahve: #65412D;
+  --c-sekme-cizgi: #301F16;
+}
+/* Muğla */
+html[data-tema="mugla"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1418; --rgb-panel: 15, 20, 24;
+  --c-kutu: #13191E; --rgb-kutu: 19, 25, 30;
+  --c-kutu-acik: #182026;
+  --c-cizgi: #222B32; --rgb-cizgi: 34, 43, 50;
+  --c-yosun-derin: #121B19;
+  --c-yosun-koyu: #1A2B27; --rgb-yosun-koyu: 26, 43, 39;
+  --c-yosun: #2E4F48; --rgb-yosun: 46, 79, 72;
+  --c-yosun-acik: #467269; --rgb-yosun-acik: 70, 114, 105;
+  --c-kahve-koyu: #16242F;
+  --c-kahve: #2A4D68;
+  --c-sekme-cizgi: #152531;
+}
+/* Muş */
+html[data-tema="mus"] {
+  --c-zemin: #110D10; --rgb-zemin: 17, 13, 16;
+  --c-panel: #171014; --rgb-panel: 23, 16, 20;
+  --c-kutu: #1D141A; --rgb-kutu: 29, 20, 26;
+  --c-kutu-acik: #251921;
+  --c-cizgi: #30242C; --rgb-cizgi: 48, 36, 44;
+  --c-yosun-derin: #1B1312;
+  --c-yosun-koyu: #2B1B1A; --rgb-yosun-koyu: 43, 27, 26;
+  --c-yosun: #4F312E; --rgb-yosun: 79, 49, 46;
+  --c-yosun-acik: #734945; --rgb-yosun-acik: 115, 73, 69;
+  --c-kahve-koyu: #2C1925;
+  --c-kahve: #61314F;
+  --c-sekme-cizgi: #2E1826;
+}
+/* Nevşehir */
+html[data-tema="nevsehir"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #17120F; --rgb-panel: 23, 18, 15;
+  --c-kutu: #1D1714; --rgb-kutu: 29, 23, 20;
+  --c-kutu-acik: #261D19;
+  --c-cizgi: #312823; --rgb-cizgi: 49, 40, 35;
+  --c-yosun-derin: #1B1B12;
+  --c-yosun-koyu: #2B2B1A; --rgb-yosun-koyu: 43, 43, 26;
+  --c-yosun: #4F4F2E; --rgb-yosun: 79, 79, 46;
+  --c-yosun-acik: #737345; --rgb-yosun-acik: 115, 115, 69;
+  --c-kahve-koyu: #2E1F17;
+  --c-kahve: #65412D;
+  --c-sekme-cizgi: #301F16;
+}
+/* Niğde */
+html[data-tema="nigde"] {
+  --c-zemin: #0F120D; --rgb-zemin: 15, 18, 13;
+  --c-panel: #131710; --rgb-panel: 19, 23, 16;
+  --c-kutu: #181D14; --rgb-kutu: 24, 29, 20;
+  --c-kutu-acik: #1F2519;
+  --c-cizgi: #2A3123; --rgb-cizgi: 42, 49, 35;
+  --c-yosun-derin: #1B1212;
+  --c-yosun-koyu: #2B1B1A; --rgb-yosun-koyu: 43, 27, 26;
+  --c-yosun: #4F302E; --rgb-yosun: 79, 48, 46;
+  --c-yosun-acik: #734846; --rgb-yosun-acik: 115, 72, 70;
+  --c-kahve-koyu: #222D18;
+  --c-kahve: #49632F;
+  --c-sekme-cizgi: #232F17;
+}
+/* Ordu */
+html[data-tema="ordu"] {
+  --c-zemin: #0D120D; --rgb-zemin: 13, 18, 13;
+  --c-panel: #101710; --rgb-panel: 16, 23, 16;
+  --c-kutu: #141D14; --rgb-kutu: 20, 29, 20;
+  --c-kutu-acik: #192519;
+  --c-cizgi: #233123; --rgb-cizgi: 35, 49, 35;
+  --c-yosun-derin: #161A12;
+  --c-yosun-koyu: #222A1B; --rgb-yosun-koyu: 34, 42, 27;
+  --c-yosun: #3E4D30; --rgb-yosun: 62, 77, 48;
+  --c-yosun-acik: #5B7048; --rgb-yosun-acik: 91, 112, 72;
+  --c-kahve-koyu: #182D18;
+  --c-kahve: #2F632F;
+  --c-sekme-cizgi: #172F17;
+}
+/* Rize */
+html[data-tema="rize"] {
+  --c-zemin: #0C120F; --rgb-zemin: 12, 18, 15;
+  --c-panel: #0F1813; --rgb-panel: 15, 24, 19;
+  --c-kutu: #131E18; --rgb-kutu: 19, 30, 24;
+  --c-kutu-acik: #18261F;
+  --c-cizgi: #22322A; --rgb-cizgi: 34, 50, 42;
+  --c-yosun-derin: #141A13;
+  --c-yosun-koyu: #1D2A1B; --rgb-yosun-koyu: 29, 42, 27;
+  --c-yosun: #344D30; --rgb-yosun: 52, 77, 48;
+  --c-yosun-acik: #4E6F49; --rgb-yosun-acik: 78, 111, 73;
+  --c-kahve-koyu: #162F22;
+  --c-kahve: #2A6849;
+  --c-sekme-cizgi: #153123;
+}
+/* Sakarya */
+html[data-tema="sakarya"] {
+  --c-zemin: #0D0C12; --rgb-zemin: 13, 12, 18;
+  --c-panel: #111017; --rgb-panel: 17, 16, 23;
+  --c-kutu: #15141D; --rgb-kutu: 21, 20, 29;
+  --c-kutu-acik: #1B1925;
+  --c-cizgi: #252331; --rgb-cizgi: 37, 35, 49;
+  --c-yosun-derin: #1B1412;
+  --c-yosun-koyu: #2B1F1A; --rgb-yosun-koyu: 43, 31, 26;
+  --c-yosun: #4F372E; --rgb-yosun: 79, 55, 46;
+  --c-yosun-acik: #735245; --rgb-yosun-acik: 115, 82, 69;
+  --c-kahve-koyu: #1B182D;
+  --c-kahve: #362F63;
+  --c-sekme-cizgi: #1A172F;
+}
+/* Samsun */
+html[data-tema="samsun"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13171D; --rgb-kutu: 19, 23, 29;
+  --c-kutu-acik: #181D26;
+  --c-cizgi: #232831; --rgb-cizgi: 35, 40, 49;
+  --c-yosun-derin: #1A1813;
+  --c-yosun-koyu: #29251C; --rgb-yosun-koyu: 41, 37, 28;
+  --c-yosun: #4C4331; --rgb-yosun: 76, 67, 49;
+  --c-yosun-acik: #6E624A; --rgb-yosun-acik: 110, 98, 74;
+  --c-kahve-koyu: #171F2E;
+  --c-kahve: #2D3F65;
+  --c-sekme-cizgi: #161F30;
+}
+/* Siirt */
+html[data-tema="siirt"] {
+  --c-zemin: #120E0D; --rgb-zemin: 18, 14, 13;
+  --c-panel: #171210; --rgb-panel: 23, 18, 16;
+  --c-kutu: #1D1714; --rgb-kutu: 29, 23, 20;
+  --c-kutu-acik: #251E19;
+  --c-cizgi: #312823; --rgb-cizgi: 49, 40, 35;
+  --c-yosun-derin: #1B1B12;
+  --c-yosun-koyu: #2B2B1A; --rgb-yosun-koyu: 43, 43, 26;
+  --c-yosun: #4E4F2E; --rgb-yosun: 78, 79, 46;
+  --c-yosun-acik: #727246; --rgb-yosun-acik: 114, 114, 70;
+  --c-kahve-koyu: #2D2018;
+  --c-kahve: #63432F;
+  --c-sekme-cizgi: #2F2017;
+}
+/* Sinop */
+html[data-tema="sinop"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13171E; --rgb-kutu: 19, 23, 30;
+  --c-kutu-acik: #181D26;
+  --c-cizgi: #222832; --rgb-cizgi: 34, 40, 50;
+  --c-yosun-derin: #1B1912;
+  --c-yosun-koyu: #2B271A; --rgb-yosun-koyu: 43, 39, 26;
+  --c-yosun: #4F472E; --rgb-yosun: 79, 71, 46;
+  --c-yosun-acik: #736845; --rgb-yosun-acik: 115, 104, 69;
+  --c-kahve-koyu: #161F2F;
+  --c-kahve: #2A4068;
+  --c-sekme-cizgi: #151F31;
+}
+/* Sivas */
+html[data-tema="sivas"] {
+  --c-zemin: #120F0C; --rgb-zemin: 18, 15, 12;
+  --c-panel: #17140F; --rgb-panel: 23, 20, 15;
+  --c-kutu: #1D1914; --rgb-kutu: 29, 25, 20;
+  --c-kutu-acik: #262019;
+  --c-cizgi: #312B23; --rgb-cizgi: 49, 43, 35;
+  --c-yosun-derin: #191B12;
+  --c-yosun-koyu: #282B1A; --rgb-yosun-koyu: 40, 43, 26;
+  --c-yosun: #494F2E; --rgb-yosun: 73, 79, 46;
+  --c-yosun-acik: #6A7246; --rgb-yosun-acik: 106, 114, 70;
+  --c-kahve-koyu: #2E2317;
+  --c-kahve: #654B2D;
+  --c-sekme-cizgi: #302416;
+}
+/* Tekirdağ */
+html[data-tema="tekirdag"] {
+  --c-zemin: #12100C; --rgb-zemin: 18, 16, 12;
+  --c-panel: #18150F; --rgb-panel: 24, 21, 15;
+  --c-kutu: #1E1A13; --rgb-kutu: 30, 26, 19;
+  --c-kutu-acik: #262118;
+  --c-cizgi: #322D22; --rgb-cizgi: 50, 45, 34;
+  --c-yosun-derin: #181B12;
+  --c-yosun-koyu: #262B1A; --rgb-yosun-koyu: 38, 43, 26;
+  --c-yosun: #454F2E; --rgb-yosun: 69, 79, 46;
+  --c-yosun-acik: #657345; --rgb-yosun-acik: 101, 115, 69;
+  --c-kahve-koyu: #2F2716;
+  --c-kahve: #68532A;
+  --c-sekme-cizgi: #312815;
+}
+/* Tokat */
+html[data-tema="tokat"] {
+  --c-zemin: #120D0F; --rgb-zemin: 18, 13, 15;
+  --c-panel: #171013; --rgb-panel: 23, 16, 19;
+  --c-kutu: #1D1418; --rgb-kutu: 29, 20, 24;
+  --c-kutu-acik: #25191F;
+  --c-cizgi: #31232A; --rgb-cizgi: 49, 35, 42;
+  --c-yosun-derin: #1B1312;
+  --c-yosun-koyu: #2B1C1A; --rgb-yosun-koyu: 43, 28, 26;
+  --c-yosun: #4F332E; --rgb-yosun: 79, 51, 46;
+  --c-yosun-acik: #724C46; --rgb-yosun-acik: 114, 76, 70;
+  --c-kahve-koyu: #2D1822;
+  --c-kahve: #632F49;
+  --c-sekme-cizgi: #2F1723;
+}
+/* Trabzon */
+html[data-tema="trabzon"] {
+  --c-zemin: #0C1211; --rgb-zemin: 12, 18, 17;
+  --c-panel: #0F1816; --rgb-panel: 15, 24, 22;
+  --c-kutu: #131E1C; --rgb-kutu: 19, 30, 28;
+  --c-kutu-acik: #182623;
+  --c-cizgi: #23322F; --rgb-cizgi: 35, 50, 47;
+  --c-yosun-derin: #131A14;
+  --c-yosun-koyu: #1B291E; --rgb-yosun-koyu: 27, 41, 30;
+  --c-yosun: #314C35; --rgb-yosun: 49, 76, 53;
+  --c-yosun-acik: #496F50; --rgb-yosun-acik: 73, 111, 80;
+  --c-kahve-koyu: #172E29;
+  --c-kahve: #2C665A;
+  --c-sekme-cizgi: #16302B;
+}
+/* Tunceli */
+html[data-tema="tunceli"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1317; --rgb-panel: 15, 19, 23;
+  --c-kutu: #14181D; --rgb-kutu: 20, 24, 29;
+  --c-kutu-acik: #191E25;
+  --c-cizgi: #232931; --rgb-cizgi: 35, 41, 49;
+  --c-yosun-derin: #131A1A;
+  --c-yosun-koyu: #1B2A29; --rgb-yosun-koyu: 27, 42, 41;
+  --c-yosun: #304D4C; --rgb-yosun: 48, 77, 76;
+  --c-yosun-acik: #496F6E; --rgb-yosun-acik: 73, 111, 110;
+  --c-kahve-koyu: #17202D;
+  --c-kahve: #2E4464;
+  --c-sekme-cizgi: #17202F;
+}
+/* Şanlıurfa */
+html[data-tema="sanliurfa"] {
+  --c-zemin: #0E0D11; --rgb-zemin: 14, 13, 17;
+  --c-panel: #121017; --rgb-panel: 18, 16, 23;
+  --c-kutu: #16141D; --rgb-kutu: 22, 20, 29;
+  --c-kutu-acik: #1C1925;
+  --c-cizgi: #272430; --rgb-cizgi: 39, 36, 48;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2B221A; --rgb-yosun-koyu: 43, 34, 26;
+  --c-yosun: #4F3E2E; --rgb-yosun: 79, 62, 46;
+  --c-yosun-acik: #735C45; --rgb-yosun-acik: 115, 92, 69;
+  --c-kahve-koyu: #1D192C;
+  --c-kahve: #3D3061;
+  --c-sekme-cizgi: #1D182E;
+}
+/* Uşak */
+html[data-tema="usak"] {
+  --c-zemin: #120F0C; --rgb-zemin: 18, 15, 12;
+  --c-panel: #18130F; --rgb-panel: 24, 19, 15;
+  --c-kutu: #1E1813; --rgb-kutu: 30, 24, 19;
+  --c-kutu-acik: #261E18;
+  --c-cizgi: #322922; --rgb-cizgi: 50, 41, 34;
+  --c-yosun-derin: #1B1214;
+  --c-yosun-koyu: #2B1A1D; --rgb-yosun-koyu: 43, 26, 29;
+  --c-yosun: #4F2E35; --rgb-yosun: 79, 46, 53;
+  --c-yosun-acik: #73454E; --rgb-yosun-acik: 115, 69, 78;
+  --c-kahve-koyu: #2F2116;
+  --c-kahve: #68452A;
+  --c-sekme-cizgi: #312115;
+}
+/* Van */
+html[data-tema="van"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1118; --rgb-panel: 15, 17, 24;
+  --c-kutu: #13161E; --rgb-kutu: 19, 22, 30;
+  --c-kutu-acik: #181C26;
+  --c-cizgi: #222632; --rgb-cizgi: 34, 38, 50;
+  --c-yosun-derin: #121A1B;
+  --c-yosun-koyu: #1A292B; --rgb-yosun-koyu: 26, 41, 43;
+  --c-yosun: #2E4B4F; --rgb-yosun: 46, 75, 79;
+  --c-yosun-acik: #456E73; --rgb-yosun-acik: 69, 110, 115;
+  --c-kahve-koyu: #161C2F;
+  --c-kahve: #2A3A67;
+  --c-sekme-cizgi: #151C31;
+}
+/* Yozgat */
+html[data-tema="yozgat"] {
+  --c-zemin: #0D0E11; --rgb-zemin: 13, 14, 17;
+  --c-panel: #101117; --rgb-panel: 16, 17, 23;
+  --c-kutu: #14161D; --rgb-kutu: 20, 22, 29;
+  --c-kutu-acik: #191C25;
+  --c-cizgi: #242631; --rgb-cizgi: 36, 38, 49;
+  --c-yosun-derin: #131A19;
+  --c-yosun-koyu: #1C2928; --rgb-yosun-koyu: 28, 41, 40;
+  --c-yosun: #314C4A; --rgb-yosun: 49, 76, 74;
+  --c-yosun-acik: #4A6E6B; --rgb-yosun-acik: 74, 110, 107;
+  --c-kahve-koyu: #181C2D;
+  --c-kahve: #303A62;
+  --c-sekme-cizgi: #181C2E;
+}
+/* Zonguldak */
+html[data-tema="zonguldak"] {
+  --c-zemin: #110D0D; --rgb-zemin: 17, 13, 13;
+  --c-panel: #161010; --rgb-panel: 22, 16, 16;
+  --c-kutu: #1C1515; --rgb-kutu: 28, 21, 21;
+  --c-kutu-acik: #241A1A;
+  --c-cizgi: #302525; --rgb-cizgi: 48, 37, 37;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B241A; --rgb-yosun-koyu: 43, 36, 26;
+  --c-yosun: #4F422E; --rgb-yosun: 79, 66, 46;
+  --c-yosun-acik: #736245; --rgb-yosun-acik: 115, 98, 69;
+  --c-kahve-koyu: #2B1A1A;
+  --c-kahve: #5E3434;
+  --c-sekme-cizgi: #2D1919;
+}
+/* Aksaray */
+html[data-tema="aksaray"] {
+  --c-zemin: #0E0D12; --rgb-zemin: 14, 13, 18;
+  --c-panel: #121017; --rgb-panel: 18, 16, 23;
+  --c-kutu: #17141D; --rgb-kutu: 23, 20, 29;
+  --c-kutu-acik: #1D1925;
+  --c-cizgi: #272331; --rgb-cizgi: 39, 35, 49;
+  --c-yosun-derin: #1B1214;
+  --c-yosun-koyu: #2B1A1E; --rgb-yosun-koyu: 43, 26, 30;
+  --c-yosun: #4F2E35; --rgb-yosun: 79, 46, 53;
+  --c-yosun-acik: #734550; --rgb-yosun-acik: 115, 69, 80;
+  --c-kahve-koyu: #1E182D;
+  --c-kahve: #3E3062;
+  --c-sekme-cizgi: #1E172F;
+}
+/* Bayburt */
+html[data-tema="bayburt"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1217; --rgb-panel: 15, 18, 23;
+  --c-kutu: #14161D; --rgb-kutu: 20, 22, 29;
+  --c-kutu-acik: #191C25;
+  --c-cizgi: #232731; --rgb-cizgi: 35, 39, 49;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B241A; --rgb-yosun-koyu: 43, 36, 26;
+  --c-yosun: #4F412E; --rgb-yosun: 79, 65, 46;
+  --c-yosun-acik: #736045; --rgb-yosun-acik: 115, 96, 69;
+  --c-kahve-koyu: #171E2D;
+  --c-kahve: #2E3D64;
+  --c-sekme-cizgi: #171E2F;
+}
+/* Karaman */
+html[data-tema="karaman"] {
+  --c-zemin: #120F0C; --rgb-zemin: 18, 15, 12;
+  --c-panel: #18130F; --rgb-panel: 24, 19, 15;
+  --c-kutu: #1E1813; --rgb-kutu: 30, 24, 19;
+  --c-kutu-acik: #261F18;
+  --c-cizgi: #322922; --rgb-cizgi: 50, 41, 34;
+  --c-yosun-derin: #1A1B12;
+  --c-yosun-koyu: #292B1A; --rgb-yosun-koyu: 41, 43, 26;
+  --c-yosun: #4C4F2E; --rgb-yosun: 76, 79, 46;
+  --c-yosun-acik: #6F7345; --rgb-yosun-acik: 111, 115, 69;
+  --c-kahve-koyu: #2F2116;
+  --c-kahve: #68472A;
+  --c-sekme-cizgi: #312215;
+}
+/* Kırıkkale */
+html[data-tema="kirikkale"] {
+  --c-zemin: #100D11; --rgb-zemin: 16, 13, 17;
+  --c-panel: #151017; --rgb-panel: 21, 16, 23;
+  --c-kutu: #1A141D; --rgb-kutu: 26, 20, 29;
+  --c-kutu-acik: #211A25;
+  --c-cizgi: #2D2430; --rgb-cizgi: 45, 36, 48;
+  --c-yosun-derin: #1B1512;
+  --c-yosun-koyu: #2B201A; --rgb-yosun-koyu: 43, 32, 26;
+  --c-yosun: #4F392E; --rgb-yosun: 79, 57, 46;
+  --c-yosun-acik: #735545; --rgb-yosun-acik: 115, 85, 69;
+  --c-kahve-koyu: #26192C;
+  --c-kahve: #533260;
+  --c-sekme-cizgi: #27182E;
+}
+/* Batman */
+html[data-tema="batman"] {
+  --c-zemin: #110D0F; --rgb-zemin: 17, 13, 15;
+  --c-panel: #171014; --rgb-panel: 23, 16, 20;
+  --c-kutu: #1C1519; --rgb-kutu: 28, 21, 25;
+  --c-kutu-acik: #241A20;
+  --c-cizgi: #30242B; --rgb-cizgi: 48, 36, 43;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2A221A; --rgb-yosun-koyu: 42, 34, 26;
+  --c-yosun: #4E3D2F; --rgb-yosun: 78, 61, 47;
+  --c-yosun-acik: #725B47; --rgb-yosun-acik: 114, 91, 71;
+  --c-kahve-koyu: #2B1A24;
+  --c-kahve: #5F334D;
+  --c-sekme-cizgi: #2D1925;
+}
+/* Şırnak */
+html[data-tema="sirnak"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13171E; --rgb-kutu: 19, 23, 30;
+  --c-kutu-acik: #181D26;
+  --c-cizgi: #222732; --rgb-cizgi: 34, 39, 50;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2A261A; --rgb-yosun-koyu: 42, 38, 26;
+  --c-yosun: #4E452F; --rgb-yosun: 78, 69, 47;
+  --c-yosun-acik: #716547; --rgb-yosun-acik: 113, 101, 71;
+  --c-kahve-koyu: #161E2F;
+  --c-kahve: #2B3F67;
+  --c-sekme-cizgi: #151E31;
+}
+/* Bartın */
+html[data-tema="bartin"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1518; --rgb-panel: 15, 21, 24;
+  --c-kutu: #131B1E; --rgb-kutu: 19, 27, 30;
+  --c-kutu-acik: #182226;
+  --c-cizgi: #222D32; --rgb-cizgi: 34, 45, 50;
+  --c-yosun-derin: #1B1412;
+  --c-yosun-koyu: #2B1E1A; --rgb-yosun-koyu: 43, 30, 26;
+  --c-yosun: #4F362E; --rgb-yosun: 79, 54, 46;
+  --c-yosun-acik: #735145; --rgb-yosun-acik: 115, 81, 69;
+  --c-kahve-koyu: #16272F;
+  --c-kahve: #2A5568;
+  --c-sekme-cizgi: #152931;
+}
+/* Ardahan */
+html[data-tema="ardahan"] {
+  --c-zemin: #0D1011; --rgb-zemin: 13, 16, 17;
+  --c-panel: #101517; --rgb-panel: 16, 21, 23;
+  --c-kutu: #141A1D; --rgb-kutu: 20, 26, 29;
+  --c-kutu-acik: #1A2125;
+  --c-cizgi: #242C30; --rgb-cizgi: 36, 44, 48;
+  --c-yosun-derin: #151913;
+  --c-yosun-koyu: #1F281D; --rgb-yosun-koyu: 31, 40, 29;
+  --c-yosun: #384A33; --rgb-yosun: 56, 74, 51;
+  --c-yosun-acik: #536B4D; --rgb-yosun-acik: 83, 107, 77;
+  --c-kahve-koyu: #19262C;
+  --c-kahve: #315161;
+  --c-sekme-cizgi: #18272E;
+}
+/* Iğdır */
+html[data-tema="igdir"] {
+  --c-zemin: #0D0E11; --rgb-zemin: 13, 14, 17;
+  --c-panel: #101117; --rgb-panel: 16, 17, 23;
+  --c-kutu: #14161D; --rgb-kutu: 20, 22, 29;
+  --c-kutu-acik: #191C25;
+  --c-cizgi: #242631; --rgb-cizgi: 36, 38, 49;
+  --c-yosun-derin: #1B1512;
+  --c-yosun-koyu: #2B1F1A; --rgb-yosun-koyu: 43, 31, 26;
+  --c-yosun: #4F372E; --rgb-yosun: 79, 55, 46;
+  --c-yosun-acik: #725246; --rgb-yosun-acik: 114, 82, 70;
+  --c-kahve-koyu: #181C2D;
+  --c-kahve: #303A62;
+  --c-sekme-cizgi: #181C2E;
+}
+/* Yalova */
+html[data-tema="yalova"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1318; --rgb-panel: 15, 19, 24;
+  --c-kutu: #13181E; --rgb-kutu: 19, 24, 30;
+  --c-kutu-acik: #181F26;
+  --c-cizgi: #222A32; --rgb-cizgi: 34, 42, 50;
+  --c-yosun-derin: #131A17;
+  --c-yosun-koyu: #1C2924; --rgb-yosun-koyu: 28, 41, 36;
+  --c-yosun: #314C41; --rgb-yosun: 49, 76, 65;
+  --c-yosun-acik: #4A6E60; --rgb-yosun-acik: 74, 110, 96;
+  --c-kahve-koyu: #16222F;
+  --c-kahve: #2A4967;
+  --c-sekme-cizgi: #152331;
+}
+/* Karabük */
+html[data-tema="karabuk"] {
+  --c-zemin: #0F0C12; --rgb-zemin: 15, 12, 18;
+  --c-panel: #130F17; --rgb-panel: 19, 15, 23;
+  --c-kutu: #18141D; --rgb-kutu: 24, 20, 29;
+  --c-kutu-acik: #1F1925;
+  --c-cizgi: #2A2331; --rgb-cizgi: 42, 35, 49;
+  --c-yosun-derin: #1A1219;
+  --c-yosun-koyu: #2A1B28; --rgb-yosun-koyu: 42, 27, 40;
+  --c-yosun: #4D3049; --rgb-yosun: 77, 48, 73;
+  --c-yosun-acik: #70486B; --rgb-yosun-acik: 112, 72, 107;
+  --c-kahve-koyu: #22172D;
+  --c-kahve: #492E64;
+  --c-sekme-cizgi: #23172F;
+}
+/* Kilis */
+html[data-tema="kilis"] {
+  --c-zemin: #11100D; --rgb-zemin: 17, 16, 13;
+  --c-panel: #171510; --rgb-panel: 23, 21, 16;
+  --c-kutu: #1D1A14; --rgb-kutu: 29, 26, 20;
+  --c-kutu-acik: #25211A;
+  --c-cizgi: #302C24; --rgb-cizgi: 48, 44, 36;
+  --c-yosun-derin: #191A13;
+  --c-yosun-koyu: #27291C; --rgb-yosun-koyu: 39, 41, 28;
+  --c-yosun: #474B32; --rgb-yosun: 71, 75, 50;
+  --c-yosun-acik: #676E4A; --rgb-yosun-acik: 103, 110, 74;
+  --c-kahve-koyu: #2C2619;
+  --c-kahve: #615131;
+  --c-sekme-cizgi: #2E2718;
+}
+/* Osmaniye */
+html[data-tema="osmaniye"] {
+  --c-zemin: #110F0D; --rgb-zemin: 17, 15, 13;
+  --c-panel: #161310; --rgb-panel: 22, 19, 16;
+  --c-kutu: #1C1815; --rgb-kutu: 28, 24, 21;
+  --c-kutu-acik: #241F1A;
+  --c-cizgi: #2F2A25; --rgb-cizgi: 47, 42, 37;
+  --c-yosun-derin: #1A1B12;
+  --c-yosun-koyu: #292B1A; --rgb-yosun-koyu: 41, 43, 26;
+  --c-yosun: #4B4F2E; --rgb-yosun: 75, 79, 46;
+  --c-yosun-acik: #6C7246; --rgb-yosun-acik: 108, 114, 70;
+  --c-kahve-koyu: #2B221A;
+  --c-kahve: #5E4934;
+  --c-sekme-cizgi: #2C231A;
+}
+/* Düzce */
+html[data-tema="duzce"] {
+  --c-zemin: #0C1112; --rgb-zemin: 12, 17, 18;
+  --c-panel: #0F1618; --rgb-panel: 15, 22, 24;
+  --c-kutu: #131C1E; --rgb-kutu: 19, 28, 30;
+  --c-kutu-acik: #182426;
+  --c-cizgi: #222F32; --rgb-cizgi: 34, 47, 50;
+  --c-yosun-derin: #121A17;
+  --c-yosun-koyu: #1B2A23; --rgb-yosun-koyu: 27, 42, 35;
+  --c-yosun: #304D3F; --rgb-yosun: 48, 77, 63;
+  --c-yosun-acik: #48705D; --rgb-yosun-acik: 72, 112, 93;
+  --c-kahve-koyu: #162B2F;
+  --c-kahve: #2A5D68;
+  --c-sekme-cizgi: #152C31;
+}
+/* Bauhaus */
+html[data-tema="bauhaus"] {
+  --c-zemin: #12100C; --rgb-zemin: 18, 16, 12;
+  --c-panel: #18150F; --rgb-panel: 24, 21, 15;
+  --c-kutu: #1E1A13; --rgb-kutu: 30, 26, 19;
+  --c-kutu-acik: #262118;
+  --c-cizgi: #322D22; --rgb-cizgi: 50, 45, 34;
+  --c-yosun-derin: #1B1312;
+  --c-yosun-koyu: #2B1C1A; --rgb-yosun-koyu: 43, 28, 26;
+  --c-yosun: #4E322F; --rgb-yosun: 78, 50, 47;
+  --c-yosun-acik: #724B46; --rgb-yosun-acik: 114, 75, 70;
+  --c-kahve-koyu: #2F2716;
+  --c-kahve: #68532A;
+  --c-sekme-cizgi: #312815;
+}
+/* Kırmızı Mavi Sarı */
+html[data-tema="birincilrenk"] {
+  --c-zemin: #12100C; --rgb-zemin: 18, 16, 12;
+  --c-panel: #17150F; --rgb-panel: 23, 21, 15;
+  --c-kutu: #1D1B14; --rgb-kutu: 29, 27, 20;
+  --c-kutu-acik: #262219;
+  --c-cizgi: #312E23; --rgb-cizgi: 49, 46, 35;
+  --c-yosun-derin: #1B1312;
+  --c-yosun-koyu: #2B1B1A; --rgb-yosun-koyu: 43, 27, 26;
+  --c-yosun: #4F302E; --rgb-yosun: 79, 48, 46;
+  --c-yosun-acik: #724946; --rgb-yosun-acik: 114, 73, 70;
+  --c-kahve-koyu: #2E2817;
+  --c-kahve: #65572D;
+  --c-sekme-cizgi: #302916;
+}
+/* Art Deko */
+html[data-tema="artdeko"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1517; --rgb-panel: 15, 21, 23;
+  --c-kutu: #141A1D; --rgb-kutu: 20, 26, 29;
+  --c-kutu-acik: #192125;
+  --c-cizgi: #232C31; --rgb-cizgi: 35, 44, 49;
+  --c-yosun-derin: #1A1812;
+  --c-yosun-koyu: #2A251B; --rgb-yosun-koyu: 42, 37, 27;
+  --c-yosun: #4E442F; --rgb-yosun: 78, 68, 47;
+  --c-yosun-acik: #716447; --rgb-yosun-acik: 113, 100, 71;
+  --c-kahve-koyu: #17262D;
+  --c-kahve: #2E5264;
+  --c-sekme-cizgi: #17272F;
+}
+/* Pop Art */
+html[data-tema="popart"] {
+  --c-zemin: #12110C; --rgb-zemin: 18, 17, 12;
+  --c-panel: #18160F; --rgb-panel: 24, 22, 15;
+  --c-kutu: #1E1C13; --rgb-kutu: 30, 28, 19;
+  --c-kutu-acik: #262418;
+  --c-cizgi: #322F22; --rgb-cizgi: 50, 47, 34;
+  --c-yosun-derin: #1B1213;
+  --c-yosun-koyu: #2B1A1D; --rgb-yosun-koyu: 43, 26, 29;
+  --c-yosun: #4F2E33; --rgb-yosun: 79, 46, 51;
+  --c-yosun-acik: #73454D; --rgb-yosun-acik: 115, 69, 77;
+  --c-kahve-koyu: #2F2A16;
+  --c-kahve: #685C2A;
+  --c-sekme-cizgi: #312C15;
+}
+/* Op Art */
+html[data-tema="opart"] {
+  --c-zemin: #110D0D; --rgb-zemin: 17, 13, 13;
+  --c-panel: #161111; --rgb-panel: 22, 17, 17;
+  --c-kutu: #1B1616; --rgb-kutu: 27, 22, 22;
+  --c-kutu-acik: #231B1B;
+  --c-cizgi: #2E2626; --rgb-cizgi: 46, 38, 38;
+  --c-yosun-derin: #191714;
+  --c-yosun-koyu: #27241E; --rgb-yosun-koyu: 39, 36, 30;
+  --c-yosun: #474136; --rgb-yosun: 71, 65, 54;
+  --c-yosun-acik: #685F51; --rgb-yosun-acik: 104, 95, 81;
+  --c-kahve-koyu: #291C1C;
+  --c-kahve: #5A3838;
+  --c-sekme-cizgi: #2B1B1B;
+}
+/* Noktacı Park */
+html[data-tema="noktaci"] {
+  --c-zemin: #0D110D; --rgb-zemin: 13, 17, 13;
+  --c-panel: #101710; --rgb-panel: 16, 23, 16;
+  --c-kutu: #141D14; --rgb-kutu: 20, 29, 20;
+  --c-kutu-acik: #1A251A;
+  --c-cizgi: #243024; --rgb-cizgi: 36, 48, 36;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B231A; --rgb-yosun-koyu: 43, 35, 26;
+  --c-yosun: #4F402E; --rgb-yosun: 79, 64, 46;
+  --c-yosun-acik: #735E45; --rgb-yosun-acik: 115, 94, 69;
+  --c-kahve-koyu: #192C19;
+  --c-kahve: #326032;
+  --c-sekme-cizgi: #182E18;
+}
+/* Girdaplı Gece */
+html[data-tema="firca"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1118; --rgb-panel: 15, 17, 24;
+  --c-kutu: #13161E; --rgb-kutu: 19, 22, 30;
+  --c-kutu-acik: #181C26;
+  --c-cizgi: #222632; --rgb-cizgi: 34, 38, 50;
+  --c-yosun-derin: #1B1912;
+  --c-yosun-koyu: #2B271A; --rgb-yosun-koyu: 43, 39, 26;
+  --c-yosun: #4F482E; --rgb-yosun: 79, 72, 46;
+  --c-yosun-acik: #736945; --rgb-yosun-acik: 115, 105, 69;
+  --c-kahve-koyu: #161C2F;
+  --c-kahve: #2A3A68;
+  --c-sekme-cizgi: #151C31;
+}
+/* Kübist Gitar */
+html[data-tema="kubizm"] {
+  --c-zemin: #120F0C; --rgb-zemin: 18, 15, 12;
+  --c-panel: #171410; --rgb-panel: 23, 20, 16;
+  --c-kutu: #1D1914; --rgb-kutu: 29, 25, 20;
+  --c-kutu-acik: #252019;
+  --c-cizgi: #312B23; --rgb-cizgi: 49, 43, 35;
+  --c-yosun-derin: #131719;
+  --c-yosun-koyu: #1D2428; --rgb-yosun-koyu: 29, 36, 40;
+  --c-yosun: #33424A; --rgb-yosun: 51, 66, 74;
+  --c-yosun-acik: #4D606B; --rgb-yosun-acik: 77, 96, 107;
+  --c-kahve-koyu: #2D2318;
+  --c-kahve: #634C2E;
+  --c-sekme-cizgi: #2F2417;
+}
+/* Yalın Biçimler */
+html[data-tema="yalinbicim"] {
+  --c-zemin: #12100C; --rgb-zemin: 18, 16, 12;
+  --c-panel: #17150F; --rgb-panel: 23, 21, 15;
+  --c-kutu: #1D1B14; --rgb-kutu: 29, 27, 20;
+  --c-kutu-acik: #262219;
+  --c-cizgi: #312E23; --rgb-cizgi: 49, 46, 35;
+  --c-yosun-derin: #1B1312;
+  --c-yosun-koyu: #2A1B1A; --rgb-yosun-koyu: 42, 27, 26;
+  --c-yosun: #4E302F; --rgb-yosun: 78, 48, 47;
+  --c-yosun-acik: #724947; --rgb-yosun-acik: 114, 73, 71;
+  --c-kahve-koyu: #2E2817;
+  --c-kahve: #64572D;
+  --c-sekme-cizgi: #2F2916;
+}
+/* Üçgen Dağlar */
+html[data-tema="ucgenler"] {
+  --c-zemin: #0C0D12; --rgb-zemin: 12, 13, 18;
+  --c-panel: #0F1118; --rgb-panel: 15, 17, 24;
+  --c-kutu: #13161E; --rgb-kutu: 19, 22, 30;
+  --c-kutu-acik: #181B26;
+  --c-cizgi: #232632; --rgb-cizgi: 35, 38, 50;
+  --c-yosun-derin: #1B1412;
+  --c-yosun-koyu: #2B1D1A; --rgb-yosun-koyu: 43, 29, 26;
+  --c-yosun: #4F332E; --rgb-yosun: 79, 51, 46;
+  --c-yosun-acik: #734D46; --rgb-yosun-acik: 115, 77, 70;
+  --c-kahve-koyu: #171C2E;
+  --c-kahve: #2C3966;
+  --c-sekme-cizgi: #161C30;
+}
+/* Kat Kat Kâğıt */
+html[data-tema="katikagit"] {
+  --c-zemin: #0C1112; --rgb-zemin: 12, 17, 18;
+  --c-panel: #0F1618; --rgb-panel: 15, 22, 24;
+  --c-kutu: #131C1E; --rgb-kutu: 19, 28, 30;
+  --c-kutu-acik: #182326;
+  --c-cizgi: #222F32; --rgb-cizgi: 34, 47, 50;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B251A; --rgb-yosun-koyu: 43, 37, 26;
+  --c-yosun: #4F432E; --rgb-yosun: 79, 67, 46;
+  --c-yosun-acik: #736245; --rgb-yosun-acik: 115, 98, 69;
+  --c-kahve-koyu: #162A2E;
+  --c-kahve: #2B5B67;
+  --c-sekme-cizgi: #152B30;
+}
+/* Yırtık Kâğıt Kolaj */
+html[data-tema="kolaj"] {
+  --c-zemin: #12100C; --rgb-zemin: 18, 16, 12;
+  --c-panel: #18150F; --rgb-panel: 24, 21, 15;
+  --c-kutu: #1D1A13; --rgb-kutu: 29, 26, 19;
+  --c-kutu-acik: #262118;
+  --c-cizgi: #322D23; --rgb-cizgi: 50, 45, 35;
+  --c-yosun-derin: #1B1412;
+  --c-yosun-koyu: #2B1D1A; --rgb-yosun-koyu: 43, 29, 26;
+  --c-yosun: #4F342E; --rgb-yosun: 79, 52, 46;
+  --c-yosun-acik: #734E46; --rgb-yosun-acik: 115, 78, 70;
+  --c-kahve-koyu: #2E2617;
+  --c-kahve: #65522C;
+  --c-sekme-cizgi: #302716;
+}
+/* Linol Baskı */
+html[data-tema="linol"] {
+  --c-zemin: #12100C; --rgb-zemin: 18, 16, 12;
+  --c-panel: #18150F; --rgb-panel: 24, 21, 15;
+  --c-kutu: #1E1A13; --rgb-kutu: 30, 26, 19;
+  --c-kutu-acik: #262118;
+  --c-cizgi: #322D22; --rgb-cizgi: 50, 45, 34;
+  --c-yosun-derin: #1B1312;
+  --c-yosun-koyu: #2B1C1A; --rgb-yosun-koyu: 43, 28, 26;
+  --c-yosun: #4E322F; --rgb-yosun: 78, 50, 47;
+  --c-yosun-acik: #724A46; --rgb-yosun-acik: 114, 74, 70;
+  --c-kahve-koyu: #2F2716;
+  --c-kahve: #67532A;
+  --c-sekme-cizgi: #312815;
+}
+/* Kara Tahta */
+html[data-tema="tebesir"] {
+  --c-zemin: #0D110F; --rgb-zemin: 13, 17, 15;
+  --c-panel: #101713; --rgb-panel: 16, 23, 19;
+  --c-kutu: #141D18; --rgb-kutu: 20, 29, 24;
+  --c-kutu-acik: #1A251E;
+  --c-cizgi: #243029; --rgb-cizgi: 36, 48, 41;
+  --c-yosun-derin: #1A1A13;
+  --c-yosun-koyu: #29291C; --rgb-yosun-koyu: 41, 41, 28;
+  --c-yosun: #4A4A33; --rgb-yosun: 74, 74, 51;
+  --c-yosun-acik: #6C6C4C; --rgb-yosun-acik: 108, 108, 76;
+  --c-kahve-koyu: #192C21;
+  --c-kahve: #316044;
+  --c-sekme-cizgi: #182E21;
+}
+/* Mavi Kopya */
+html[data-tema="mavikopya"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13171E; --rgb-kutu: 19, 23, 30;
+  --c-kutu-acik: #181E26;
+  --c-cizgi: #222832; --rgb-cizgi: 34, 40, 50;
+  --c-yosun-derin: #121B1B;
+  --c-yosun-koyu: #1A2B2B; --rgb-yosun-koyu: 26, 43, 43;
+  --c-yosun: #2E4F4E; --rgb-yosun: 46, 79, 78;
+  --c-yosun-acik: #457372; --rgb-yosun-acik: 69, 115, 114;
+  --c-kahve-koyu: #16202F;
+  --c-kahve: #2A4268;
+  --c-sekme-cizgi: #152031;
+}
+/* Kanaviçe */
+html[data-tema="kanavice"] {
+  --c-zemin: #12100C; --rgb-zemin: 18, 16, 12;
+  --c-panel: #18150F; --rgb-panel: 24, 21, 15;
+  --c-kutu: #1E1A13; --rgb-kutu: 30, 26, 19;
+  --c-kutu-acik: #262118;
+  --c-cizgi: #322C22; --rgb-cizgi: 50, 44, 34;
+  --c-yosun-derin: #1A1314;
+  --c-yosun-koyu: #2A1B1D; --rgb-yosun-koyu: 42, 27, 29;
+  --c-yosun: #4D3034; --rgb-yosun: 77, 48, 52;
+  --c-yosun-acik: #70484E; --rgb-yosun-acik: 112, 72, 78;
+  --c-kahve-koyu: #2F2616;
+  --c-kahve: #68522A;
+  --c-sekme-cizgi: #312715;
+}
+/* Siyah Figür */
+html[data-tema="siyahfigur"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #18120F; --rgb-panel: 24, 18, 15;
+  --c-kutu: #1E1713; --rgb-kutu: 30, 23, 19;
+  --c-kutu-acik: #261D18;
+  --c-cizgi: #322822; --rgb-cizgi: 50, 40, 34;
+  --c-yosun-derin: #191415;
+  --c-yosun-koyu: #281D20; --rgb-yosun-koyu: 40, 29, 32;
+  --c-yosun: #49343A; --rgb-yosun: 73, 52, 58;
+  --c-yosun-acik: #6A4E56; --rgb-yosun-acik: 106, 78, 86;
+  --c-kahve-koyu: #2F1F16;
+  --c-kahve: #683F2A;
+  --c-sekme-cizgi: #311F15;
+}
+/* Papirüs */
+html[data-tema="papirus"] {
+  --c-zemin: #12100C; --rgb-zemin: 18, 16, 12;
+  --c-panel: #18150F; --rgb-panel: 24, 21, 15;
+  --c-kutu: #1E1A13; --rgb-kutu: 30, 26, 19;
+  --c-kutu-acik: #262218;
+  --c-cizgi: #322D22; --rgb-cizgi: 50, 45, 34;
+  --c-yosun-derin: #13191A;
+  --c-yosun-koyu: #1B272A; --rgb-yosun-koyu: 27, 39, 42;
+  --c-yosun: #30474D; --rgb-yosun: 48, 71, 77;
+  --c-yosun-acik: #486870; --rgb-yosun-acik: 72, 104, 112;
+  --c-kahve-koyu: #2F2716;
+  --c-kahve: #68542A;
+  --c-sekme-cizgi: #312815;
+}
+/* Minyatür Bahçe */
+html[data-tema="minyatur"] {
+  --c-zemin: #0C1112; --rgb-zemin: 12, 17, 18;
+  --c-panel: #0F1618; --rgb-panel: 15, 22, 24;
+  --c-kutu: #131B1E; --rgb-kutu: 19, 27, 30;
+  --c-kutu-acik: #182326;
+  --c-cizgi: #222E32; --rgb-cizgi: 34, 46, 50;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B261A; --rgb-yosun-koyu: 43, 38, 26;
+  --c-yosun: #4F452E; --rgb-yosun: 79, 69, 46;
+  --c-yosun-acik: #726546; --rgb-yosun-acik: 114, 101, 70;
+  --c-kahve-koyu: #16292F;
+  --c-kahve: #2A5968;
+  --c-sekme-cizgi: #152A31;
+}
+/* Suluboya */
+html[data-tema="suluboya"] {
+  --c-zemin: #12100C; --rgb-zemin: 18, 16, 12;
+  --c-panel: #18150F; --rgb-panel: 24, 21, 15;
+  --c-kutu: #1E1A13; --rgb-kutu: 30, 26, 19;
+  --c-kutu-acik: #262118;
+  --c-cizgi: #322D22; --rgb-cizgi: 50, 45, 34;
+  --c-yosun-derin: #1A1315;
+  --c-yosun-koyu: #2A1B20; --rgb-yosun-koyu: 42, 27, 32;
+  --c-yosun: #4D303A; --rgb-yosun: 77, 48, 58;
+  --c-yosun-acik: #704856; --rgb-yosun-acik: 112, 72, 86;
+  --c-kahve-koyu: #2F2716;
+  --c-kahve: #68532A;
+  --c-sekme-cizgi: #312815;
+}
+/* Güneş Taşı */
+html[data-tema="aztek"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #171210; --rgb-panel: 23, 18, 16;
+  --c-kutu: #1D1714; --rgb-kutu: 29, 23, 20;
+  --c-kutu-acik: #251D19;
+  --c-cizgi: #312823; --rgb-cizgi: 49, 40, 35;
+  --c-yosun-derin: #131A19;
+  --c-yosun-koyu: #1C2927; --rgb-yosun-koyu: 28, 41, 39;
+  --c-yosun: #314C48; --rgb-yosun: 49, 76, 72;
+  --c-yosun-acik: #4A6E69; --rgb-yosun-acik: 74, 110, 105;
+  --c-kahve-koyu: #2D2018;
+  --c-kahve: #63422E;
+  --c-sekme-cizgi: #2F2017;
+}
+/* Kelt Düğümü */
+html[data-tema="kelt"] {
+  --c-zemin: #0C1210; --rgb-zemin: 12, 18, 16;
+  --c-panel: #0F1815; --rgb-panel: 15, 24, 21;
+  --c-kutu: #131E1A; --rgb-kutu: 19, 30, 26;
+  --c-kutu-acik: #182621;
+  --c-cizgi: #22322D; --rgb-cizgi: 34, 50, 45;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B261A; --rgb-yosun-koyu: 43, 38, 26;
+  --c-yosun: #4F452E; --rgb-yosun: 79, 69, 46;
+  --c-yosun-acik: #736545; --rgb-yosun-acik: 115, 101, 69;
+  --c-kahve-koyu: #162F27;
+  --c-kahve: #2A6853;
+  --c-sekme-cizgi: #153128;
+}
+/* Çöl Noktaları */
+html[data-tema="noktalisanat"] {
+  --c-zemin: #120D0C; --rgb-zemin: 18, 13, 12;
+  --c-panel: #18100F; --rgb-panel: 24, 16, 15;
+  --c-kutu: #1E1513; --rgb-kutu: 30, 21, 19;
+  --c-kutu-acik: #261A18;
+  --c-cizgi: #322522; --rgb-cizgi: 50, 37, 34;
+  --c-yosun-derin: #1B1912;
+  --c-yosun-koyu: #2B271A; --rgb-yosun-koyu: 43, 39, 26;
+  --c-yosun: #4F482E; --rgb-yosun: 79, 72, 46;
+  --c-yosun-acik: #736945; --rgb-yosun-acik: 115, 105, 69;
+  --c-kahve-koyu: #2F1A16;
+  --c-kahve: #68342A;
+  --c-sekme-cizgi: #311915;
+}
+/* Kırkyama */
+html[data-tema="kirkyama"] {
+  --c-zemin: #120D12; --rgb-zemin: 18, 13, 18;
+  --c-panel: #171017; --rgb-panel: 23, 16, 23;
+  --c-kutu: #1D141D; --rgb-kutu: 29, 20, 29;
+  --c-kutu-acik: #251925;
+  --c-cizgi: #312431; --rgb-cizgi: 49, 36, 49;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B231A; --rgb-yosun-koyu: 43, 35, 26;
+  --c-yosun: #4F3F2E; --rgb-yosun: 79, 63, 46;
+  --c-yosun-acik: #735D45; --rgb-yosun-acik: 115, 93, 69;
+  --c-kahve-koyu: #2D182D;
+  --c-kahve: #623062;
+  --c-sekme-cizgi: #2E182E;
+}
+/* Mağara Resmi */
+html[data-tema="magararesmi"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #18120F; --rgb-panel: 24, 18, 15;
+  --c-kutu: #1E1713; --rgb-kutu: 30, 23, 19;
+  --c-kutu-acik: #261E18;
+  --c-cizgi: #322822; --rgb-cizgi: 50, 40, 34;
+  --c-yosun-derin: #1A1B12;
+  --c-yosun-koyu: #2A2A1A; --rgb-yosun-koyu: 42, 42, 26;
+  --c-yosun: #4D4E2F; --rgb-yosun: 77, 78, 47;
+  --c-yosun-acik: #707247; --rgb-yosun-acik: 112, 114, 71;
+  --c-kahve-koyu: #2F2016;
+  --c-kahve: #68432A;
+  --c-sekme-cizgi: #312015;
+}
+/* Origami Göğü */
+html[data-tema="origami"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #17120F; --rgb-panel: 23, 18, 15;
+  --c-kutu: #1D1714; --rgb-kutu: 29, 23, 20;
+  --c-kutu-acik: #251D19;
+  --c-cizgi: #312823; --rgb-cizgi: 49, 40, 35;
+  --c-yosun-derin: #1A1215;
+  --c-yosun-koyu: #2A1B1F; --rgb-yosun-koyu: 42, 27, 31;
+  --c-yosun: #4E2F38; --rgb-yosun: 78, 47, 56;
+  --c-yosun-acik: #714754; --rgb-yosun-acik: 113, 71, 84;
+  --c-kahve-koyu: #2D1F17;
+  --c-kahve: #64402E;
+  --c-sekme-cizgi: #2F1F16;
+}
+/* Grafiti Duvarı */
+html[data-tema="grafiti"] {
+  --c-zemin: #110D0F; --rgb-zemin: 17, 13, 15;
+  --c-panel: #171013; --rgb-panel: 23, 16, 19;
+  --c-kutu: #1C1518; --rgb-kutu: 28, 21, 24;
+  --c-kutu-acik: #241A1F;
+  --c-cizgi: #30242A; --rgb-cizgi: 48, 36, 42;
+  --c-yosun-derin: #121B19;
+  --c-yosun-koyu: #1A2A27; --rgb-yosun-koyu: 26, 42, 39;
+  --c-yosun: #2F4E48; --rgb-yosun: 47, 78, 72;
+  --c-yosun-acik: #477269; --rgb-yosun-acik: 71, 114, 105;
+  --c-kahve-koyu: #2B1A22;
+  --c-kahve: #5E3349;
+  --c-sekme-cizgi: #2D1923;
+}
+/* Kum Mandalası */
+html[data-tema="kummandala"] {
+  --c-zemin: #110D10; --rgb-zemin: 17, 13, 16;
+  --c-panel: #171015; --rgb-panel: 23, 16, 21;
+  --c-kutu: #1D141B; --rgb-kutu: 29, 20, 27;
+  --c-kutu-acik: #251A22;
+  --c-cizgi: #30242D; --rgb-cizgi: 48, 36, 45;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B241A; --rgb-yosun-koyu: 43, 36, 26;
+  --c-yosun: #4F422E; --rgb-yosun: 79, 66, 46;
+  --c-yosun-acik: #736145; --rgb-yosun-acik: 115, 97, 69;
+  --c-kahve-koyu: #2C1927;
+  --c-kahve: #613155;
+  --c-sekme-cizgi: #2E1828;
+}
+/* Harf Yağmuru Simidi */
+html[data-tema="ascii"] {
+  --c-zemin: #0D0D11; --rgb-zemin: 13, 13, 17;
+  --c-panel: #101016; --rgb-panel: 16, 16, 22;
+  --c-kutu: #15151C; --rgb-kutu: 21, 21, 28;
+  --c-kutu-acik: #1A1A24;
+  --c-cizgi: #252530; --rgb-cizgi: 37, 37, 48;
+  --c-yosun-derin: #121B16;
+  --c-yosun-koyu: #1A2B21; --rgb-yosun-koyu: 26, 43, 33;
+  --c-yosun: #2E4F3C; --rgb-yosun: 46, 79, 60;
+  --c-yosun-acik: #467259; --rgb-yosun-acik: 70, 114, 89;
+  --c-kahve-koyu: #1A1A2B;
+  --c-kahve: #34345E;
+  --c-sekme-cizgi: #19192D;
+}
+/* Memfis 80’ler */
+html[data-tema="memfis"] {
+  --c-zemin: #120C0D; --rgb-zemin: 18, 12, 13;
+  --c-panel: #180F10; --rgb-panel: 24, 15, 16;
+  --c-kutu: #1E1315; --rgb-kutu: 30, 19, 21;
+  --c-kutu-acik: #26181A;
+  --c-cizgi: #322225; --rgb-cizgi: 50, 34, 37;
+  --c-yosun-derin: #131A1A;
+  --c-yosun-koyu: #1B2A29; --rgb-yosun-koyu: 27, 42, 41;
+  --c-yosun: #304D4B; --rgb-yosun: 48, 77, 75;
+  --c-yosun-acik: #48706E; --rgb-yosun-acik: 72, 112, 110;
+  --c-kahve-koyu: #2F161A;
+  --c-kahve: #682A35;
+  --c-sekme-cizgi: #31151A;
+}
+/* Sekiz Bit Koşu */
+html[data-tema="platform"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13171E; --rgb-kutu: 19, 23, 30;
+  --c-kutu-acik: #181E26;
+  --c-cizgi: #222832; --rgb-cizgi: 34, 40, 50;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2B211A; --rgb-yosun-koyu: 43, 33, 26;
+  --c-yosun: #4F3C2E; --rgb-yosun: 79, 60, 46;
+  --c-yosun-acik: #735845; --rgb-yosun-acik: 115, 88, 69;
+  --c-kahve-koyu: #16202F;
+  --c-kahve: #2A4268;
+  --c-sekme-cizgi: #152031;
+}
+/* Uzay İstilası */
+html[data-tema="istila"] {
+  --c-zemin: #0C0C12; --rgb-zemin: 12, 12, 18;
+  --c-panel: #0F0F18; --rgb-panel: 15, 15, 24;
+  --c-kutu: #13131E; --rgb-kutu: 19, 19, 30;
+  --c-kutu-acik: #181826;
+  --c-cizgi: #222232; --rgb-cizgi: 34, 34, 50;
+  --c-yosun-derin: #121B14;
+  --c-yosun-koyu: #1A2B1E; --rgb-yosun-koyu: 26, 43, 30;
+  --c-yosun: #2E4F36; --rgb-yosun: 46, 79, 54;
+  --c-yosun-acik: #457350; --rgb-yosun-acik: 69, 115, 80;
+  --c-kahve-koyu: #16162F;
+  --c-kahve: #2A2A68;
+  --c-sekme-cizgi: #151531;
+}
+/* İki Raket Bir Top */
+html[data-tema="ikiraket"] {
+  --c-zemin: #0D0F11; --rgb-zemin: 13, 15, 17;
+  --c-panel: #101317; --rgb-panel: 16, 19, 23;
+  --c-kutu: #14181D; --rgb-kutu: 20, 24, 29;
+  --c-kutu-acik: #1A1F24;
+  --c-cizgi: #242A30; --rgb-cizgi: 36, 42, 48;
+  --c-yosun-derin: #191414;
+  --c-yosun-koyu: #271E1E; --rgb-yosun-koyu: 39, 30, 30;
+  --c-yosun: #473636; --rgb-yosun: 71, 54, 54;
+  --c-yosun-acik: #685151; --rgb-yosun-acik: 104, 81, 81;
+  --c-kahve-koyu: #19222C;
+  --c-kahve: #324960;
+  --c-sekme-cizgi: #18232D;
+}
+/* Termal Kamera */
+html[data-tema="termal"] {
+  --c-zemin: #0D0C12; --rgb-zemin: 13, 12, 18;
+  --c-panel: #100F18; --rgb-panel: 16, 15, 24;
+  --c-kutu: #15131E; --rgb-kutu: 21, 19, 30;
+  --c-kutu-acik: #1A1826;
+  --c-cizgi: #252232; --rgb-cizgi: 37, 34, 50;
+  --c-yosun-derin: #1B1512;
+  --c-yosun-koyu: #2B201A; --rgb-yosun-koyu: 43, 32, 26;
+  --c-yosun: #4F392E; --rgb-yosun: 79, 57, 46;
+  --c-yosun-acik: #735545; --rgb-yosun-acik: 115, 85, 69;
+  --c-kahve-koyu: #1A162F;
+  --c-kahve: #352A68;
+  --c-sekme-cizgi: #1A1531;
+}
+/* Röntgen */
+html[data-tema="rontgen"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1318; --rgb-panel: 15, 19, 24;
+  --c-kutu: #13181E; --rgb-kutu: 19, 24, 30;
+  --c-kutu-acik: #181F26;
+  --c-cizgi: #222A32; --rgb-cizgi: 34, 42, 50;
+  --c-yosun-derin: #121B1A;
+  --c-yosun-koyu: #1A2B29; --rgb-yosun-koyu: 26, 43, 41;
+  --c-yosun: #2E4F4B; --rgb-yosun: 46, 79, 75;
+  --c-yosun-acik: #45736D; --rgb-yosun-acik: 69, 115, 109;
+  --c-kahve-koyu: #16222F;
+  --c-kahve: #2A4968;
+  --c-sekme-cizgi: #152331;
+}
+/* Gece Görüşü */
+html[data-tema="gecegorus"] {
+  --c-zemin: #0C120E; --rgb-zemin: 12, 18, 14;
+  --c-panel: #0F1812; --rgb-panel: 15, 24, 18;
+  --c-kutu: #131E17; --rgb-kutu: 19, 30, 23;
+  --c-kutu-acik: #18261D;
+  --c-cizgi: #223228; --rgb-cizgi: 34, 50, 40;
+  --c-yosun-derin: #141B12;
+  --c-yosun-koyu: #1E2B1A; --rgb-yosun-koyu: 30, 43, 26;
+  --c-yosun: #364F2E; --rgb-yosun: 54, 79, 46;
+  --c-yosun-acik: #517345; --rgb-yosun-acik: 81, 115, 69;
+  --c-kahve-koyu: #162F1F;
+  --c-kahve: #2A6841;
+  --c-sekme-cizgi: #15311F;
+}
+/* Radar Odası */
+html[data-tema="radar"] {
+  --c-zemin: #0C1210; --rgb-zemin: 12, 18, 16;
+  --c-panel: #0F1815; --rgb-panel: 15, 24, 21;
+  --c-kutu: #131E1A; --rgb-kutu: 19, 30, 26;
+  --c-kutu-acik: #182621;
+  --c-cizgi: #22322D; --rgb-cizgi: 34, 50, 45;
+  --c-yosun-derin: #121B12;
+  --c-yosun-koyu: #1A2B1A; --rgb-yosun-koyu: 26, 43, 26;
+  --c-yosun: #2E4F2F; --rgb-yosun: 46, 79, 47;
+  --c-yosun-acik: #457347; --rgb-yosun-acik: 69, 115, 71;
+  --c-kahve-koyu: #162F27;
+  --c-kahve: #2A6853;
+  --c-sekme-cizgi: #153128;
+}
+/* Sonar */
+html[data-tema="sonar"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1418; --rgb-panel: 15, 20, 24;
+  --c-kutu: #13191E; --rgb-kutu: 19, 25, 30;
+  --c-kutu-acik: #182026;
+  --c-cizgi: #222B32; --rgb-cizgi: 34, 43, 50;
+  --c-yosun-derin: #121B19;
+  --c-yosun-koyu: #1A2B28; --rgb-yosun-koyu: 26, 43, 40;
+  --c-yosun: #2E4F49; --rgb-yosun: 46, 79, 73;
+  --c-yosun-acik: #45736A; --rgb-yosun-acik: 69, 115, 106;
+  --c-kahve-koyu: #16242F;
+  --c-kahve: #2A4C68;
+  --c-sekme-cizgi: #152431;
+}
+/* Osiloskop */
+html[data-tema="osiloskop"] {
+  --c-zemin: #0D1111; --rgb-zemin: 13, 17, 17;
+  --c-panel: #101717; --rgb-panel: 16, 23, 23;
+  --c-kutu: #141D1D; --rgb-kutu: 20, 29, 29;
+  --c-kutu-acik: #192525;
+  --c-cizgi: #243030; --rgb-cizgi: 36, 48, 48;
+  --c-yosun-derin: #121B16;
+  --c-yosun-koyu: #1A2B22; --rgb-yosun-koyu: 26, 43, 34;
+  --c-yosun: #2E4F3F; --rgb-yosun: 46, 79, 63;
+  --c-yosun-acik: #45735C; --rgb-yosun-acik: 69, 115, 92;
+  --c-kahve-koyu: #192C2C;
+  --c-kahve: #306161;
+  --c-sekme-cizgi: #182E2E;
+}
+/* Ekolayzır */
+html[data-tema="ekolayzir"] {
+  --c-zemin: #0E0C12; --rgb-zemin: 14, 12, 18;
+  --c-panel: #110F18; --rgb-panel: 17, 15, 24;
+  --c-kutu: #16131E; --rgb-kutu: 22, 19, 30;
+  --c-kutu-acik: #1C1826;
+  --c-cizgi: #262232; --rgb-cizgi: 38, 34, 50;
+  --c-yosun-derin: #1B1217;
+  --c-yosun-koyu: #2B1A23; --rgb-yosun-koyu: 43, 26, 35;
+  --c-yosun: #4F2E3F; --rgb-yosun: 79, 46, 63;
+  --c-yosun-acik: #73455D; --rgb-yosun-acik: 115, 69, 93;
+  --c-kahve-koyu: #1C162F;
+  --c-kahve: #3A2A68;
+  --c-sekme-cizgi: #1C1531;
+}
+/* Hava Haritası */
+html[data-tema="havaharitasi"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1318; --rgb-panel: 15, 19, 24;
+  --c-kutu: #13181E; --rgb-kutu: 19, 24, 30;
+  --c-kutu-acik: #181F26;
+  --c-cizgi: #222A32; --rgb-cizgi: 34, 42, 50;
+  --c-yosun-derin: #1B1A12;
+  --c-yosun-koyu: #2B291A; --rgb-yosun-koyu: 43, 41, 26;
+  --c-yosun: #4F4C2E; --rgb-yosun: 79, 76, 46;
+  --c-yosun-acik: #736E45; --rgb-yosun-acik: 115, 110, 69;
+  --c-kahve-koyu: #16222F;
+  --c-kahve: #2A4968;
+  --c-sekme-cizgi: #152331;
+}
+/* Gece Uydusu */
+html[data-tema="geceuydu"] {
+  --c-zemin: #0C0D12; --rgb-zemin: 12, 13, 18;
+  --c-panel: #0F1118; --rgb-panel: 15, 17, 24;
+  --c-kutu: #13151E; --rgb-kutu: 19, 21, 30;
+  --c-kutu-acik: #181B26;
+  --c-cizgi: #222532; --rgb-cizgi: 34, 37, 50;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B241A; --rgb-yosun-koyu: 43, 36, 26;
+  --c-yosun: #4F422E; --rgb-yosun: 79, 66, 46;
+  --c-yosun-acik: #736045; --rgb-yosun-acik: 115, 96, 69;
+  --c-kahve-koyu: #161B2F;
+  --c-kahve: #2A3568;
+  --c-sekme-cizgi: #151A31;
+}
+/* Parmak İzi */
+html[data-tema="parmakizi"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1518; --rgb-panel: 15, 21, 24;
+  --c-kutu: #131A1E; --rgb-kutu: 19, 26, 30;
+  --c-kutu-acik: #182126;
+  --c-cizgi: #222D32; --rgb-cizgi: 34, 45, 50;
+  --c-yosun-derin: #121B18;
+  --c-yosun-koyu: #1A2B26; --rgb-yosun-koyu: 26, 43, 38;
+  --c-yosun: #2E4F45; --rgb-yosun: 46, 79, 69;
+  --c-yosun-acik: #457365; --rgb-yosun-acik: 69, 115, 101;
+  --c-kahve-koyu: #16272F;
+  --c-kahve: #2A5368;
+  --c-sekme-cizgi: #152831;
+}
+/* Bölünen Hücre */
+html[data-tema="mitoz"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1318; --rgb-panel: 15, 19, 24;
+  --c-kutu: #13181E; --rgb-kutu: 19, 24, 30;
+  --c-kutu-acik: #181E26;
+  --c-cizgi: #222932; --rgb-cizgi: 34, 41, 50;
+  --c-yosun-derin: #1B1216;
+  --c-yosun-koyu: #2B1A21; --rgb-yosun-koyu: 43, 26, 33;
+  --c-yosun: #4F2E3B; --rgb-yosun: 79, 46, 59;
+  --c-yosun-acik: #734658; --rgb-yosun-acik: 115, 70, 88;
+  --c-kahve-koyu: #16212F;
+  --c-kahve: #2A4568;
+  --c-sekme-cizgi: #152131;
+}
+/* Atom */
+html[data-tema="atom"] {
+  --c-zemin: #0C0C12; --rgb-zemin: 12, 12, 18;
+  --c-panel: #0F0F18; --rgb-panel: 15, 15, 24;
+  --c-kutu: #13131E; --rgb-kutu: 19, 19, 30;
+  --c-kutu-acik: #181826;
+  --c-cizgi: #222232; --rgb-cizgi: 34, 34, 50;
+  --c-yosun-derin: #12161B;
+  --c-yosun-koyu: #1A222B; --rgb-yosun-koyu: 26, 34, 43;
+  --c-yosun: #2E3E4F; --rgb-yosun: 46, 62, 79;
+  --c-yosun-acik: #455B73; --rgb-yosun-acik: 69, 91, 115;
+  --c-kahve-koyu: #16162F;
+  --c-kahve: #2A2A68;
+  --c-sekme-cizgi: #151531;
+}
+/* Dalga Girişimi */
+html[data-tema="girisim"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1318; --rgb-panel: 15, 19, 24;
+  --c-kutu: #13181E; --rgb-kutu: 19, 24, 30;
+  --c-kutu-acik: #181E26;
+  --c-cizgi: #222932; --rgb-cizgi: 34, 41, 50;
+  --c-yosun-derin: #121B1A;
+  --c-yosun-koyu: #1A2B2A; --rgb-yosun-koyu: 26, 43, 42;
+  --c-yosun: #2E4F4D; --rgb-yosun: 46, 79, 77;
+  --c-yosun-acik: #45736F; --rgb-yosun-acik: 69, 115, 111;
+  --c-kahve-koyu: #16212F;
+  --c-kahve: #2A4668;
+  --c-sekme-cizgi: #152131;
+}
+/* Bükülen Uzay */
+html[data-tema="kutlecekim"] {
+  --c-zemin: #0C0C12; --rgb-zemin: 12, 12, 18;
+  --c-panel: #0F0F18; --rgb-panel: 15, 15, 24;
+  --c-kutu: #13131E; --rgb-kutu: 19, 19, 30;
+  --c-kutu-acik: #181826;
+  --c-cizgi: #222232; --rgb-cizgi: 34, 34, 50;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B231A; --rgb-yosun-koyu: 43, 35, 26;
+  --c-yosun: #4F402E; --rgb-yosun: 79, 64, 46;
+  --c-yosun-acik: #735E45; --rgb-yosun-acik: 115, 94, 69;
+  --c-kahve-koyu: #16162F;
+  --c-kahve: #2A2A68;
+  --c-sekme-cizgi: #151531;
+}
+/* Nöronlar */
+html[data-tema="noronlar"] {
+  --c-zemin: #0E0C12; --rgb-zemin: 14, 12, 18;
+  --c-panel: #110F18; --rgb-panel: 17, 15, 24;
+  --c-kutu: #16131E; --rgb-kutu: 22, 19, 30;
+  --c-kutu-acik: #1C1826;
+  --c-cizgi: #262232; --rgb-cizgi: 38, 34, 50;
+  --c-yosun-derin: #1B1219;
+  --c-yosun-koyu: #2B1A28; --rgb-yosun-koyu: 43, 26, 40;
+  --c-yosun: #4F2E4A; --rgb-yosun: 79, 46, 74;
+  --c-yosun-acik: #73456B; --rgb-yosun-acik: 115, 69, 107;
+  --c-kahve-koyu: #1C162F;
+  --c-kahve: #3A2A68;
+  --c-sekme-cizgi: #1C1531;
+}
+/* Kalp Atışı */
+html[data-tema="nabiz"] {
+  --c-zemin: #0C1210; --rgb-zemin: 12, 18, 16;
+  --c-panel: #0F1815; --rgb-panel: 15, 24, 21;
+  --c-kutu: #131E1A; --rgb-kutu: 19, 30, 26;
+  --c-kutu-acik: #182621;
+  --c-cizgi: #22322D; --rgb-cizgi: 34, 50, 45;
+  --c-yosun-derin: #1B1213;
+  --c-yosun-koyu: #2B1A1C; --rgb-yosun-koyu: 43, 26, 28;
+  --c-yosun: #4F2E32; --rgb-yosun: 79, 46, 50;
+  --c-yosun-acik: #73454C; --rgb-yosun-acik: 115, 69, 76;
+  --c-kahve-koyu: #162F27;
+  --c-kahve: #2A6853;
+  --c-sekme-cizgi: #153128;
+}
+/* Sismograf */
+html[data-tema="sismograf"] {
+  --c-zemin: #12100C; --rgb-zemin: 18, 16, 12;
+  --c-panel: #18150F; --rgb-panel: 24, 21, 15;
+  --c-kutu: #1E1B13; --rgb-kutu: 30, 27, 19;
+  --c-kutu-acik: #262218;
+  --c-cizgi: #322D22; --rgb-cizgi: 50, 45, 34;
+  --c-yosun-derin: #1A1312;
+  --c-yosun-koyu: #2A1C1B; --rgb-yosun-koyu: 42, 28, 27;
+  --c-yosun: #4E322F; --rgb-yosun: 78, 50, 47;
+  --c-yosun-acik: #714B47; --rgb-yosun-acik: 113, 75, 71;
+  --c-kahve-koyu: #2F2716;
+  --c-kahve: #68552A;
+  --c-sekme-cizgi: #312915;
+}
+/* Tek Bit */
+html[data-tema="tekbit"] {
+  --c-zemin: #10120D; --rgb-zemin: 16, 18, 13;
+  --c-panel: #151710; --rgb-panel: 21, 23, 16;
+  --c-kutu: #1A1D14; --rgb-kutu: 26, 29, 20;
+  --c-kutu-acik: #212519;
+  --c-cizgi: #2C3123; --rgb-cizgi: 44, 49, 35;
+  --c-yosun-derin: #141914;
+  --c-yosun-koyu: #1E281D; --rgb-yosun-koyu: 30, 40, 29;
+  --c-yosun: #354934; --rgb-yosun: 53, 73, 52;
+  --c-yosun-acik: #4F6A4E; --rgb-yosun-acik: 79, 106, 78;
+  --c-kahve-koyu: #262D18;
+  --c-kahve: #516230;
+  --c-sekme-cizgi: #272F17;
+}
+/* Bozuk Ekran */
+html[data-tema="bozukekran"] {
+  --c-zemin: #0D0D11; --rgb-zemin: 13, 13, 17;
+  --c-panel: #101016; --rgb-panel: 16, 16, 22;
+  --c-kutu: #15151C; --rgb-kutu: 21, 21, 28;
+  --c-kutu-acik: #1A1A24;
+  --c-cizgi: #25252F; --rgb-cizgi: 37, 37, 47;
+  --c-yosun-derin: #1B1216;
+  --c-yosun-koyu: #2B1A21; --rgb-yosun-koyu: 43, 26, 33;
+  --c-yosun: #4F2E3C; --rgb-yosun: 79, 46, 60;
+  --c-yosun-acik: #734559; --rgb-yosun-acik: 115, 69, 89;
+  --c-kahve-koyu: #1A1A2B;
+  --c-kahve: #35355D;
+  --c-sekme-cizgi: #1A1A2C;
+}
+/* Voronoi Taşları */
+html[data-tema="hucreler"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1418; --rgb-panel: 15, 20, 24;
+  --c-kutu: #131A1E; --rgb-kutu: 19, 26, 30;
+  --c-kutu-acik: #182126;
+  --c-cizgi: #222C32; --rgb-cizgi: 34, 44, 50;
+  --c-yosun-derin: #121B19;
+  --c-yosun-koyu: #1A2A27; --rgb-yosun-koyu: 26, 42, 39;
+  --c-yosun: #2F4E48; --rgb-yosun: 47, 78, 72;
+  --c-yosun-acik: #477168; --rgb-yosun-acik: 71, 113, 104;
+  --c-kahve-koyu: #16252F;
+  --c-kahve: #2A4F68;
+  --c-sekme-cizgi: #152631;
+}
+/* Üçgen İçinde Üçgen */
+html[data-tema="sierpinski"] {
+  --c-zemin: #100C12; --rgb-zemin: 16, 12, 18;
+  --c-panel: #140F18; --rgb-panel: 20, 15, 24;
+  --c-kutu: #1A131E; --rgb-kutu: 26, 19, 30;
+  --c-kutu-acik: #211826;
+  --c-cizgi: #2C2232; --rgb-cizgi: 44, 34, 50;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B231A; --rgb-yosun-koyu: 43, 35, 26;
+  --c-yosun: #4F402E; --rgb-yosun: 79, 64, 46;
+  --c-yosun-acik: #735F45; --rgb-yosun-acik: 115, 95, 69;
+  --c-kahve-koyu: #25162F;
+  --c-kahve: #4F2A68;
+  --c-sekme-cizgi: #261531;
+}
+/* Spirograf */
+html[data-tema="spirograf"] {
+  --c-zemin: #12100C; --rgb-zemin: 18, 16, 12;
+  --c-panel: #17150F; --rgb-panel: 23, 21, 15;
+  --c-kutu: #1D1A14; --rgb-kutu: 29, 26, 20;
+  --c-kutu-acik: #262119;
+  --c-cizgi: #312C23; --rgb-cizgi: 49, 44, 35;
+  --c-yosun-derin: #1B1215;
+  --c-yosun-koyu: #2A1A1F; --rgb-yosun-koyu: 42, 26, 31;
+  --c-yosun: #4E2F39; --rgb-yosun: 78, 47, 57;
+  --c-yosun-acik: #714754; --rgb-yosun-acik: 113, 71, 84;
+  --c-kahve-koyu: #2E2617;
+  --c-kahve: #65522D;
+  --c-sekme-cizgi: #302716;
+}
+/* Kelebek Etkisi */
+html[data-tema="kelebeketkisi"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13171E; --rgb-kutu: 19, 23, 30;
+  --c-kutu-acik: #181E26;
+  --c-cizgi: #222832; --rgb-cizgi: 34, 40, 50;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B251A; --rgb-yosun-koyu: 43, 37, 26;
+  --c-yosun: #4F432E; --rgb-yosun: 79, 67, 46;
+  --c-yosun-acik: #736245; --rgb-yosun-acik: 115, 98, 69;
+  --c-kahve-koyu: #16202F;
+  --c-kahve: #2A4368;
+  --c-sekme-cizgi: #152031;
+}
+/* Penrose Karoları */
+html[data-tema="penrose"] {
+  --c-zemin: #0C0C12; --rgb-zemin: 12, 12, 18;
+  --c-panel: #0F0F17; --rgb-panel: 15, 15, 23;
+  --c-kutu: #14141D; --rgb-kutu: 20, 20, 29;
+  --c-kutu-acik: #191926;
+  --c-cizgi: #232331; --rgb-cizgi: 35, 35, 49;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B261A; --rgb-yosun-koyu: 43, 38, 26;
+  --c-yosun: #4E452E; --rgb-yosun: 78, 69, 46;
+  --c-yosun-acik: #726546; --rgb-yosun-acik: 114, 101, 70;
+  --c-kahve-koyu: #17172E;
+  --c-kahve: #2D2D65;
+  --c-sekme-cizgi: #161630;
+}
+/* Vektör Gemi */
+html[data-tema="gokdelme"] {
+  --c-zemin: #0C0C12; --rgb-zemin: 12, 12, 18;
+  --c-panel: #0F0F17; --rgb-panel: 15, 15, 23;
+  --c-kutu: #14141D; --rgb-kutu: 20, 20, 29;
+  --c-kutu-acik: #191925;
+  --c-cizgi: #232331; --rgb-cizgi: 35, 35, 49;
+  --c-yosun-derin: #18121B;
+  --c-yosun-koyu: #251A2B; --rgb-yosun-koyu: 37, 26, 43;
+  --c-yosun: #432E4F; --rgb-yosun: 67, 46, 79;
+  --c-yosun-acik: #624573; --rgb-yosun-acik: 98, 69, 115;
+  --c-kahve-koyu: #17172D;
+  --c-kahve: #2E2E64;
+  --c-sekme-cizgi: #17172F;
+}
+/* Sıvı Metal */
+html[data-tema="civa"] {
+  --c-zemin: #0D0E11; --rgb-zemin: 13, 14, 17;
+  --c-panel: #101117; --rgb-panel: 16, 17, 23;
+  --c-kutu: #14161D; --rgb-kutu: 20, 22, 29;
+  --c-kutu-acik: #191C25;
+  --c-cizgi: #242631; --rgb-cizgi: 36, 38, 49;
+  --c-yosun-derin: #13191A;
+  --c-yosun-koyu: #1B2729; --rgb-yosun-koyu: 27, 39, 41;
+  --c-yosun: #31484C; --rgb-yosun: 49, 72, 76;
+  --c-yosun-acik: #49686F; --rgb-yosun-acik: 73, 104, 111;
+  --c-kahve-koyu: #181C2D;
+  --c-kahve: #303A62;
+  --c-sekme-cizgi: #181C2E;
+}
+/* Oyuncu Odası */
+html[data-tema="oyuncuodasi"] {
+  --c-zemin: #0E0C12; --rgb-zemin: 14, 12, 18;
+  --c-panel: #120F18; --rgb-panel: 18, 15, 24;
+  --c-kutu: #16131E; --rgb-kutu: 22, 19, 30;
+  --c-kutu-acik: #1C1826;
+  --c-cizgi: #272232; --rgb-cizgi: 39, 34, 50;
+  --c-yosun-derin: #1B1218;
+  --c-yosun-koyu: #2B1A26; --rgb-yosun-koyu: 43, 26, 38;
+  --c-yosun: #4F2E46; --rgb-yosun: 79, 46, 70;
+  --c-yosun-acik: #734567; --rgb-yosun-acik: 115, 69, 103;
+  --c-kahve-koyu: #1D162F;
+  --c-kahve: #3D2A68;
+  --c-sekme-cizgi: #1D1531;
+}
+/* Buharı Tüten Mutfak */
+html[data-tema="mutfak"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #18120F; --rgb-panel: 24, 18, 15;
+  --c-kutu: #1E1713; --rgb-kutu: 30, 23, 19;
+  --c-kutu-acik: #261D18;
+  --c-cizgi: #322722; --rgb-cizgi: 50, 39, 34;
+  --c-yosun-derin: #131A18;
+  --c-yosun-koyu: #1C2825; --rgb-yosun-koyu: 28, 40, 37;
+  --c-yosun: #334A43; --rgb-yosun: 51, 74, 67;
+  --c-yosun-acik: #4C6C62; --rgb-yosun-acik: 76, 108, 98;
+  --c-kahve-koyu: #2F1E16;
+  --c-kahve: #683F2A;
+  --c-sekme-cizgi: #311E15;
+}
+/* Çamaşırhane */
+html[data-tema="camasirhane"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13171E; --rgb-kutu: 19, 23, 30;
+  --c-kutu-acik: #181D26;
+  --c-cizgi: #222832; --rgb-cizgi: 34, 40, 50;
+  --c-yosun-derin: #1B1215;
+  --c-yosun-koyu: #2B1A20; --rgb-yosun-koyu: 43, 26, 32;
+  --c-yosun: #4F2E3A; --rgb-yosun: 79, 46, 58;
+  --c-yosun-acik: #734556; --rgb-yosun-acik: 115, 69, 86;
+  --c-kahve-koyu: #161F2F;
+  --c-kahve: #2A4168;
+  --c-sekme-cizgi: #151F31;
+}
+/* Berber */
+html[data-tema="berber"] {
+  --c-zemin: #120C0D; --rgb-zemin: 18, 12, 13;
+  --c-panel: #180F10; --rgb-panel: 24, 15, 16;
+  --c-kutu: #1E1314; --rgb-kutu: 30, 19, 20;
+  --c-kutu-acik: #26181A;
+  --c-cizgi: #322224; --rgb-cizgi: 50, 34, 36;
+  --c-yosun-derin: #13181A;
+  --c-yosun-koyu: #1B262A; --rgb-yosun-koyu: 27, 38, 42;
+  --c-yosun: #31454C; --rgb-yosun: 49, 69, 76;
+  --c-yosun-acik: #49666F; --rgb-yosun-acik: 73, 102, 111;
+  --c-kahve-koyu: #2F1619;
+  --c-kahve: #672A32;
+  --c-sekme-cizgi: #311519;
+}
+/* Manav */
+html[data-tema="manav"] {
+  --c-zemin: #0C120E; --rgb-zemin: 12, 18, 14;
+  --c-panel: #101712; --rgb-panel: 16, 23, 18;
+  --c-kutu: #141D17; --rgb-kutu: 20, 29, 23;
+  --c-kutu-acik: #19251D;
+  --c-cizgi: #233128; --rgb-cizgi: 35, 49, 40;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B231A; --rgb-yosun-koyu: 43, 35, 26;
+  --c-yosun: #4F402E; --rgb-yosun: 79, 64, 46;
+  --c-yosun-acik: #735F45; --rgb-yosun-acik: 115, 95, 69;
+  --c-kahve-koyu: #182D1F;
+  --c-kahve: #2F6340;
+  --c-sekme-cizgi: #172F1F;
+}
+/* Taş Fırın */
+html[data-tema="firin"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #18110F; --rgb-panel: 24, 17, 15;
+  --c-kutu: #1E1613; --rgb-kutu: 30, 22, 19;
+  --c-kutu-acik: #261C18;
+  --c-cizgi: #322622; --rgb-cizgi: 50, 38, 34;
+  --c-yosun-derin: #1B1A12;
+  --c-yosun-koyu: #2B291A; --rgb-yosun-koyu: 43, 41, 26;
+  --c-yosun: #4F4C2E; --rgb-yosun: 79, 76, 46;
+  --c-yosun-acik: #736F45; --rgb-yosun-acik: 115, 111, 69;
+  --c-kahve-koyu: #2F1D16;
+  --c-kahve: #673B2B;
+  --c-sekme-cizgi: #311D15;
+}
+/* Köşe Kahvecisi */
+html[data-tema="kahveci"] {
+  --c-zemin: #110F0D; --rgb-zemin: 17, 15, 13;
+  --c-panel: #171310; --rgb-panel: 23, 19, 16;
+  --c-kutu: #1D1814; --rgb-kutu: 29, 24, 20;
+  --c-kutu-acik: #251E19;
+  --c-cizgi: #312924; --rgb-cizgi: 49, 41, 36;
+  --c-yosun-derin: #13181A;
+  --c-yosun-koyu: #1C2529; --rgb-yosun-koyu: 28, 37, 41;
+  --c-yosun: #32444B; --rgb-yosun: 50, 68, 75;
+  --c-yosun-acik: #4B636D; --rgb-yosun-acik: 75, 99, 109;
+  --c-kahve-koyu: #2D2018;
+  --c-kahve: #624430;
+  --c-sekme-cizgi: #2E2118;
+}
+/* Plakçı */
+html[data-tema="plakci"] {
+  --c-zemin: #100C12; --rgb-zemin: 16, 12, 18;
+  --c-panel: #150F18; --rgb-panel: 21, 15, 24;
+  --c-kutu: #1B131E; --rgb-kutu: 27, 19, 30;
+  --c-kutu-acik: #221826;
+  --c-cizgi: #2E2232; --rgb-cizgi: 46, 34, 50;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B251A; --rgb-yosun-koyu: 43, 37, 26;
+  --c-yosun: #4F432E; --rgb-yosun: 79, 67, 46;
+  --c-yosun-acik: #736245; --rgb-yosun-acik: 115, 98, 69;
+  --c-kahve-koyu: #28162F;
+  --c-kahve: #572B67;
+  --c-sekme-cizgi: #291531;
+}
+/* Çılgın Laboratuvar */
+html[data-tema="laboratuvar"] {
+  --c-zemin: #0C1112; --rgb-zemin: 12, 17, 18;
+  --c-panel: #0F1618; --rgb-panel: 15, 22, 24;
+  --c-kutu: #131B1E; --rgb-kutu: 19, 27, 30;
+  --c-kutu-acik: #182326;
+  --c-cizgi: #222F32; --rgb-cizgi: 34, 47, 50;
+  --c-yosun-derin: #121B16;
+  --c-yosun-koyu: #1A2B22; --rgb-yosun-koyu: 26, 43, 34;
+  --c-yosun: #2E4F3D; --rgb-yosun: 46, 79, 61;
+  --c-yosun-acik: #45735A; --rgb-yosun-acik: 69, 115, 90;
+  --c-kahve-koyu: #16292F;
+  --c-kahve: #2A5A68;
+  --c-sekme-cizgi: #152B31;
+}
+/* Marangoz Atölyesi */
+html[data-tema="marangoz"] {
+  --c-zemin: #120F0C; --rgb-zemin: 18, 15, 12;
+  --c-panel: #18130F; --rgb-panel: 24, 19, 15;
+  --c-kutu: #1E1813; --rgb-kutu: 30, 24, 19;
+  --c-kutu-acik: #261E18;
+  --c-cizgi: #322922; --rgb-cizgi: 50, 41, 34;
+  --c-yosun-derin: #1A1B12;
+  --c-yosun-koyu: #292B1A; --rgb-yosun-koyu: 41, 43, 26;
+  --c-yosun: #4C4F2E; --rgb-yosun: 76, 79, 46;
+  --c-yosun-acik: #6F7345; --rgb-yosun-acik: 111, 115, 69;
+  --c-kahve-koyu: #2E2117;
+  --c-kahve: #66462C;
+  --c-sekme-cizgi: #302216;
+}
+/* Çiçekçi */
+html[data-tema="cicekci"] {
+  --c-zemin: #0D110D; --rgb-zemin: 13, 17, 13;
+  --c-panel: #101710; --rgb-panel: 16, 23, 16;
+  --c-kutu: #151C15; --rgb-kutu: 21, 28, 21;
+  --c-kutu-acik: #1A241A;
+  --c-cizgi: #243024; --rgb-cizgi: 36, 48, 36;
+  --c-yosun-derin: #1B1216;
+  --c-yosun-koyu: #2B1A21; --rgb-yosun-koyu: 43, 26, 33;
+  --c-yosun: #4F2E3B; --rgb-yosun: 79, 46, 59;
+  --c-yosun-acik: #734658; --rgb-yosun-acik: 115, 70, 88;
+  --c-kahve-koyu: #192B19;
+  --c-kahve: #335F33;
+  --c-sekme-cizgi: #192D19;
+}
+/* Tamirhane */
+html[data-tema="tamirhane"] {
+  --c-zemin: #0D0F11; --rgb-zemin: 13, 15, 17;
+  --c-panel: #101317; --rgb-panel: 16, 19, 23;
+  --c-kutu: #14181D; --rgb-kutu: 20, 24, 29;
+  --c-kutu-acik: #191E25;
+  --c-cizgi: #242931; --rgb-cizgi: 36, 41, 49;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B261A; --rgb-yosun-koyu: 43, 38, 26;
+  --c-yosun: #4F452E; --rgb-yosun: 79, 69, 46;
+  --c-yosun-acik: #736545; --rgb-yosun-acik: 115, 101, 69;
+  --c-kahve-koyu: #18202D;
+  --c-kahve: #304462;
+  --c-sekme-cizgi: #18212E;
+}
+/* Uzay İstasyonu */
+html[data-tema="uzayistasyonu"] {
+  --c-zemin: #0C0D12; --rgb-zemin: 12, 13, 18;
+  --c-panel: #0F1118; --rgb-panel: 15, 17, 24;
+  --c-kutu: #13151E; --rgb-kutu: 19, 21, 30;
+  --c-kutu-acik: #181B26;
+  --c-cizgi: #222532; --rgb-cizgi: 34, 37, 50;
+  --c-yosun-derin: #12181B;
+  --c-yosun-koyu: #1A252B; --rgb-yosun-koyu: 26, 37, 43;
+  --c-yosun: #2E444F; --rgb-yosun: 46, 68, 79;
+  --c-yosun-acik: #456473; --rgb-yosun-acik: 69, 100, 115;
+  --c-kahve-koyu: #161B2F;
+  --c-kahve: #2A3568;
+  --c-sekme-cizgi: #151A31;
+}
+/* Fosil Salonu */
+html[data-tema="muze"] {
+  --c-zemin: #0D0F11; --rgb-zemin: 13, 15, 17;
+  --c-panel: #101317; --rgb-panel: 16, 19, 23;
+  --c-kutu: #14181D; --rgb-kutu: 20, 24, 29;
+  --c-kutu-acik: #1A1E24;
+  --c-cizgi: #242930; --rgb-cizgi: 36, 41, 48;
+  --c-yosun-derin: #1A1813;
+  --c-yosun-koyu: #29251C; --rgb-yosun-koyu: 41, 37, 28;
+  --c-yosun: #4C4431; --rgb-yosun: 76, 68, 49;
+  --c-yosun-acik: #6E634A; --rgb-yosun-acik: 110, 99, 74;
+  --c-kahve-koyu: #19212C;
+  --c-kahve: #324460;
+  --c-sekme-cizgi: #18212D;
+}
+/* Tiyatro Sahnesi */
+html[data-tema="tiyatro"] {
+  --c-zemin: #120C0E; --rgb-zemin: 18, 12, 14;
+  --c-panel: #180F12; --rgb-panel: 24, 15, 18;
+  --c-kutu: #1E1317; --rgb-kutu: 30, 19, 23;
+  --c-kutu-acik: #26181D;
+  --c-cizgi: #322227; --rgb-cizgi: 50, 34, 39;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B251A; --rgb-yosun-koyu: 43, 37, 26;
+  --c-yosun: #4F442E; --rgb-yosun: 79, 68, 46;
+  --c-yosun-acik: #736445; --rgb-yosun-acik: 115, 100, 69;
+  --c-kahve-koyu: #2F161E;
+  --c-kahve: #682A3F;
+  --c-sekme-cizgi: #31151E;
+}
+/* Konser */
+html[data-tema="konser"] {
+  --c-zemin: #0D0C12; --rgb-zemin: 13, 12, 18;
+  --c-panel: #100F18; --rgb-panel: 16, 15, 24;
+  --c-kutu: #15131E; --rgb-kutu: 21, 19, 30;
+  --c-kutu-acik: #1A1826;
+  --c-cizgi: #252232; --rgb-cizgi: 37, 34, 50;
+  --c-yosun-derin: #1B1216;
+  --c-yosun-koyu: #2B1A22; --rgb-yosun-koyu: 43, 26, 34;
+  --c-yosun: #4F2E3D; --rgb-yosun: 79, 46, 61;
+  --c-yosun-acik: #73455A; --rgb-yosun-acik: 115, 69, 90;
+  --c-kahve-koyu: #1A162F;
+  --c-kahve: #352A68;
+  --c-sekme-cizgi: #1A1531;
+}
+/* Bowling Salonu */
+html[data-tema="bowling"] {
+  --c-zemin: #0C0D12; --rgb-zemin: 12, 13, 18;
+  --c-panel: #0F1018; --rgb-panel: 15, 16, 24;
+  --c-kutu: #13151E; --rgb-kutu: 19, 21, 30;
+  --c-kutu-acik: #181A26;
+  --c-cizgi: #222532; --rgb-cizgi: 34, 37, 50;
+  --c-yosun-derin: #1B1412;
+  --c-yosun-koyu: #2B1D1A; --rgb-yosun-koyu: 43, 29, 26;
+  --c-yosun: #4F342E; --rgb-yosun: 79, 52, 46;
+  --c-yosun-acik: #734D45; --rgb-yosun-acik: 115, 77, 69;
+  --c-kahve-koyu: #161A2F;
+  --c-kahve: #2A3568;
+  --c-sekme-cizgi: #151A31;
+}
+/* Cam Ocağı */
+html[data-tema="camocagi"] {
+  --c-zemin: #120D0E; --rgb-zemin: 18, 13, 14;
+  --c-panel: #171012; --rgb-panel: 23, 16, 18;
+  --c-kutu: #1D1416; --rgb-kutu: 29, 20, 22;
+  --c-kutu-acik: #25191C;
+  --c-cizgi: #312327; --rgb-cizgi: 49, 35, 39;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2B221A; --rgb-yosun-koyu: 43, 34, 26;
+  --c-yosun: #4F3D2E; --rgb-yosun: 79, 61, 46;
+  --c-yosun-acik: #735A45; --rgb-yosun-acik: 115, 90, 69;
+  --c-kahve-koyu: #2D181D;
+  --c-kahve: #632F3C;
+  --c-sekme-cizgi: #2F171D;
+}
+/* Demirci Ocağı */
+html[data-tema="demirci"] {
+  --c-zemin: #110D0D; --rgb-zemin: 17, 13, 13;
+  --c-panel: #171010; --rgb-panel: 23, 16, 16;
+  --c-kutu: #1C1515; --rgb-kutu: 28, 21, 21;
+  --c-kutu-acik: #241A1A;
+  --c-cizgi: #302424; --rgb-cizgi: 48, 36, 36;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B251A; --rgb-yosun-koyu: 43, 37, 26;
+  --c-yosun: #4F432E; --rgb-yosun: 79, 67, 46;
+  --c-yosun-acik: #736245; --rgb-yosun-acik: 115, 98, 69;
+  --c-kahve-koyu: #2B1A1A;
+  --c-kahve: #5F3333;
+  --c-sekme-cizgi: #2D1919;
+}
+/* Saatçi Dükkânı */
+html[data-tema="saatci"] {
+  --c-zemin: #0D110F; --rgb-zemin: 13, 17, 15;
+  --c-panel: #111613; --rgb-panel: 17, 22, 19;
+  --c-kutu: #151C18; --rgb-kutu: 21, 28, 24;
+  --c-kutu-acik: #1B241F;
+  --c-cizgi: #252F2A; --rgb-cizgi: 37, 47, 42;
+  --c-yosun-derin: #1A1813;
+  --c-yosun-koyu: #2A251B; --rgb-yosun-koyu: 42, 37, 27;
+  --c-yosun: #4D4430; --rgb-yosun: 77, 68, 48;
+  --c-yosun-acik: #706448; --rgb-yosun-acik: 112, 100, 72;
+  --c-kahve-koyu: #1A2A22;
+  --c-kahve: #355D49;
+  --c-sekme-cizgi: #1A2C23;
+}
+/* Bataklığın Sahibi */
+html[data-tema="timsah"] {
+  --c-zemin: #0C120F; --rgb-zemin: 12, 18, 15;
+  --c-panel: #101713; --rgb-panel: 16, 23, 19;
+  --c-kutu: #141D18; --rgb-kutu: 20, 29, 24;
+  --c-kutu-acik: #19251F;
+  --c-cizgi: #23312A; --rgb-cizgi: 35, 49, 42;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B241A; --rgb-yosun-koyu: 43, 36, 26;
+  --c-yosun: #4F422E; --rgb-yosun: 79, 66, 46;
+  --c-yosun-acik: #736145; --rgb-yosun-acik: 115, 97, 69;
+  --c-kahve-koyu: #182D22;
+  --c-kahve: #2F6349;
+  --c-sekme-cizgi: #172F23;
+}
+/* Uzun Boyunlular */
+html[data-tema="zurafa"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #18110F; --rgb-panel: 24, 17, 15;
+  --c-kutu: #1E1613; --rgb-kutu: 30, 22, 19;
+  --c-kutu-acik: #261C18;
+  --c-cizgi: #322722; --rgb-cizgi: 50, 39, 34;
+  --c-yosun-derin: #1B1A12;
+  --c-yosun-koyu: #2B2A1A; --rgb-yosun-koyu: 43, 42, 26;
+  --c-yosun: #4F4C2E; --rgb-yosun: 79, 76, 46;
+  --c-yosun-acik: #736F45; --rgb-yosun-acik: 115, 111, 69;
+  --c-kahve-koyu: #2F1D16;
+  --c-kahve: #683B2A;
+  --c-sekme-cizgi: #311D15;
+}
+/* Bambu Keyfi */
+html[data-tema="panda"] {
+  --c-zemin: #0D110D; --rgb-zemin: 13, 17, 13;
+  --c-panel: #101710; --rgb-panel: 16, 23, 16;
+  --c-kutu: #141D14; --rgb-kutu: 20, 29, 20;
+  --c-kutu-acik: #1A251A;
+  --c-cizgi: #243024; --rgb-cizgi: 36, 48, 36;
+  --c-yosun-derin: #191A13;
+  --c-yosun-koyu: #272A1B; --rgb-yosun-koyu: 39, 42, 27;
+  --c-yosun: #474D30; --rgb-yosun: 71, 77, 48;
+  --c-yosun-acik: #686F49; --rgb-yosun-acik: 104, 111, 73;
+  --c-kahve-koyu: #192C19;
+  --c-kahve: #326032;
+  --c-sekme-cizgi: #182E18;
+}
+/* Buzda Anne ve Yavru */
+html[data-tema="kutupayisi"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1318; --rgb-panel: 15, 19, 24;
+  --c-kutu: #13181E; --rgb-kutu: 19, 24, 30;
+  --c-kutu-acik: #181F26;
+  --c-cizgi: #222A32; --rgb-cizgi: 34, 42, 50;
+  --c-yosun-derin: #121B17;
+  --c-yosun-koyu: #1A2B24; --rgb-yosun-koyu: 26, 43, 36;
+  --c-yosun: #2E4F42; --rgb-yosun: 46, 79, 66;
+  --c-yosun-acik: #467361; --rgb-yosun-acik: 70, 115, 97;
+  --c-kahve-koyu: #16222F;
+  --c-kahve: #2A4768;
+  --c-sekme-cizgi: #152231;
+}
+/* Renk Değiştiren */
+html[data-tema="bukalemun"] {
+  --c-zemin: #0C1210; --rgb-zemin: 12, 18, 16;
+  --c-panel: #0F1815; --rgb-panel: 15, 24, 21;
+  --c-kutu: #131E1A; --rgb-kutu: 19, 30, 26;
+  --c-kutu-acik: #182621;
+  --c-cizgi: #22322C; --rgb-cizgi: 34, 50, 44;
+  --c-yosun-derin: #1B1912;
+  --c-yosun-koyu: #2B281A; --rgb-yosun-koyu: 43, 40, 26;
+  --c-yosun: #4F492E; --rgb-yosun: 79, 73, 46;
+  --c-yosun-acik: #736B45; --rgb-yosun-acik: 115, 107, 69;
+  --c-kahve-koyu: #162F26;
+  --c-kahve: #2B6751;
+  --c-sekme-cizgi: #153127;
+}
+/* Sekiz Kollu */
+html[data-tema="ahtapot"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13171E; --rgb-kutu: 19, 23, 30;
+  --c-kutu-acik: #181E26;
+  --c-cizgi: #222832; --rgb-cizgi: 34, 40, 50;
+  --c-yosun-derin: #1B1215;
+  --c-yosun-koyu: #2B1A1F; --rgb-yosun-koyu: 43, 26, 31;
+  --c-yosun: #4F2E38; --rgb-yosun: 79, 46, 56;
+  --c-yosun-acik: #734553; --rgb-yosun-acik: 115, 69, 83;
+  --c-kahve-koyu: #16202F;
+  --c-kahve: #2A4368;
+  --c-sekme-cizgi: #152031;
+}
+/* Karda Av */
+html[data-tema="kartilkisi"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1418; --rgb-panel: 15, 20, 24;
+  --c-kutu: #13191E; --rgb-kutu: 19, 25, 30;
+  --c-kutu-acik: #182026;
+  --c-cizgi: #232B32; --rgb-cizgi: 35, 43, 50;
+  --c-yosun-derin: #1B1512;
+  --c-yosun-koyu: #2B201A; --rgb-yosun-koyu: 43, 32, 26;
+  --c-yosun: #4F3A2E; --rgb-yosun: 79, 58, 46;
+  --c-yosun-acik: #735645; --rgb-yosun-acik: 115, 86, 69;
+  --c-kahve-koyu: #17242E;
+  --c-kahve: #2C4D66;
+  --c-sekme-cizgi: #162530;
+}
+/* Sonbahar Kirpisi */
+html[data-tema="kirpi"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #18120F; --rgb-panel: 24, 18, 15;
+  --c-kutu: #1E1713; --rgb-kutu: 30, 23, 19;
+  --c-kutu-acik: #261D18;
+  --c-cizgi: #322822; --rgb-cizgi: 50, 40, 34;
+  --c-yosun-derin: #1B1B12;
+  --c-yosun-koyu: #2B2B1A; --rgb-yosun-koyu: 43, 43, 26;
+  --c-yosun: #4F4F2E; --rgb-yosun: 79, 79, 46;
+  --c-yosun-acik: #737345; --rgb-yosun-acik: 115, 115, 69;
+  --c-kahve-koyu: #2F1F16;
+  --c-kahve: #68402A;
+  --c-sekme-cizgi: #311F15;
+}
+/* Palamut Hırsızı */
+html[data-tema="sincap"] {
+  --c-zemin: #0E110D; --rgb-zemin: 14, 17, 13;
+  --c-panel: #111710; --rgb-panel: 17, 23, 16;
+  --c-kutu: #161D14; --rgb-kutu: 22, 29, 20;
+  --c-kutu-acik: #1C2519;
+  --c-cizgi: #263124; --rgb-cizgi: 38, 49, 36;
+  --c-yosun-derin: #1B1512;
+  --c-yosun-koyu: #2B201A; --rgb-yosun-koyu: 43, 32, 26;
+  --c-yosun: #4F3B2E; --rgb-yosun: 79, 59, 46;
+  --c-yosun-acik: #725746; --rgb-yosun-acik: 114, 87, 70;
+  --c-kahve-koyu: #1C2D18;
+  --c-kahve: #3A6230;
+  --c-sekme-cizgi: #1C2E18;
+}
+/* Rüzgârda Yele */
+html[data-tema="aslan"] {
+  --c-zemin: #120C0E; --rgb-zemin: 18, 12, 14;
+  --c-panel: #180F11; --rgb-panel: 24, 15, 17;
+  --c-kutu: #1E1316; --rgb-kutu: 30, 19, 22;
+  --c-kutu-acik: #26181C;
+  --c-cizgi: #322226; --rgb-cizgi: 50, 34, 38;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B241A; --rgb-yosun-koyu: 43, 36, 26;
+  --c-yosun: #4F412E; --rgb-yosun: 79, 65, 46;
+  --c-yosun-acik: #736045; --rgb-yosun-acik: 115, 96, 69;
+  --c-kahve-koyu: #2F161C;
+  --c-kahve: #682A3A;
+  --c-sekme-cizgi: #31151C;
+}
+/* Arı Kuşu */
+html[data-tema="arikusu"] {
+  --c-zemin: #0C1211; --rgb-zemin: 12, 18, 17;
+  --c-panel: #0F1817; --rgb-panel: 15, 24, 23;
+  --c-kutu: #131E1C; --rgb-kutu: 19, 30, 28;
+  --c-kutu-acik: #182624;
+  --c-cizgi: #223230; --rgb-cizgi: 34, 50, 48;
+  --c-yosun-derin: #1B1215;
+  --c-yosun-koyu: #2B1A1F; --rgb-yosun-koyu: 43, 26, 31;
+  --c-yosun: #4F2E37; --rgb-yosun: 79, 46, 55;
+  --c-yosun-acik: #734552; --rgb-yosun-acik: 115, 69, 82;
+  --c-kahve-koyu: #162F2B;
+  --c-kahve: #2A685F;
+  --c-sekme-cizgi: #15312D;
+}
+/* Caretta */
+html[data-tema="caretta"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1518; --rgb-panel: 15, 21, 24;
+  --c-kutu: #131B1E; --rgb-kutu: 19, 27, 30;
+  --c-kutu-acik: #182226;
+  --c-cizgi: #222D32; --rgb-cizgi: 34, 45, 50;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B261A; --rgb-yosun-koyu: 43, 38, 26;
+  --c-yosun: #4F462E; --rgb-yosun: 79, 70, 46;
+  --c-yosun-acik: #736645; --rgb-yosun-acik: 115, 102, 69;
+  --c-kahve-koyu: #16272F;
+  --c-kahve: #2A5568;
+  --c-sekme-cizgi: #152931;
+}
+/* Yusufçuk */
+html[data-tema="yusufcuk"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1418; --rgb-panel: 15, 20, 24;
+  --c-kutu: #13191E; --rgb-kutu: 19, 25, 30;
+  --c-kutu-acik: #182026;
+  --c-cizgi: #222B32; --rgb-cizgi: 34, 43, 50;
+  --c-yosun-derin: #121B19;
+  --c-yosun-koyu: #1B2A28; --rgb-yosun-koyu: 27, 42, 40;
+  --c-yosun: #2F4E48; --rgb-yosun: 47, 78, 72;
+  --c-yosun-acik: #47716A; --rgb-yosun-acik: 71, 113, 106;
+  --c-kahve-koyu: #17242E;
+  --c-kahve: #2B4D66;
+  --c-sekme-cizgi: #152530;
+}
+/* Evini Sırtlayan */
+html[data-tema="salyangoz"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1318; --rgb-panel: 15, 19, 24;
+  --c-kutu: #13181E; --rgb-kutu: 19, 24, 30;
+  --c-kutu-acik: #181F26;
+  --c-cizgi: #232932; --rgb-cizgi: 35, 41, 50;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B251A; --rgb-yosun-koyu: 43, 37, 26;
+  --c-yosun: #4F432E; --rgb-yosun: 79, 67, 46;
+  --c-yosun-acik: #736245; --rgb-yosun-acik: 115, 98, 69;
+  --c-kahve-koyu: #17222E;
+  --c-kahve: #2C4766;
+  --c-sekme-cizgi: #162230;
+}
+/* Nilüferde Konser */
+html[data-tema="kurbaga"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1418; --rgb-panel: 15, 20, 24;
+  --c-kutu: #13191E; --rgb-kutu: 19, 25, 30;
+  --c-kutu-acik: #182026;
+  --c-cizgi: #222B32; --rgb-cizgi: 34, 43, 50;
+  --c-yosun-derin: #171B12;
+  --c-yosun-koyu: #242A1B; --rgb-yosun-koyu: 36, 42, 27;
+  --c-yosun: #414E2F; --rgb-yosun: 65, 78, 47;
+  --c-yosun-acik: #607147; --rgb-yosun-acik: 96, 113, 71;
+  --c-kahve-koyu: #16242F;
+  --c-kahve: #2A4D68;
+  --c-sekme-cizgi: #152531;
+}
+/* Okaliptüste Uyku */
+html[data-tema="koala"] {
+  --c-zemin: #0D1110; --rgb-zemin: 13, 17, 16;
+  --c-panel: #101716; --rgb-panel: 16, 23, 22;
+  --c-kutu: #141D1B; --rgb-kutu: 20, 29, 27;
+  --c-kutu-acik: #1A2423;
+  --c-cizgi: #24302E; --rgb-cizgi: 36, 48, 46;
+  --c-yosun-derin: #1B1412;
+  --c-yosun-koyu: #2A1E1A; --rgb-yosun-koyu: 42, 30, 26;
+  --c-yosun: #4E352F; --rgb-yosun: 78, 53, 47;
+  --c-yosun-acik: #724F47; --rgb-yosun-acik: 114, 79, 71;
+  --c-kahve-koyu: #192C28;
+  --c-kahve: #326058;
+  --c-sekme-cizgi: #182D2A;
+}
+/* Tukan */
+html[data-tema="tukan"] {
+  --c-zemin: #0C1210; --rgb-zemin: 12, 18, 16;
+  --c-panel: #0F1815; --rgb-panel: 15, 24, 21;
+  --c-kutu: #131E1B; --rgb-kutu: 19, 30, 27;
+  --c-kutu-acik: #182622;
+  --c-cizgi: #22322D; --rgb-cizgi: 34, 50, 45;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2B221A; --rgb-yosun-koyu: 43, 34, 26;
+  --c-yosun: #4F3D2E; --rgb-yosun: 79, 61, 46;
+  --c-yosun-acik: #735A45; --rgb-yosun-acik: 115, 90, 69;
+  --c-kahve-koyu: #162F27;
+  --c-kahve: #2A6855;
+  --c-sekme-cizgi: #153128;
+}
+/* Uğur Böcekleri */
+html[data-tema="ugurbocegi"] {
+  --c-zemin: #0E120C; --rgb-zemin: 14, 18, 12;
+  --c-panel: #12180F; --rgb-panel: 18, 24, 15;
+  --c-kutu: #171E13; --rgb-kutu: 23, 30, 19;
+  --c-kutu-acik: #1D2618;
+  --c-cizgi: #273222; --rgb-cizgi: 39, 50, 34;
+  --c-yosun-derin: #1B1212;
+  --c-yosun-koyu: #2B1B1A; --rgb-yosun-koyu: 43, 27, 26;
+  --c-yosun: #4F2F2E; --rgb-yosun: 79, 47, 46;
+  --c-yosun-acik: #734745; --rgb-yosun-acik: 115, 71, 69;
+  --c-kahve-koyu: #1E2F16;
+  --c-kahve: #3F672B;
+  --c-sekme-cizgi: #1E3115;
+}
+/* Bir Üfleme */
+html[data-tema="karahindiba"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #18110F; --rgb-panel: 24, 17, 15;
+  --c-kutu: #1E1613; --rgb-kutu: 30, 22, 19;
+  --c-kutu-acik: #261C18;
+  --c-cizgi: #322722; --rgb-cizgi: 50, 39, 34;
+  --c-yosun-derin: #1B1A12;
+  --c-yosun-koyu: #2B2A1A; --rgb-yosun-koyu: 43, 42, 26;
+  --c-yosun: #4F4D2E; --rgb-yosun: 79, 77, 46;
+  --c-yosun-acik: #736F45; --rgb-yosun-acik: 115, 111, 69;
+  --c-kahve-koyu: #2F1D16;
+  --c-kahve: #683C2A;
+  --c-sekme-cizgi: #311D15;
+}
+/* Çölde Bir Gün */
+html[data-tema="kaktus"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #18120F; --rgb-panel: 24, 18, 15;
+  --c-kutu: #1E1713; --rgb-kutu: 30, 23, 19;
+  --c-kutu-acik: #261D18;
+  --c-cizgi: #322822; --rgb-cizgi: 50, 40, 34;
+  --c-yosun-derin: #1B1215;
+  --c-yosun-koyu: #2B1A20; --rgb-yosun-koyu: 43, 26, 32;
+  --c-yosun: #4F2E3A; --rgb-yosun: 79, 46, 58;
+  --c-yosun-acik: #734556; --rgb-yosun-acik: 115, 69, 86;
+  --c-kahve-koyu: #2F1F16;
+  --c-kahve: #68402A;
+  --c-sekme-cizgi: #311F15;
+}
+/* Buharı Üstünde Ramen */
+html[data-tema="ramen"] {
+  --c-zemin: #120D0C; --rgb-zemin: 18, 13, 12;
+  --c-panel: #18100F; --rgb-panel: 24, 16, 15;
+  --c-kutu: #1E1413; --rgb-kutu: 30, 20, 19;
+  --c-kutu-acik: #261918;
+  --c-cizgi: #322422; --rgb-cizgi: 50, 36, 34;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B251A; --rgb-yosun-koyu: 43, 37, 26;
+  --c-yosun: #4F432E; --rgb-yosun: 79, 67, 46;
+  --c-yosun-acik: #736245; --rgb-yosun-acik: 115, 98, 69;
+  --c-kahve-koyu: #2F1916;
+  --c-kahve: #68302A;
+  --c-sekme-cizgi: #311815;
+}
+/* Suşi Bandı */
+html[data-tema="susi"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1518; --rgb-panel: 15, 21, 24;
+  --c-kutu: #131A1D; --rgb-kutu: 19, 26, 29;
+  --c-kutu-acik: #182126;
+  --c-cizgi: #232D31; --rgb-cizgi: 35, 45, 49;
+  --c-yosun-derin: #1B1412;
+  --c-yosun-koyu: #2B1E1A; --rgb-yosun-koyu: 43, 30, 26;
+  --c-yosun: #4F352E; --rgb-yosun: 79, 53, 46;
+  --c-yosun-acik: #734F45; --rgb-yosun-acik: 115, 79, 69;
+  --c-kahve-koyu: #17262E;
+  --c-kahve: #2D5265;
+  --c-sekme-cizgi: #162730;
+}
+/* İnce Belli */
+html[data-tema="cay"] {
+  --c-zemin: #120D0C; --rgb-zemin: 18, 13, 12;
+  --c-panel: #18110F; --rgb-panel: 24, 17, 15;
+  --c-kutu: #1E1513; --rgb-kutu: 30, 21, 19;
+  --c-kutu-acik: #261B18;
+  --c-cizgi: #322622; --rgb-cizgi: 50, 38, 34;
+  --c-yosun-derin: #1B1A12;
+  --c-yosun-koyu: #2B291A; --rgb-yosun-koyu: 43, 41, 26;
+  --c-yosun: #4F4A2E; --rgb-yosun: 79, 74, 46;
+  --c-yosun-acik: #736C45; --rgb-yosun-acik: 115, 108, 69;
+  --c-kahve-koyu: #2F1C16;
+  --c-kahve: #68382A;
+  --c-sekme-cizgi: #311B15;
+}
+/* Doğum Günü Pastası */
+html[data-tema="pasta"] {
+  --c-zemin: #120C0D; --rgb-zemin: 18, 12, 13;
+  --c-panel: #180F11; --rgb-panel: 24, 15, 17;
+  --c-kutu: #1E1315; --rgb-kutu: 30, 19, 21;
+  --c-kutu-acik: #26181B;
+  --c-cizgi: #322226; --rgb-cizgi: 50, 34, 38;
+  --c-yosun-derin: #1B121A;
+  --c-yosun-koyu: #2B1A29; --rgb-yosun-koyu: 43, 26, 41;
+  --c-yosun: #4F2E4A; --rgb-yosun: 79, 46, 74;
+  --c-yosun-acik: #73456C; --rgb-yosun-acik: 115, 69, 108;
+  --c-kahve-koyu: #2F161C;
+  --c-kahve: #682A38;
+  --c-sekme-cizgi: #31151B;
+}
+/* Patlayan Mısır */
+html[data-tema="misir"] {
+  --c-zemin: #120C0C; --rgb-zemin: 18, 12, 12;
+  --c-panel: #180F0F; --rgb-panel: 24, 15, 15;
+  --c-kutu: #1E1314; --rgb-kutu: 30, 19, 20;
+  --c-kutu-acik: #261819;
+  --c-cizgi: #322223; --rgb-cizgi: 50, 34, 35;
+  --c-yosun-derin: #1B1912;
+  --c-yosun-koyu: #2B271A; --rgb-yosun-koyu: 43, 39, 26;
+  --c-yosun: #4F482E; --rgb-yosun: 79, 72, 46;
+  --c-yosun-acik: #736945; --rgb-yosun-acik: 115, 105, 69;
+  --c-kahve-koyu: #2F1617;
+  --c-kahve: #682A2E;
+  --c-sekme-cizgi: #311517;
+}
+/* Şipşak */
+html[data-tema="fotografmakinesi"] {
+  --c-zemin: #0C1112; --rgb-zemin: 12, 17, 18;
+  --c-panel: #0F1618; --rgb-panel: 15, 22, 24;
+  --c-kutu: #131C1E; --rgb-kutu: 19, 28, 30;
+  --c-kutu-acik: #182326;
+  --c-cizgi: #222F32; --rgb-cizgi: 34, 47, 50;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B261A; --rgb-yosun-koyu: 43, 38, 26;
+  --c-yosun: #4F462E; --rgb-yosun: 79, 70, 46;
+  --c-yosun-acik: #736745; --rgb-yosun-acik: 115, 103, 69;
+  --c-kahve-koyu: #162A2F;
+  --c-kahve: #2A5B68;
+  --c-sekme-cizgi: #152B31;
+}
+/* Daktilo */
+html[data-tema="daktilo"] {
+  --c-zemin: #0D1110; --rgb-zemin: 13, 17, 16;
+  --c-panel: #101714; --rgb-panel: 16, 23, 20;
+  --c-kutu: #151C1A; --rgb-kutu: 21, 28, 26;
+  --c-kutu-acik: #1A2421;
+  --c-cizgi: #24302C; --rgb-cizgi: 36, 48, 44;
+  --c-yosun-derin: #1A1812;
+  --c-yosun-koyu: #2A261B; --rgb-yosun-koyu: 42, 38, 27;
+  --c-yosun: #4D452F; --rgb-yosun: 77, 69, 47;
+  --c-yosun-acik: #716548; --rgb-yosun-acik: 113, 101, 72;
+  --c-kahve-koyu: #192B25;
+  --c-kahve: #335F50;
+  --c-sekme-cizgi: #192D26;
+}
+/* Karışık Kaset */
+html[data-tema="kaset"] {
+  --c-zemin: #0E0C12; --rgb-zemin: 14, 12, 18;
+  --c-panel: #110F18; --rgb-panel: 17, 15, 24;
+  --c-kutu: #16131E; --rgb-kutu: 22, 19, 30;
+  --c-kutu-acik: #1C1826;
+  --c-cizgi: #262232; --rgb-cizgi: 38, 34, 50;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B241A; --rgb-yosun-koyu: 43, 36, 26;
+  --c-yosun: #4F412E; --rgb-yosun: 79, 65, 46;
+  --c-yosun-acik: #735F45; --rgb-yosun-acik: 115, 95, 69;
+  --c-kahve-koyu: #1D162F;
+  --c-kahve: #3B2A68;
+  --c-sekme-cizgi: #1D1531;
+}
+/* Cep Konsolu */
+html[data-tema="konsol"] {
+  --c-zemin: #0E0C12; --rgb-zemin: 14, 12, 18;
+  --c-panel: #110F17; --rgb-panel: 17, 15, 23;
+  --c-kutu: #16141D; --rgb-kutu: 22, 20, 29;
+  --c-kutu-acik: #1C1925;
+  --c-cizgi: #262331; --rgb-cizgi: 38, 35, 49;
+  --c-yosun-derin: #191A13;
+  --c-yosun-koyu: #262A1B; --rgb-yosun-koyu: 38, 42, 27;
+  --c-yosun: #464D30; --rgb-yosun: 70, 77, 48;
+  --c-yosun-acik: #676F49; --rgb-yosun-acik: 103, 111, 73;
+  --c-kahve-koyu: #1C172D;
+  --c-kahve: #3A2E64;
+  --c-sekme-cizgi: #1C172F;
+}
+/* Çevirmeli Telefon */
+html[data-tema="telefon"] {
+  --c-zemin: #0C1212; --rgb-zemin: 12, 18, 18;
+  --c-panel: #0F1818; --rgb-panel: 15, 24, 24;
+  --c-kutu: #131E1E; --rgb-kutu: 19, 30, 30;
+  --c-kutu-acik: #182626;
+  --c-cizgi: #223232; --rgb-cizgi: 34, 50, 50;
+  --c-yosun-derin: #1B1312;
+  --c-yosun-koyu: #2B1C1A; --rgb-yosun-koyu: 43, 28, 26;
+  --c-yosun: #4F312E; --rgb-yosun: 79, 49, 46;
+  --c-yosun-acik: #734A46; --rgb-yosun-acik: 115, 74, 70;
+  --c-kahve-koyu: #162F2F;
+  --c-kahve: #2A6868;
+  --c-sekme-cizgi: #153131;
+}
+/* Sahilde Bisiklet */
+html[data-tema="bisiklet"] {
+  --c-zemin: #0C1112; --rgb-zemin: 12, 17, 18;
+  --c-panel: #0F1618; --rgb-panel: 15, 22, 24;
+  --c-kutu: #131B1E; --rgb-kutu: 19, 27, 30;
+  --c-kutu-acik: #182326;
+  --c-cizgi: #222E32; --rgb-cizgi: 34, 46, 50;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B261A; --rgb-yosun-koyu: 43, 38, 26;
+  --c-yosun: #4F452E; --rgb-yosun: 79, 69, 46;
+  --c-yosun-acik: #736445; --rgb-yosun-acik: 115, 100, 69;
+  --c-kahve-koyu: #16292F;
+  --c-kahve: #2A5868;
+  --c-sekme-cizgi: #152A31;
+}
+/* Gece Yolculuğu */
+html[data-tema="motosiklet"] {
+  --c-zemin: #0D0C12; --rgb-zemin: 13, 12, 18;
+  --c-panel: #110F18; --rgb-panel: 17, 15, 24;
+  --c-kutu: #15131E; --rgb-kutu: 21, 19, 30;
+  --c-kutu-acik: #1B1826;
+  --c-cizgi: #262232; --rgb-cizgi: 38, 34, 50;
+  --c-yosun-derin: #1B1215;
+  --c-yosun-koyu: #2B1A20; --rgb-yosun-koyu: 43, 26, 32;
+  --c-yosun: #4F2E39; --rgb-yosun: 79, 46, 57;
+  --c-yosun-acik: #734554; --rgb-yosun-acik: 115, 69, 84;
+  --c-kahve-koyu: #1C162F;
+  --c-kahve: #382A68;
+  --c-sekme-cizgi: #1B1531;
+}
+/* Uzun Yol Karavanı */
+html[data-tema="karavan"] {
+  --c-zemin: #0D1211; --rgb-zemin: 13, 18, 17;
+  --c-panel: #101716; --rgb-panel: 16, 23, 22;
+  --c-kutu: #141D1C; --rgb-kutu: 20, 29, 28;
+  --c-kutu-acik: #192524;
+  --c-cizgi: #23312F; --rgb-cizgi: 35, 49, 47;
+  --c-yosun-derin: #1B1512;
+  --c-yosun-koyu: #2B201A; --rgb-yosun-koyu: 43, 32, 26;
+  --c-yosun: #4F3A2E; --rgb-yosun: 79, 58, 46;
+  --c-yosun-acik: #735645; --rgb-yosun-acik: 115, 86, 69;
+  --c-kahve-koyu: #182D2B;
+  --c-kahve: #2F635D;
+  --c-sekme-cizgi: #172F2C;
+}
+/* Teneke Dost */
+html[data-tema="robot"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1417; --rgb-panel: 15, 20, 23;
+  --c-kutu: #141A1D; --rgb-kutu: 20, 26, 29;
+  --c-kutu-acik: #192126;
+  --c-cizgi: #232C31; --rgb-cizgi: 35, 44, 49;
+  --c-yosun-derin: #1B1712;
+  --c-yosun-koyu: #2B231A; --rgb-yosun-koyu: 43, 35, 26;
+  --c-yosun: #4F402E; --rgb-yosun: 79, 64, 46;
+  --c-yosun-acik: #735F45; --rgb-yosun-acik: 115, 95, 69;
+  --c-kahve-koyu: #17252E;
+  --c-kahve: #2D5065;
+  --c-sekme-cizgi: #162630;
+}
+/* Latte Sanatı */
+html[data-tema="kahve"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #18120F; --rgb-panel: 24, 18, 15;
+  --c-kutu: #1D1713; --rgb-kutu: 29, 23, 19;
+  --c-kutu-acik: #261D18;
+  --c-cizgi: #312823; --rgb-cizgi: 49, 40, 35;
+  --c-yosun-derin: #1B1B12;
+  --c-yosun-koyu: #2B2A1A; --rgb-yosun-koyu: 43, 42, 26;
+  --c-yosun: #4F4E2E; --rgb-yosun: 79, 78, 46;
+  --c-yosun-acik: #737146; --rgb-yosun-acik: 115, 113, 70;
+  --c-kahve-koyu: #2E1F17;
+  --c-kahve: #653F2D;
+  --c-sekme-cizgi: #301F16;
+}
+/* Dilim Dilim Pizza */
+html[data-tema="pizza"] {
+  --c-zemin: #120C0C; --rgb-zemin: 18, 12, 12;
+  --c-panel: #180F0F; --rgb-panel: 24, 15, 15;
+  --c-kutu: #1E1413; --rgb-kutu: 30, 20, 19;
+  --c-kutu-acik: #261918;
+  --c-cizgi: #322322; --rgb-cizgi: 50, 35, 34;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B261A; --rgb-yosun-koyu: 43, 38, 26;
+  --c-yosun: #4F462E; --rgb-yosun: 79, 70, 46;
+  --c-yosun-acik: #736745; --rgb-yosun-acik: 115, 103, 69;
+  --c-kahve-koyu: #2F1816;
+  --c-kahve: #682E2A;
+  --c-sekme-cizgi: #311715;
+}
+/* Sakız Makinesi */
+html[data-tema="sakizmakinesi"] {
+  --c-zemin: #120C0D; --rgb-zemin: 18, 12, 13;
+  --c-panel: #180F10; --rgb-panel: 24, 15, 16;
+  --c-kutu: #1E1314; --rgb-kutu: 30, 19, 20;
+  --c-kutu-acik: #261819;
+  --c-cizgi: #322224; --rgb-cizgi: 50, 34, 36;
+  --c-yosun-derin: #1B1912;
+  --c-yosun-koyu: #2B271A; --rgb-yosun-koyu: 43, 39, 26;
+  --c-yosun: #4F482E; --rgb-yosun: 79, 72, 46;
+  --c-yosun-acik: #736945; --rgb-yosun-acik: 115, 105, 69;
+  --c-kahve-koyu: #2F1619;
+  --c-kahve: #682A30;
+  --c-sekme-cizgi: #311518;
+}
+/* Terzinin Tezgâhı */
+html[data-tema="dikismakinesi"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #101317; --rgb-panel: 16, 19, 23;
+  --c-kutu: #14181D; --rgb-kutu: 20, 24, 29;
+  --c-kutu-acik: #191E25;
+  --c-cizgi: #232931; --rgb-cizgi: 35, 41, 49;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B251A; --rgb-yosun-koyu: 43, 37, 26;
+  --c-yosun: #4F442E; --rgb-yosun: 79, 68, 46;
+  --c-yosun-acik: #736345; --rgb-yosun-acik: 115, 99, 69;
+  --c-kahve-koyu: #18212D;
+  --c-kahve: #2F4663;
+  --c-sekme-cizgi: #17222F;
+}
+/* Dondurma Kulesi */
+html[data-tema="dondurma"] {
+  --c-zemin: #120C0D; --rgb-zemin: 18, 12, 13;
+  --c-panel: #180F10; --rgb-panel: 24, 15, 16;
+  --c-kutu: #1E1315; --rgb-kutu: 30, 19, 21;
+  --c-kutu-acik: #26181A;
+  --c-cizgi: #322225; --rgb-cizgi: 50, 34, 37;
+  --c-yosun-derin: #131A19;
+  --c-yosun-koyu: #1C2928; --rgb-yosun-koyu: 28, 41, 40;
+  --c-yosun: #314C49; --rgb-yosun: 49, 76, 73;
+  --c-yosun-acik: #4A6E6B; --rgb-yosun-acik: 74, 110, 107;
+  --c-kahve-koyu: #2F161A;
+  --c-kahve: #682A34;
+  --c-sekme-cizgi: #311519;
+}
+/* Domino */
+html[data-tema="domino"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13171E; --rgb-kutu: 19, 23, 30;
+  --c-kutu-acik: #181E26;
+  --c-cizgi: #222832; --rgb-cizgi: 34, 40, 50;
+  --c-yosun-derin: #1B1412;
+  --c-yosun-koyu: #2B1D1A; --rgb-yosun-koyu: 43, 29, 26;
+  --c-yosun: #4F342E; --rgb-yosun: 79, 52, 46;
+  --c-yosun-acik: #734D45; --rgb-yosun-acik: 115, 77, 69;
+  --c-kahve-koyu: #16202F;
+  --c-kahve: #2A4368;
+  --c-sekme-cizgi: #152031;
+}
+/* Kutup Işıkları */
+html[data-tema="kutup"] {
+  --c-zemin: #0C1012; --rgb-zemin: 12, 16, 18;
+  --c-panel: #0F1418; --rgb-panel: 15, 20, 24;
+  --c-kutu: #13191E; --rgb-kutu: 19, 25, 30;
+  --c-kutu-acik: #182026;
+  --c-cizgi: #222B32; --rgb-cizgi: 34, 43, 50;
+  --c-yosun-derin: #121B17;
+  --c-yosun-koyu: #1A2A24; --rgb-yosun-koyu: 26, 42, 36;
+  --c-yosun: #2F4E42; --rgb-yosun: 47, 78, 66;
+  --c-yosun-acik: #477161; --rgb-yosun-acik: 71, 113, 97;
+  --c-kahve-koyu: #16242F;
+  --c-kahve: #2A4E68;
+  --c-sekme-cizgi: #152531;
+}
+/* Yel Değirmenleri */
+html[data-tema="yeldegirmeni"] {
+  --c-zemin: #120D11; --rgb-zemin: 18, 13, 17;
+  --c-panel: #171016; --rgb-panel: 23, 16, 22;
+  --c-kutu: #1D141C; --rgb-kutu: 29, 20, 28;
+  --c-kutu-acik: #251924;
+  --c-cizgi: #31232F; --rgb-cizgi: 49, 35, 47;
+  --c-yosun-derin: #1B1512;
+  --c-yosun-koyu: #2B1F1A; --rgb-yosun-koyu: 43, 31, 26;
+  --c-yosun: #4F382E; --rgb-yosun: 79, 56, 46;
+  --c-yosun-acik: #735445; --rgb-yosun-acik: 115, 84, 69;
+  --c-kahve-koyu: #2D182A;
+  --c-kahve: #62305D;
+  --c-sekme-cizgi: #2E172C;
+}
+/* Teleferik */
+html[data-tema="teleferik"] {
+  --c-zemin: #0C0F12; --rgb-zemin: 12, 15, 18;
+  --c-panel: #0F1318; --rgb-panel: 15, 19, 24;
+  --c-kutu: #13181E; --rgb-kutu: 19, 24, 30;
+  --c-kutu-acik: #181E26;
+  --c-cizgi: #222932; --rgb-cizgi: 34, 41, 50;
+  --c-yosun-derin: #1B1812;
+  --c-yosun-koyu: #2B261A; --rgb-yosun-koyu: 43, 38, 26;
+  --c-yosun: #4F452E; --rgb-yosun: 79, 69, 46;
+  --c-yosun-acik: #736445; --rgb-yosun-acik: 115, 100, 69;
+  --c-kahve-koyu: #17212E;
+  --c-kahve: #2B4566;
+  --c-sekme-cizgi: #152130;
+}
+/* Saat Kulesi */
+html[data-tema="carklar"] {
+  --c-zemin: #120F0C; --rgb-zemin: 18, 15, 12;
+  --c-panel: #18130F; --rgb-panel: 24, 19, 15;
+  --c-kutu: #1E1813; --rgb-kutu: 30, 24, 19;
+  --c-kutu-acik: #261F18;
+  --c-cizgi: #322A22; --rgb-cizgi: 50, 42, 34;
+  --c-yosun-derin: #191B12;
+  --c-yosun-koyu: #282A1A; --rgb-yosun-koyu: 40, 42, 26;
+  --c-yosun: #4A4E2F; --rgb-yosun: 74, 78, 47;
+  --c-yosun-acik: #6C7147; --rgb-yosun-acik: 108, 113, 71;
+  --c-kahve-koyu: #2F2216;
+  --c-kahve: #68492A;
+  --c-sekme-cizgi: #312315;
+}
+/* Kamp Ateşi */
+html[data-tema="kampatesi"] {
+  --c-zemin: #0C0D12; --rgb-zemin: 12, 13, 18;
+  --c-panel: #0F1117; --rgb-panel: 15, 17, 23;
+  --c-kutu: #14161D; --rgb-kutu: 20, 22, 29;
+  --c-kutu-acik: #191B25;
+  --c-cizgi: #232631; --rgb-cizgi: 35, 38, 49;
+  --c-yosun-derin: #1B1612;
+  --c-yosun-koyu: #2B211A; --rgb-yosun-koyu: 43, 33, 26;
+  --c-yosun: #4F3C2E; --rgb-yosun: 79, 60, 46;
+  --c-yosun-acik: #735845; --rgb-yosun-acik: 115, 88, 69;
+  --c-kahve-koyu: #171C2D;
+  --c-kahve: #2E3964;
+  --c-sekme-cizgi: #171C2F;
+}
+/* Cam Sera */
+html[data-tema="sera"] {
+  --c-zemin: #0C1210; --rgb-zemin: 12, 18, 16;
+  --c-panel: #0F1814; --rgb-panel: 15, 24, 20;
+  --c-kutu: #131E19; --rgb-kutu: 19, 30, 25;
+  --c-kutu-acik: #182620;
+  --c-cizgi: #23322C; --rgb-cizgi: 35, 50, 44;
+  --c-yosun-derin: #131A13;
+  --c-yosun-koyu: #1C291C; --rgb-yosun-koyu: 28, 41, 28;
+  --c-yosun: #324C31; --rgb-yosun: 50, 76, 49;
+  --c-yosun-acik: #4B6E4A; --rgb-yosun-acik: 75, 110, 74;
+  --c-kahve-koyu: #172E25;
+  --c-kahve: #2C664F;
+  --c-sekme-cizgi: #163026;
+}
+/* Mağara Resimleri */
+html[data-tema="magara"] {
+  --c-zemin: #120E0C; --rgb-zemin: 18, 14, 12;
+  --c-panel: #18120F; --rgb-panel: 24, 18, 15;
+  --c-kutu: #1E1713; --rgb-kutu: 30, 23, 19;
+  --c-kutu-acik: #261E18;
+  --c-cizgi: #322822; --rgb-cizgi: 50, 40, 34;
+  --c-yosun-derin: #1A1A12;
+  --c-yosun-koyu: #292A1B; --rgb-yosun-koyu: 41, 42, 27;
+  --c-yosun: #4C4D30; --rgb-yosun: 76, 77, 48;
+  --c-yosun-acik: #6F7048; --rgb-yosun-acik: 111, 112, 72;
+  --c-kahve-koyu: #2F2016;
+  --c-kahve: #68432A;
+  --c-sekme-cizgi: #312015;
+}
+/* Yunuslar */
+html[data-tema="yunuslar"] {
+  --c-zemin: #0C0D12; --rgb-zemin: 12, 13, 18;
+  --c-panel: #0F1117; --rgb-panel: 15, 17, 23;
+  --c-kutu: #14151D; --rgb-kutu: 20, 21, 29;
+  --c-kutu-acik: #191B25;
+  --c-cizgi: #232531; --rgb-cizgi: 35, 37, 49;
+  --c-yosun-derin: #1B1312;
+  --c-yosun-koyu: #2B1D1A; --rgb-yosun-koyu: 43, 29, 26;
+  --c-yosun: #4F332E; --rgb-yosun: 79, 51, 46;
+  --c-yosun-acik: #734C45; --rgb-yosun-acik: 115, 76, 69;
+  --c-kahve-koyu: #171B2D;
+  --c-kahve: #2E3664;
+  --c-sekme-cizgi: #171A2F;
+}
+/* Donmuş Göl */
+html[data-tema="paten"] {
+  --c-zemin: #0C0E12; --rgb-zemin: 12, 14, 18;
+  --c-panel: #0F1218; --rgb-panel: 15, 18, 24;
+  --c-kutu: #13171E; --rgb-kutu: 19, 23, 30;
+  --c-kutu-acik: #181D26;
+  --c-cizgi: #222832; --rgb-cizgi: 34, 40, 50;
+  --c-yosun-derin: #121B1B;
+  --c-yosun-koyu: #1A2B2B; --rgb-yosun-koyu: 26, 43, 43;
+  --c-yosun: #2E4F4E; --rgb-yosun: 46, 79, 78;
+  --c-yosun-acik: #467272; --rgb-yosun-acik: 70, 114, 114;
+  --c-kahve-koyu: #171F2E;
+  --c-kahve: #2C4266;
+  --c-sekme-cizgi: #162030;
+}
+/* Gök Balinası */
+html[data-tema="gokbalinasi"] {
+  --c-zemin: #0C0D12; --rgb-zemin: 12, 13, 18;
+  --c-panel: #0F1018; --rgb-panel: 15, 16, 24;
+  --c-kutu: #13141E; --rgb-kutu: 19, 20, 30;
+  --c-kutu-acik: #181926;
+  --c-cizgi: #222332; --rgb-cizgi: 34, 35, 50;
+  --c-yosun-derin: #12191A;
+  --c-yosun-koyu: #1B282A; --rgb-yosun-koyu: 27, 40, 42;
+  --c-yosun: #30494D; --rgb-yosun: 48, 73, 77;
+  --c-yosun-acik: #486B70; --rgb-yosun-acik: 72, 107, 112;
+  --c-kahve-koyu: #17182E;
+  --c-kahve: #2C2F66;
+  --c-sekme-cizgi: #161730;
 }

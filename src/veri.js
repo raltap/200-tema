@@ -1,4 +1,4 @@
-import fs from 'fs'; import { TEMALAR as L } from './hepsi.js'; import { palet, blok, hslYap } from './palet.js';
-fs.writeFileSync('temalar.css', `/* 200 tema: her blok iki renkten (yüzey ve vurgu) üretildi. Değişken adları sitedeki düzenle aynıdır. */\n${L.map(blok).join('\n')}\n`);
-fs.writeFileSync('temalar.json', '[\n' + L.map((t, i) => JSON.stringify({ no: i + 1, key: t.key, ad: t.ad, not: t.not, aile: t.aile, yuzey: t.z, vurgu: t.v, ufuk: t.y })).join(',\n') + '\n]\n');
+import fs from 'fs'; import { TEMALAR as L } from './hepsi.js'; import './v2.js'; import { palet, blok, hslYap } from './palet.js';
+fs.writeFileSync('temalar.css', `/* 410 tema (V1 200, V2 210): her blok iki renkten (yüzey ve vurgu) üretildi. Değişken adları sitedeki düzenle aynıdır. */\n${L.map(blok).join('\n')}\n`);
+fs.writeFileSync('temalar.json', '[\n' + L.map((t, i) => JSON.stringify({ galeri: i < 200 ? 1 : 2, no: i < 200 ? i + 1 : i - 199, key: t.key, ad: t.ad, not: t.not, aile: t.aile, yuzey: t.z, vurgu: t.v, ufuk: t.y })).join(',\n') + '\n]\n');
 const y = L.filter(t => { const p = palet(t.z, t.v), d = Math.abs(((hslYap(p.yosun)[0] - hslYap(p.kahve)[0] + 540) % 360) - 180); return d < 20 }); console.log('palet:', L.length, 'iki rengi yakın kalan:', y.length, y.map(t => t.key).join(' '));

@@ -1,5 +1,5 @@
 // 200 Tema: kare ızgara sahne motoru. Sahneler "tasarım birimi" ile yazılır: orijin ekranın ortası + ufuk satırı, 1 birim = 1080p'de bir kare.
-export const { sin, cos, abs, min, max, floor, ceil, round, sqrt, hypot, atan2, exp, pow, PI } = Math; export const TAU = PI * 2;
+export const { sin, cos, abs, min, max, floor, ceil, round, sqrt, atan2, exp, pow, PI } = Math; export const hypot = (a, b = 0, c = 0) => Math.sqrt(a * a + b * b + c * c); export const TAU = PI * 2;
 const bellek = new Map();
 export const C = c => { if (typeof c !== 'string') return c; let v = bellek.get(c); if (!v) { let s = c.slice(1); if (s.length === 3) s = s.replace(/./g, '$&$&'); const n = parseInt(s, 16); v = [n >> 16 & 255, n >> 8 & 255, n & 255]; bellek.set(c, v) } return v };
 export const kis = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v;
@@ -38,7 +38,7 @@ export class G {
   p(x, y, c, k = 1) { this.c(this.X(x), this.Y(y), C(c), k) }
   a(x, y, c, k = 1) { c = C(c); const a = this.cx + x * this.u, b = this.hy + y * this.u, X = floor(a), Y = floor(b), f = a - X, g = b - Y; this.e(X, Y, c, k * (1 - f) * (1 - g)); this.e(X + 1, Y, c, k * f * (1 - g)); this.e(X, Y + 1, c, k * (1 - f) * g); this.e(X + 1, Y + 1, c, k * f * g) }
   her(x0, y0, x1, y1, f) { const { cx, hy, u, W, H } = this, X0 = max(0, ceil(cx + x0 * u - .5)), X1 = min(W - 1, floor(cx + x1 * u + .5)), Y0 = max(0, ceil(hy + y0 * u - .5)), Y1 = min(H - 1, floor(hy + y1 * u + .5)); for (let Y = Y0; Y <= Y1; Y++) { const y = (Y - hy) / u; for (let X = X0; X <= X1; X++) f((X - cx) / u, y, X, Y) } }
-  boya(x0, y0, x1, y1, f, k = 1) { this.her(x0, y0, x1, y1, (x, y, X, Y) => { const c = f(x, y, X, Y); if (c) this.c(X, Y, C(c), c.length > 3 && typeof c !== 'string' ? c[3] * k : k) }) }
+  boya(x0, y0, x1, y1, f, k = 1) { if (typeof f !== 'function') { const q = f; f = () => q } this.her(x0, y0, x1, y1, (x, y, X, Y) => { const c = f(x, y, X, Y); if (c) this.c(X, Y, C(c), c.length > 3 && typeof c !== 'string' ? c[3] * k : k) }) }
   tum(f, k) { this.boya(this.l, this.t, this.r, this.b, f, k) }
   gok(st, y0 = this.t, y1 = 0) { this.boya(this.l, y0 - 1, this.r, this.b, (x, y) => ramp(st, (y - y0) / (y1 - y0))) }
   isil(x, y, rx, ry, c, k) { c = C(c); this.her(x - rx * 2.4, y - ry * 2.4, x + rx * 2.4, y + ry * 2.4, (a, b, X, Y) => { const p = (a - x) / rx, q = (b - y) / ry; this.c(X, Y, c, exp(-(p * p + q * q)) * k) }) }
