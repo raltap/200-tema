@@ -1,0 +1,11 @@
+import './s01-gok.js';
+import './s02-doga.js';
+import './s03-deniz.js';
+import './s04-sehir.js';
+import './s05-dunya.js';
+import './s06-masal.js';
+import './s07-dogu.js';
+import './s08-canlilar.js';
+import './s09-esya.js';
+import './s10-soyut.js';
+export { TEMALAR } from './motor.js';
