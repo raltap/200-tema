@@ -1,6 +1,6 @@
-# 410 Tema
+# 610 Tema
 
-Kare kare çizilen 410 hareketli arka plan, iki galeride. V1: 200 tema. V2: 210 tema (81 il + 129 farklı stil). Sayfada V1 / V2 düğmesi ya da V tuşu geçiş yapar; `#v2-17` gibi bağlantılar doğrudan V2'yi açar. Canlı: https://raltap.github.io/200-tema/
+Kare kare çizilen 610 hareketli arka plan, üç galeride. V1: 200 tema. V2: 210 tema (81 il + 129 farklı stil). V3: GPT'nin yazdığı 200 tema (on aile, her birinde 20). Sayfada V1 / V2 / V3 düğmesi ya da V tuşu geçiş yapar; `#v2-17`, `#v3-17` gibi bağlantılar doğrudan o galeriyi açar. Canlı: https://raltap.github.io/200-tema/
 
 | Dosya | İçinde ne var |
 |---|---|
@@ -10,8 +10,9 @@ Kare kare çizilen 410 hareketli arka plan, iki galeride. V1: 200 tema. V2: 210 
 | `src/i1.js` … `src/i5.js` | V2: 81 il |
 | `src/j1.js` … `src/j6.js` | V2: sanat (30), ekran ve bilim (29), mekân (20), canlılar (20), lezzet ve eşya (20), karma (10) |
 | `src/kit.js` | V2'nin ortak parçaları: yürüyenler, kuşlar, tekneler, atlar, balonlar, izometrik oda |
+| `src/g01.js` … `src/g10.js`, `src/g-kit.js` | V3: atölye, oyun alanı, ses bahçesi, botanik, taş ve su, iletim, ışık deneyleri, yol işaretleri, küçük evren, düş mantığı |
 | `temalar.css` | Her tema için `html[data-tema="…"]` renk bloğu |
-| `temalar.json` | Galeri (1 ya da 2), numara, anahtar, ad, açıklama, aile, yüzey ve vurgu rengi |
+| `temalar.json` | Galeri (1, 2 ya da 3), numara, anahtar, ad, açıklama, aile, yüzey ve vurgu rengi |
 
 ## Bir temayı siteye almak
 
@@ -20,6 +21,7 @@ Her sahne aynı biçimde çalışır: ızgara boyutunu verirsin, saniyeyi verirs
 ```js
 import { TEMALAR } from './src/hepsi.js'; // V1
 import './src/v2.js';                     // V2 de gerekiyorsa aynı diziye eklenir
+import './src/v3.js';                     // V3 için, V2'den sonra
 
 const tema = TEMALAR.find(t => t.key === 'ejderha');
 const sahne = tema.yap(cols, rows, { compact: cols < rows, vista: rows });

@@ -1,10 +1,11 @@
 import { TEMALAR as HEPSI } from './hepsi.js';
 import './v2.js';
+import './v3.js';
 import { h2 } from './motor.js';
 import { palet, blok } from './palet.js';
 import { ornek } from './ornek.js';
-// iki galeri: V1 ilk 200, V2 sonrakiler
-const V = [HEPSI.slice(0, 200), HEPSI.slice(200)], yer = [0, 0]; let gl = 0, L = V[0], N = L.length;
+// üç galeri: V1 ilk 200, V2 sonraki 210, V3 son 200
+const V = [HEPSI.slice(0, 200), HEPSI.slice(200, 410), HEPSI.slice(410)], yer = [0, 0, 0]; let gl = 0, L = V[0], N = L.length;
 const $ = s => document.querySelector(s), kok = document.documentElement, cv = $('#c'), cx = cv.getContext('2d', { alpha: false });
 const sakla = (k, v) => { try { if (v === undefined) return localStorage.getItem('t200.' + k); localStorage.setItem('t200.' + k, v) } catch { return null } };
 const az = matchMedia('(prefers-reduced-motion: reduce)').matches, uc = n => String(n).padStart(3, '0');
@@ -26,7 +27,7 @@ function yazi(i) {
   const b = begeni.has(T.key); $('#begen').classList.toggle('on', b); $('#begen').setAttribute('aria-pressed', b);
 }
 function ac(i, y) {
-  i = (i + N) % N; yon = y ?? (i >= no ? 1 : -1); no = i; yer[gl] = i; yazi(i); try { history.replaceState(null, '', '#' + (gl ? 'v2-' : '') + (i + 1)) } catch { } otoB = performance.now(); if (sg && S) bildir(uc(i + 1) + ' ' + L[i].ad); const q = ++istek;
+  i = (i + N) % N; yon = y ?? (i >= no ? 1 : -1); no = i; yer[gl] = i; yazi(i); try { history.replaceState(null, '', '#' + (gl ? 'v' + (gl + 1) + '-' : '') + (i + 1)) } catch { } otoB = performance.now(); if (sg && S) bildir(uc(i + 1) + ' ' + L[i].ad); const q = ++istek;
   setTimeout(() => { if (q !== istek) return; const o = S && !az ? px.slice() : null; S = getir(i); fps = 24; ort = 0; say = 0; if (o) { eski = o; gb = performance.now(); for (let Y = 0; Y < H; Y++) for (let X = 0; X < W; X++) esik[Y * W + X] = (yon > 0 ? X / W : 1 - X / W) * .55 + h2(X >> 1, Y >> 1, i) * .3 + h2(X, Y, i + 7) * .15 } ciz(true); bos(() => { if (q === istek) getir((i + yon + N) % N) }) }, 0);
 }
 function ciz(zorla) {
@@ -56,10 +57,10 @@ function suzgec() {
 function galeri(a) { $('#galeri').hidden = !a; document.body.classList.toggle('gal', a); if (a) { suzgec(); kartlar.forEach((k, i) => k.classList.toggle('on', i === no)); kartlar[no].scrollIntoView({ block: 'center' }); kartlar[no].children[0].focus({ preventScroll: true }) } else $('#gal').focus({ preventScroll: true }) }
 function begen(i) { const k = L[i].key; begeni.has(k) ? begeni.delete(k) : begeni.add(k); sakla('begeni', [...begeni].join(',')); if (i === no) yazi(no); suzgec() }
 
-// ---- V1 / V2
+// ---- V1 / V2 / V3
 function surum() { document.querySelectorAll('[data-g]').forEach(b => { const a = +b.dataset.g === gl; b.classList.toggle('on', a); b.setAttribute('aria-pressed', a) }); $('#toplam').textContent = $('#kac').textContent = N; $('#surgu').max = N }
 function galeriSec(g, i) { if (g === gl && i === undefined) return; const y = g > gl ? 1 : -1; if (g !== gl) { gl = g; L = V[g]; N = L.length; no = 0; surum(); galeriKur() } ac(i ?? yer[g], y); if (acik()) { kartlar.forEach((k, j) => k.classList.toggle('on', j === no)); kartlar[no].scrollIntoView({ block: 'center' }) } bildir('V' + (gl + 1) + ' · ' + N + ' tema') }
-const adres = () => { const m = /^#(v2-)?(\d+)$/.exec(location.hash), g = m && m[1] ? 1 : 0; return [g, Math.min(V[g].length, Math.max(1, m ? +m[2] : 1)) - 1] };
+const adres = () => { const m = /^#(?:v([23])-)?(\d+)$/.exec(location.hash), g = m && m[1] ? m[1] - 1 : 0; return [g, Math.min(V[g].length, Math.max(1, m ? +m[2] : 1)) - 1] };
 
 // ---- düğmeler
 let bt; const bildir = s => { const e = $('#bildir'); e.textContent = s; e.classList.add('on'); clearTimeout(bt); bt = setTimeout(() => e.classList.remove('on'), 2200) };
@@ -75,7 +76,7 @@ const tam = () => document.fullscreenElement ? document.exitFullscreen() : kok.r
 async function kaydet() {
   bildir('Duvar kâğıdı hazırlanıyor…'); await new Promise(r => setTimeout(r, 60)); const d = W < H, w = d ? 108 : 384, h = d ? 240 : 216, s = 10, T = L[no], I = new ImageData(w, h), a = document.createElement('canvas'), b = document.createElement('canvas'); T.yap(w, h, { compact: d, vista: h }).draw(I.data, z); for (let i = 3; i < I.data.length; i += 4) I.data[i] = 255; a.width = w; a.height = h; a.getContext('2d').putImageData(I, 0, 0); b.width = w * s; b.height = h * s; const x = b.getContext('2d'); x.imageSmoothingEnabled = false; x.drawImage(a, 0, 0, b.width, b.height);
   const k = document.createElement('canvas'); k.width = k.height = s; const y = k.getContext('2d'); y.scale(s / 20, s / 20); y.fillStyle = palet(T.z, T.v).zemin; y.fill(new Path2D('M0 0h20v20H0z' + DELIK), 'evenodd'); x.fillStyle = x.createPattern(k, 'repeat'); x.fillRect(0, 0, b.width, b.height);
-  b.toBlob(q => { const e = document.createElement('a'); e.href = URL.createObjectURL(q); e.download = (gl ? 'v2-' : '') + uc(no + 1) + '-' + T.key + '.png'; e.click(); setTimeout(() => URL.revokeObjectURL(e.href), 4000); bildir(`${b.width}×${b.height} kaydedildi`) }, 'image/png');
+  b.toBlob(q => { const e = document.createElement('a'); e.href = URL.createObjectURL(q); e.download = (gl ? 'v' + (gl + 1) + '-' : '') + uc(no + 1) + '-' + T.key + '.png'; e.click(); setTimeout(() => URL.revokeObjectURL(e.href), 4000); bildir(`${b.width}×${b.height} kaydedildi`) }, 'image/png');
 }
 const boyla = v => { boy = v; sakla('boy', v); $('#boyd').textContent = v; yenile() };
 function yenile() { if (olc()) { S = null; ac(no) } }
@@ -86,7 +87,7 @@ $('#boy').value = boy; $('#boyd').textContent = boy; $('#boy').onchange = e => b
 $('#surgu').oninput = e => { const i = e.target.value - 1; $('#no').textContent = $('#sayac').textContent = uc(i + 1); $('#ad').textContent = L[i].ad; $('#not').textContent = L[i].not; $('#aile').textContent = L[i].aile }; $('#surgu').onchange = e => ac(e.target.value - 1);
 addEventListener('keydown', e => {
   if (e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key; if (acik()) { if (k === 'Escape' || (k.toLowerCase() === 'g' && e.target.id !== 'ara')) { e.preventDefault(); galeri(false) } return }
-  if (e.target.matches('input[type=range]') && /^(Arrow|Home|End|Page)/.test(k)) return; const f = { ArrowLeft: () => ac(no - 1, -1), ArrowRight: () => ac(no + 1, 1), g: () => galeri(true), a: () => otomatik(!oto), r: rastgele, v: () => galeriSec(1 - gl), s: () => site(sg === 2 ? 0 : sg + 1), 1: () => site(1), 2: () => site(2), f: tam, b: () => $('#begen').click(), h: () => gizle(!document.body.classList.contains('gizli')), Escape: () => document.body.classList.contains('gizli') ? gizle(false) : sg && site(0), ' ': () => e.target.matches('button') ? 0 : durdur(!dur) }[k.length === 1 ? k.toLowerCase() : k]; if (!f || (k === ' ' && e.target.matches('button'))) return; e.preventDefault(); f();
+  if (e.target.matches('input[type=range]') && /^(Arrow|Home|End|Page)/.test(k)) return; const f = { ArrowLeft: () => ac(no - 1, -1), ArrowRight: () => ac(no + 1, 1), g: () => galeri(true), a: () => otomatik(!oto), r: rastgele, v: () => galeriSec((gl + 1) % V.length), s: () => site(sg === 2 ? 0 : sg + 1), 1: () => site(1), 2: () => site(2), f: tam, b: () => $('#begen').click(), h: () => gizle(!document.body.classList.contains('gizli')), Escape: () => document.body.classList.contains('gizli') ? gizle(false) : sg && site(0), ' ': () => e.target.matches('button') ? 0 : durdur(!dur) }[k.length === 1 ? k.toLowerCase() : k]; if (!f || (k === ' ' && e.target.matches('button'))) return; e.preventDefault(); f();
 });
 cv.parentNode.addEventListener('touchmove', e => { if (e.touches.length < 2 && e.cancelable) e.preventDefault() }, { passive: false });
 let dx = 0, dy = 0, dt = 0; cv.parentNode.addEventListener('pointerdown', e => { dx = e.clientX; dy = e.clientY; dt = performance.now() }); addEventListener('pointerup', e => { if (!dt || acik()) return; const x = e.clientX - dx, y = e.clientY - dy, g = performance.now() - dt; dt = 0; if (Math.abs(x) > 50 && Math.abs(x) > Math.abs(y) * 1.6 && g < 800) ac(no + (x < 0 ? 1 : -1), x < 0 ? 1 : -1); else if (document.body.classList.contains('gizli')) gizle(false) });

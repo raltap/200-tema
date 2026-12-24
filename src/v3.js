@@ -1,0 +1,10 @@
+import './g01.js';
+import './g02.js';
+import './g03.js';
+import './g04.js';
+import './g05.js';
+import './g06.js';
+import './g07.js';
+import './g08.js';
+import './g09.js';
+import './g10.js';
